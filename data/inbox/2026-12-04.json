@@ -1,0 +1,1531 @@
+{
+  "date": "2026-12-04",
+  "generated_by": "engine.fetchers",
+  "sources_status": {
+    "trends_rss_IN": "ok",
+    "news_IN_new AI model": "ok",
+    "news_IN_tech layoffs": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=tech%20layoffs&hl=en-IN&gl=IN&ceid=IN:en",
+    "suggest_IN_ai": "ok",
+    "suggest_IN_chatgpt": "ok",
+    "suggest_IN_new phone": "ok",
+    "suggest_IN_tech & ai": "ok",
+    "trends_rss_US": "ok",
+    "news_US_new AI model": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=new%20AI%20model&hl=en-US&gl=US&ceid=US:en",
+    "news_US_tech layoffs": "ok",
+    "suggest_US_ai": "ok",
+    "suggest_US_chatgpt": "ok",
+    "suggest_US_new phone": "ok",
+    "suggest_US_tech & ai": "ok",
+    "hn": "ok",
+    "wiki_en": "ok",
+    "outlets": "ok"
+  },
+  "markets": {
+    "IN": {
+      "label": "India",
+      "trends_rss": [
+        {
+          "title": "xbox cli",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "Making It Easier to Build and Ship Games on XBOX",
+              "source": "XBOX Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+            },
+            {
+              "headline": "Microsoft's latest developer update makes changes to Xbox Achievements",
+              "source": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements"
+            },
+            {
+              "headline": "Xbox is moving closer to Steam with a much less restrictive publishing process",
+              "source": "Windows Central",
+              "url": "https://www.windowscentral.com/gaming/xbox/xbox-removes-concept-approval-for-game-publishing-moving-towards-steam"
+            }
+          ]
+        },
+        {
+          "title": "ബംഗ്ലാദേശ്",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "ബംഗ്ലദേശിൽ ഹസീന എത്തിയാൽ ഉടൻ തൂക്കിലേറ്റും-Sheikh Hasina | Bangladesh | Tarique Rahman",
+              "source": "Manorama Online",
+              "url": "https://www.manoramaonline.com/news/latest-news/2026/12/04/sheikh-hasina-faces-death-penalty-warning-if-she-returns-to-bangladesh.html"
+            },
+            {
+              "headline": "'ബംഗ്ലദേശില്‍ കാലുകുത്തിയാല്‍ തൂക്കിലേറ്റു'മെന്ന് ഭീഷണി; ഷെയ്ഖ് ഹസീനയുടെ മടക്കയാത്ര നീളും",
+              "source": "Manorama News",
+              "url": "https://www.manoramanews.com/gulf-and-global/world/2026/12/03/sheikh-hasina-delays-bangladesh-return-amid-threats-of-public-execution.html"
+            },
+            {
+              "headline": "ഡിസംബർ 16ന് മടങ്ങില്ല; ഈ വർഷം അവസാനിക്കുന്നതിന് മുൻപ് ബംഗ്ലാദേശിലെത്തുമെന്ന് ഷെയ്ഖ് ഹസീന",
+              "source": "SouthLive",
+              "url": "https://www.southlive.in/will-not-return-on-december-16-sheikh-hasina-says-she-will-reach-bangladesh-before-the-end-of-this-year/"
+            }
+          ]
+        },
+        {
+          "title": "ಗೌತಮ್ ಗಂಭೀರ್",
+          "approx_traffic": "100+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "ಸೊಕ್ಕಿನಲ್ಲಿ ನಾಲಿಗೆ ಹರಿಬಿಟ್ಟ ಗೌತಮ್ ಗಂಭೀರ್‌ಗೆ ಬಿಸಿ ಮುಟ್ಟಿಸಿದ ಬಿಸಿಸಿಐ..! ಥಂಡಾ ಹೊಡೆದ ಟೀಂ ಇಂಡಿಯಾ ಹೆಡ್‌ ಕೋಚ್",
+              "source": "Asianet News Kannada",
+              "url": "https://kannada.asianetnews.com/cricket-sports/bcci-unhappy-gautam-gambhir-comments-former-cricketers-kvn/articleshow-g7exfvg"
+            },
+            {
+              "headline": "BCCI On Gautam Gambhir: ಬಿಸಿಸಿಐಯಿಂದ ಭಾರತೀಯ ಕ್ರಿಕೆಟ್ ಮುಖ್ಯ ಕೋಚ್ ಗೌತಮ್ ಗಂಭೀರ್ ಗೆ ಕಠಿಣ ಎಚ್ಚರಿಕೆ!",
+              "source": "Times Now Kannada",
+              "url": "https://kannada.timesnownews.com/sports/bcci-on-gautam-gambhir-a-stern-warning-from-the-bcci-to-indian-cricket-head-coach-gautam-gambhir-clash-with-ravi-shahstri-sunil-gavaskar-article-156606161"
+            },
+            {
+              "headline": "'ಅವಮಾನಕರ, ಅಗೌರವದ ಹೇಳಿಕೆ': ಗೌತಮ್ ಗಂಭೀರ್ 'NRI' ಟೀಕೆಗೆ ಸೈಯದ್ ಕಿರ್ಮಾನಿ ಆಕ್ರೋಶ",
+              "source": "Kannada Prabha Online",
+              "url": "https://www.kannadaprabha.com/cricket/2026/Dec/03/cricket-very-insulting-and-humiliating-ex-india-stars-blunt-verdict-on-gautam-gambhirs-nri-rant"
+            }
+          ]
+        },
+        {
+          "title": "is",
+          "approx_traffic": "100+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "Techmagnate's The Minimalist acquisition is a creative bet on bigger ambitions",
+              "source": "afaqs!",
+              "url": "https://www.afaqs.com/news/advertising/techmagnates-the-minimalist-acquisition-is-a-creative-bet-on-bigger-ambitions-12863385"
+            },
+            {
+              "headline": "Techmagnate acquires majority stake in The Minimalist",
+              "source": "https://www.manifest-media.in/",
+              "url": "https://www.manifest-media.in/digital/251126/techmagnate-acquires-majority-stake-in-the-minimalist.html"
+            },
+            {
+              "headline": "Techmagnate acquires majority stake in The Minimalist; targets ₹150 crore revenue by FY29",
+              "source": "ET Edge Insights",
+              "url": "https://etedge-insights.com/press-release/techmagnate-acquires-majority-stake-in-the-minimalist-targets-%E2%82%B9150-crore-revenue-by-fy29/"
+            }
+          ]
+        },
+        {
+          "title": "utpanna ekadashi",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "Utpanna Ekadashi 2026: उत्पन्ना एकादशी कल, सुबह से लेकर शाम तक रहेंगे ये 3 शुभ मुहूर्त",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/religion/news/story/utpanna-ekadashi-date-4-december-2026-shubh-muhurt-puja-vidhi-katha-tvisu-dskc-2708174-2026-12-03"
+            },
+            {
+              "headline": "चार शुभ योग में उत्पन्ना वैतरणी एकादशी का व्रत कल",
+              "source": "Dainik Bhaskar",
+              "url": "https://www.bhaskar.com/local/rajasthan/sawai-madhopur/bonli/news/tomorrow-the-fast-of-vaitarani-ekadashi-produced-in-four-auspicious-yogas-dbp-139869744.html"
+            },
+            {
+              "headline": "उत्पन्ना एकादशी कब है? 4 दिसंबर को एक साथ व्रत रखेंगे गृहस्थ और वैष्णव श्रद्धालु, नोट कर लें पारण का सही तरीका",
+              "source": "Jagran",
+              "url": "https://www.jagran.com/uttar-pradesh/hapur-city-utpanna-ekadashi-2026-date-significance-and-paran-rituals-40455720.html"
+            }
+          ]
+        },
+        {
+          "title": "मेरठ",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "गन्ना मूल्य बढ़ोत्तरी: इकरा हसन ने ठुकराया राजकुमार सांगवान का गुड़, राकेश टिकैत समेत ये बोले आला नेता",
+              "source": "Amar Ujala",
+              "url": "https://www.amarujala.com/uttar-pradesh/shamli/sugarcane-price-hike-iqra-hasan-rejects-rajkumar-sangwan-s-jaggery-2026-12-03"
+            },
+            {
+              "headline": "गन्ना किसानों के जीवन में नया सूर्योदय - up sugarcane price hike yogi govt boosts farmers income",
+              "source": "Jagran",
+              "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-up-sugarcane-price-hike-yogi-govt-boosts-farmers-income-40457083.html"
+            },
+            {
+              "headline": "मेरठ के किसानों ने सीएम योगी से की मुलाकात: किसान मोर्चा अध्यक्ष देवेंद्र सिंह चौधरी सहित किसानों ने जताया ...",
+              "source": "Dainik Bhaskar",
+              "url": "https://www.bhaskar.com/local/uttar-pradesh/meerut/news/meerut-farmers-meet-cm-yogi-adityanath-sugarcane-price-hike-thanks-139876954.html"
+            }
+          ]
+        },
+        {
+          "title": "south australia vs tasmania",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "Match Predictions: Sheffield Shield 2026-2027 – South Australia vs Tasmania, Match 18, December 3rd-6th",
+              "source": "Cricket World",
+              "url": "https://www.cricketworld.com/match-predictions-sheffield-shield-2026-2027-south-australia-vs-tasmania-match-18-december-3rd-6th/114599.htm"
+            },
+            {
+              "headline": "Thornton and Gilkes return for crucial Tasmania clash",
+              "source": "South Australian Cricket Association | SACA",
+              "url": "https://www.saca.com.au/news/4617546/thornton-and-gilkes-return-for-crucial-tasmania-clash"
+            },
+            {
+              "headline": "Tigers make two changes for final Shield match before BBL break",
+              "source": "Cricket Tasmania",
+              "url": "https://www.crickettas.com.au/news/4616372/tigers-make-two-changes-for-final-shield-match-before-bbl-break"
+            }
+          ]
+        },
+        {
+          "title": "శ్రీలంక క్రికెట్ జట్టు",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "BCCI: దృష్టంతా సిరాజ్‌పైనే",
+              "source": "Eenadu",
+              "url": "https://www.eenadu.net/telugu-news/sports/indian-squad-for-odis-and-t20s-against-sri-lanka-to-be-selected-today/0499/126220581"
+            },
+            {
+              "headline": "IND vs NZ: భువనేశ్వర్‌ కుమార్‌కు భారీ షాక్‌..! ఇక ఖేల్‌ ఖతం?",
+              "source": "Sakshi",
+              "url": "https://www.sakshi.com/telugu-news/sports/bhuvneshwar-kumar-unlikely-india-vs-sri-lanka-t20is-after-poor-nz-tour-report"
+            },
+            {
+              "headline": "ఆ 6 మ్యాచ్‌లే రోహిత్, కోహ్లీ ఫ్యూచర్‌ను డిసైడ్ చేయనున్నాయా?",
+              "source": "V6 Velugu",
+              "url": "https://www.v6velugu.com/why-are-the-next-6-matches-crucial-for-rohit-sharma-and-virat-kohli"
+            }
+          ]
+        },
+        {
+          "title": "अभिजीत दिपके",
+          "approx_traffic": "100+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "परिसीमन और 850 सीटों के प्रस्ताव पर संसद में विपक्ष ने उठाए गंभीर सवाल",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/india/news/video/opposition-raises-concerns-in-parliament-over-delimitation-and-proposed-850-lok-sabha-seats-ytvd-2712465-2026-12-02"
+            },
+            {
+              "headline": "'सियासी भविष्य बचा रही BJP', परिसीमन मुद्दे पर माकपा महासचिव एमए बेबी का तीखा प्रहार",
+              "source": "Jagran",
+              "url": "https://www.jagran.com/west-bengal/kolkata-cpi-m-accuses-bjp-of-using-delimitation-for-political-gain-40457109.html"
+            },
+            {
+              "headline": "परिसीमन के जरिए सत्ता में रहना चाहती है भाजपा: राजेश",
+              "source": "Dainik Bhaskar",
+              "url": "https://www.bhaskar.com/local/jharkhand/giridih/news/bjp-wants-to-remain-in-power-through-delimitation-rajesh-dbp-139870130.html"
+            }
+          ]
+        },
+        {
+          "title": "নেপাল",
+          "approx_traffic": "100+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "হড়পা বানের পর নিখোঁজ ৩,৯১৫ জনকে মৃত ঘোষণা করল নেপাল! তালিকায় মুকুল রায়ের পুত্রবধূও",
+              "source": "Anandabazar Patrika",
+              "url": "https://www.anandabazar.com/india/nepal-declares-3915-missing-people-dead-after-august-flood-dgtl/cid/1730621"
+            },
+            {
+              "headline": "৩,৯১৫ জনকে মৃত ঘোষণা নেপাল সরকারের, ডেথ সার্টিফিকেট পাবেন মুকুল পুত্রও?",
+              "source": "India Hood",
+              "url": "https://indiahood.in/news/west-bengal/nepal-declares-missing-people-dead-sharmistha-bhowmik-roy-name-on-the-list-anc-03-12/448610/"
+            },
+            {
+              "headline": "নেপালে বন্যায় নিখোঁজ ৩ হাজার ৯১৫ জনকে মৃত ঘোষণা",
+              "source": "The Daily Campus",
+              "url": "https://thedailycampus.com/world-news/285282"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "new AI model": [
+          {
+            "title": "Amazon unveils new open-weight AI model, faster chip at annual conference - Reuters",
+            "source": "Reuters",
+            "pub_date": "Tue, 01 Dec 2026 21:01:31 GMT"
+          },
+          {
+            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date - WIRED",
+            "source": "WIRED",
+            "pub_date": "Tue, 01 Dec 2026 17:35:00 GMT"
+          },
+          {
+            "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them - WSJ",
+            "source": "WSJ",
+            "pub_date": "Tue, 01 Dec 2026 17:45:00 GMT"
+          },
+          {
+            "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model — ‘own your own intelligence,’ company says in the wake of heightened export controls - Tom's Hardware",
+            "source": "Tom's Hardware",
+            "pub_date": "Thu, 03 Dec 2026 12:30:00 GMT"
+          },
+          {
+            "title": "Mistral's New AI Model Can Simulate Car Crashes in Seconds - Analytics Insight",
+            "source": "Analytics Insight",
+            "pub_date": "Thu, 03 Dec 2026 19:15:00 GMT"
+          },
+          {
+            "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs - CNBC",
+            "source": "CNBC",
+            "pub_date": "Mon, 30 Nov 2026 15:32:21 GMT"
+          },
+          {
+            "title": "Introducing Gemini 4 Neon - blog.google",
+            "source": "blog.google",
+            "pub_date": "Wed, 18 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "A new model helps AI and humans team up effectively - MIT News",
+            "source": "MIT News",
+            "pub_date": "Mon, 30 Nov 2026 05:00:00 GMT"
+          },
+          {
+            "title": "OpenAI's pricing mix-up means most users of its new AI models will hit limits faster - Business Insider",
+            "source": "Business Insider",
+            "pub_date": "Thu, 26 Nov 2026 13:15:00 GMT"
+          },
+          {
+            "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "pub_date": "Mon, 30 Nov 2026 19:32:22 GMT"
+          },
+          {
+            "title": "China's Google Just Released Its Fast New AI Model for Free - Decrypt",
+            "source": "Decrypt",
+            "pub_date": "Wed, 25 Nov 2026 22:38:09 GMT"
+          },
+          {
+            "title": "Microsoft says its new AI coding model rivals Claude Opus 5.5 at 5% of the cost - ZDNET",
+            "source": "ZDNET",
+            "pub_date": "Tue, 17 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Legitimate yesterday, fraudulent today: New AI model detects emerging risks - Tech Xplore",
+            "source": "Tech Xplore",
+            "pub_date": "Thu, 03 Dec 2026 16:20:11 GMT"
+          },
+          {
+            "title": "Amazon launches new AI model Ergo in pivot to business-first approach - Euronews.com",
+            "source": "Euronews.com",
+            "pub_date": "Wed, 02 Dec 2026 12:40:13 GMT"
+          },
+          {
+            "title": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters - Mashable",
+            "source": "Mashable",
+            "pub_date": "Tue, 01 Dec 2026 22:33:59 GMT"
+          },
+          {
+            "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses - The Indian Express",
+            "source": "The Indian Express",
+            "pub_date": "Wed, 02 Dec 2026 15:19:42 GMT"
+          },
+          {
+            "title": "Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips - Forbes",
+            "source": "Forbes",
+            "pub_date": "Thu, 03 Dec 2026 16:37:09 GMT"
+          },
+          {
+            "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system - GeekWire",
+            "source": "GeekWire",
+            "pub_date": "Tue, 01 Dec 2026 17:45:00 GMT"
+          },
+          {
+            "title": "Google DeepMind’s new AI model can predict how a DNA change affects different cells in human body; here’s - The Times of India",
+            "source": "The Times of India",
+            "pub_date": "Thu, 03 Dec 2026 11:37:00 GMT"
+          },
+          {
+            "title": "Amazon releases open-weight AI model as potential China crackdown looms - CNBC",
+            "source": "CNBC",
+            "pub_date": "Tue, 01 Dec 2026 17:45:01 GMT"
+          },
+          {
+            "title": "Roundup: The race to win enterprise AI model buyers - TechTarget",
+            "source": "TechTarget",
+            "pub_date": "Thu, 03 Dec 2026 18:17:22 GMT"
+          },
+          {
+            "title": "MiniMax Unveils New AI Model Built to Run on Chinese Chips - Bloomberg",
+            "source": "Bloomberg",
+            "pub_date": "Thu, 03 Dec 2026 15:52:13 GMT"
+          },
+          {
+            "title": "Google deepens clinical AI push with new open model for developers - Healthcare Dive",
+            "source": "Healthcare Dive",
+            "pub_date": "Thu, 03 Dec 2026 19:13:46 GMT"
+          },
+          {
+            "title": "Exclusive: 0G Labs unveils 0GM-2.0 AI model with 120 times the memory of leading AI models - SiliconANGLE",
+            "source": "SiliconANGLE",
+            "pub_date": "Thu, 03 Dec 2026 13:00:00 GMT"
+          },
+          {
+            "title": "New AI model predicts hidden disease risks from body shape - News-Medical",
+            "source": "News-Medical",
+            "pub_date": "Mon, 30 Nov 2026 17:43:00 GMT"
+          }
+        ],
+        "tech layoffs": null
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai detector",
+          "ai",
+          "ai checker",
+          "airpods",
+          "ai mode",
+          "aileen wuornos",
+          "ai humanizer",
+          "airpods pro 3",
+          "ai enma"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt app",
+          "chatgpt dots",
+          "chatgpt images",
+          "chatgpt download",
+          "chatgpt zero",
+          "chatgpt gpt",
+          "chatgpt desktop"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phones 2026",
+          "new phones apple",
+          "new phone who dis game",
+          "new phone plans",
+          "new phone number",
+          "new phone plan deals",
+          "new phone line deals"
+        ],
+        "tech & ai": [
+          "tech & ai",
+          "tech & ai mckinsey",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    },
+    "US": {
+      "label": "Global (US proxy)",
+      "trends_rss": [
+        {
+          "title": "acc sportsmanship fines clemson virginia",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "ACC penalizes Clemson, Virginia, Virginia Tech, suspends five players",
+              "source": "ESPN",
+              "url": "https://www.espn.com/college-football/story/_/id/50678635/acc-penalizes-clemson-virginia-va-tech-suspends-5-players"
+            },
+            {
+              "headline": "2 Clemson Players Suspended for South Carolina Scuffle on Video After LaNorris Sellers Hit Late",
+              "source": "Bleacher Report",
+              "url": "https://bleacherreport.com/articles/25541131-2-clemson-players-suspended-south-carolina-scuffle-video-after-lanorris-sellers-hit-late"
+            },
+            {
+              "headline": "ACC suspends football players from Clemson, Virginia and Virginia Tech a half each for fighting",
+              "source": "AP News",
+              "url": "https://apnews.com/article/acc-football-suspensions-0e5ea911b708276392c2e9ecc6fa6f2b"
+            }
+          ]
+        },
+        {
+          "title": "kara lawson",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "news": [
+            {
+              "headline": "Duke player power rankings: Blackwell surges as Scheyer tightens the rotation",
+              "source": "247Sports",
+              "url": "https://247sports.com/college/duke/article/duke-player-power-rankings-blackwell-surges-as-scheyer-tightens-the-rotation-293631349/"
+            },
+            {
+              "headline": "The path to a Final Four berth is simple for Duke basketball after two major victories",
+              "source": "Ball Durham",
+              "url": "https://balldurham.com/the-path-to-a-final-four-berth-is-simple-for-duke-basketball-after-two-major-victories"
+            },
+            {
+              "headline": "Duke women's basketball falls in national polls following UConn loss",
+              "source": "The Fayetteville Observer",
+              "url": "https://www.fayobserver.com/story/sports/college/basketball/2026/12/01/duke-womens-basketball-rankings-in-latest-college-basketball-polls/92979623007/"
+            }
+          ]
+        },
+        {
+          "title": "nebraska volleyball schedule",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "VB Preview: NCAA First & Second Round - University of Nebraska - Official Athletics Website",
+              "source": "huskers.com",
+              "url": "https://huskers.com/news/2026/12/01/vb-preview-ncaa-first-and-second-round"
+            },
+            {
+              "headline": "Breaking down SDSU volleyball vs. Miami",
+              "source": "KELOLAND.com",
+              "url": "https://www.keloland.com/sports/breaking-down-sdsu-volleyball-vs-miami/"
+            },
+            {
+              "headline": "#SummitVB Weekly Notes NCAA Tournament Edition",
+              "source": "The Summit League",
+              "url": "https://thesummitleague.org/news/2026/12/3/-summitvb-weekly-notes-ncaa-tournament-edition.aspx"
+            }
+          ]
+        },
+        {
+          "title": "netflix kennedy series",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "‘Kennedy’ First Look: Michael Fassbender on Powerhouse Patriarch of America’s First Family",
+              "source": "Vanity Fair",
+              "url": "https://www.vanityfair.com/story/kennedy-netflix-tv-series-michael-fassbender-first-look-images"
+            },
+            {
+              "headline": "‘Kennedy’: Netflix Series About Iconic American Family Sets Release Date, Drops First Look Photos",
+              "source": "Variety",
+              "url": "https://variety.com/2026/tv/news/kennedy-netflix-series-release-date-first-look-photos-1236964607/"
+            },
+            {
+              "headline": "‘Kennedy’ Drama Series Gets Netflix Release Date; First-Look Photos",
+              "source": "Deadline",
+              "url": "https://deadline.com/2026/12/kennedy-netflix-series-release-date-photos-1237239887/"
+            }
+          ]
+        },
+        {
+          "title": "pitt volleyball",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "Follow Live: #1 Pitt Volleyball vs. Coppin State",
+              "source": "PittsburghPanthers.com",
+              "url": "https://pittsburghpanthers.com/news/2026/12/3/follow-live-1-pitt-volleyball-vs-coppin-state"
+            },
+            {
+              "headline": "What more can Olivia Babcock do to bring Pitt its first NCAA volleyball title?",
+              "source": "ESPN",
+              "url": "https://www.espn.com/college-sports/story/_/id/50635509/ncaa-volleyball-tournament-pitt-olivia-babcock-title"
+            },
+            {
+              "headline": "The dominance of Pitt women’s volleyball in their quest for a national championship",
+              "source": "90.5 WESA",
+              "url": "https://www.wesanews.org/sports/2026-12-03/pitt-volleyball-quest-national-championship"
+            }
+          ]
+        },
+        {
+          "title": "john curtis capital gains bill",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "New Bill Would Double the Capital Gains Tax Exclusion for Homeowners",
+              "source": "Kiplinger",
+              "url": "https://www.kiplinger.com/taxes/new-bill-would-double-the-capital-gains-tax-exclusion-for-longtime-homeowners"
+            },
+            {
+              "headline": "Warner introduces bill to lower tax burden for longtime homeowners, open housing market",
+              "source": "WRIC ABC 8News",
+              "url": "https://www.wric.com/news/virginia-news/warner-bill-lower-tax-burden-longtime-homeowners-market/"
+            },
+            {
+              "headline": "The Home Equity Tax Trap: Outdated Capital Gains Rules Keep 600,000 Homes Off the Market Each Year, Study Finds",
+              "source": "Realtor.com",
+              "url": "https://www.realtor.com/news/real-estate-news/capital-gains-tax-study-keeps-600k-homes-off-the-market-nar-study-2026/"
+            }
+          ]
+        },
+        {
+          "title": "dawn staley",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "Tessa Johnson has become the sharpshooter Dawn Staley’s Gamecocks depend on",
+              "source": "Andscape",
+              "url": "https://andscape.com/features/tessa-johnson-south-carolina-womens-basketball-career-development/"
+            },
+            {
+              "headline": "Tessa Johnson of South Carolina is AP women’s college basketball player of the week",
+              "source": "AP News",
+              "url": "https://apnews.com/article/tessa-johnson-south-carolina-womens-college-basketball-player-of-week-0dd08584bdec110afd2884868b4e1899"
+            },
+            {
+              "headline": "South Carolina women's basketball star labeled as taking \"biggest jump\" in National Player of the Year race",
+              "source": "On3",
+              "url": "https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-womens-basketball-tessa-johnson-talia-goodman-npoy-jump/"
+            }
+          ]
+        },
+        {
+          "title": "women's college basketball",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 3 Dec 2026 16:30:00 -0800",
+          "news": [
+            {
+              "headline": "Florida's Tammi Reiss cites 'culture,' 'standards' in decision to dismiss players",
+              "source": "ESPN",
+              "url": "https://www.espn.com/womens-college-basketball/story/_/id/50670472/florida-coach-cites-culture-standards-decision-dismiss-players"
+            },
+            {
+              "headline": "Florida women’s basketball dismisses three players, including star guard Kiyomi McMiller",
+              "source": "Los Angeles Times",
+              "url": "https://www.latimes.com/sports/story/2026-12-02/kiyomi-mcmiller-dismisssed-florida-womens-basketball"
+            },
+            {
+              "headline": "Gainesville Police investigate fight involving UF women’s basketball players; sworn complaint filed against Kiyomi McMiller",
+              "source": "WCJB",
+              "url": "https://www.wcjb.com/2026/12/02/gainesville-police-investigate-fight-involving-uf-womens-basketball-players-charges-possible/"
+            }
+          ]
+        },
+        {
+          "title": "cavaliers vs bulls",
+          "approx_traffic": "20000+",
+          "pub_date": "Thu, 3 Dec 2026 16:20:00 -0800",
+          "news": [
+            {
+              "headline": "Cavs at Bulls Through the Lens",
+              "source": "NBA.com",
+              "url": "https://www.nba.com/cavaliers/photos/photogallery-clechi-261203"
+            },
+            {
+              "headline": "Cleveland Cavaliers vs. Chicago Bulls Live NBA Updates, Scores and Highlights",
+              "source": "Bleacher Report",
+              "url": "https://bleacherreport.com/liveblogs/25541093-cleveland-cavaliers-vs-chicago-bulls-live-nba-updates-scores-and-highlights"
+            },
+            {
+              "headline": "Cavs at Bulls: Preview, how to watch, odds, and injury report",
+              "source": "Fear The Sword",
+              "url": "https://www.fearthesword.com/cavs-injury-report/55121/cavs-vs-bulls-preview-how-to-watch-odds-and-injury-report"
+            }
+          ]
+        },
+        {
+          "title": "abortion",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 3 Dec 2026 16:20:00 -0800",
+          "news": [
+            {
+              "headline": "Ohio bill requiring school students to watch anti-abortion video is heading to Gov. DeWine's desk",
+              "source": "Ohio Capital Journal",
+              "url": "https://ohiocapitaljournal.com/2026/12/02/ohio-bill-requiring-school-students-to-watch-anti-abortion-video-is-heading-to-gov-dewines-desk/"
+            },
+            {
+              "headline": "Legislators pass ‘Baby Olivia Act’ requiring schools to show anti-abortion group’s video",
+              "source": "Cleveland.com",
+              "url": "https://www.cleveland.com/open/2026/12/ohio-senate-passes-baby-olivia-act-requiring-schools-to-show-anti-abortion-groups-video.html"
+            },
+            {
+              "headline": "Ohio lawmakers approve bill requiring pro-life video to be shown in schools",
+              "source": "Dayton Daily News",
+              "url": "https://www.daytondailynews.com/tncms/asset/editorial/f9570a1e-159f-5473-be6e-2329c0c80304"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "new AI model": null,
+        "tech layoffs": [
+          {
+            "title": "Bay Area tech giants announce job cuts as Silicon Valley layoffs deepen - New York Post",
+            "source": "New York Post",
+            "pub_date": "Wed, 02 Dec 2026 15:00:00 GMT"
+          },
+          {
+            "title": "Flock to lay off 28% of its staff - TechCrunch",
+            "source": "TechCrunch",
+            "pub_date": "Wed, 02 Dec 2026 19:39:10 GMT"
+          },
+          {
+            "title": "Tech Layoffs Are Huge And Getting Huger - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "pub_date": "Wed, 02 Dec 2026 19:33:32 GMT"
+          },
+          {
+            "title": "Over 1.5 lakh tech employees laid off in 2026: Amazon, Oracle, Meta, Microsoft and other companies that a - The Times of India",
+            "source": "The Times of India",
+            "pub_date": "Thu, 03 Dec 2026 10:37:00 GMT"
+          },
+          {
+            "title": "LinkedIn, Cisco cut hundreds of jobs in latest Bay Area tech layoffs - KRON4",
+            "source": "KRON4",
+            "pub_date": "Wed, 02 Dec 2026 00:19:04 GMT"
+          },
+          {
+            "title": "Stop killing your management survivors: the hidden cost of AI layoffs - Fast Company",
+            "source": "Fast Company",
+            "pub_date": "Wed, 02 Dec 2026 15:40:07 GMT"
+          },
+          {
+            "title": "Flock Safety to lay off 28% of workforce as company faces public backlash - The Atlanta Journal-Constitution",
+            "source": "The Atlanta Journal-Constitution",
+            "pub_date": "Wed, 02 Dec 2026 22:23:21 GMT"
+          },
+          {
+            "title": "SAP reportedly set to cut 10,000 jobs — the latest in a brutal year for tech layoffs - MarketWatch",
+            "source": "MarketWatch",
+            "pub_date": "Fri, 27 Nov 2026 10:49:00 GMT"
+          },
+          {
+            "title": "Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others - Yahoo Tech",
+            "source": "Yahoo Tech",
+            "pub_date": "Wed, 02 Dec 2026 13:11:18 GMT"
+          },
+          {
+            "title": "Tech layoffs November update: Job cuts hit workers at Amazon, Angi, Block, Canva, and Squarespace - Fast Company",
+            "source": "Fast Company",
+            "pub_date": "Fri, 06 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Exclusive: Flock is laying off 28% of its staff - Axios",
+            "source": "Axios",
+            "pub_date": "Wed, 02 Dec 2026 17:42:26 GMT"
+          },
+          {
+            "title": "Amazon hit by another round of job cuts, including HR - HR Executive",
+            "source": "HR Executive",
+            "pub_date": "Thu, 03 Dec 2026 12:18:29 GMT"
+          },
+          {
+            "title": "AI-related job cuts resurge in November - CFO Dive",
+            "source": "CFO Dive",
+            "pub_date": "Thu, 03 Dec 2026 21:39:41 GMT"
+          },
+          {
+            "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year - WSJ",
+            "source": "WSJ",
+            "pub_date": "Wed, 02 Dec 2026 22:01:13 GMT"
+          },
+          {
+            "title": "Amazon cuts hundreds more jobs, adding to thousands of layoffs in Washington - KING5.com",
+            "source": "KING5.com",
+            "pub_date": "Wed, 02 Dec 2026 17:39:00 GMT"
+          },
+          {
+            "title": "Tech Layoffs Jump in October as Dec. 31 Exits Test H-1B Grace Period - immigration-analytics.com",
+            "source": "immigration-analytics.com",
+            "pub_date": "Tue, 01 Dec 2026 18:33:12 GMT"
+          },
+          {
+            "title": "These States Require Companies to Admit AI Is Taking Your Job in Layoffs - Newsweek",
+            "source": "Newsweek",
+            "pub_date": "Thu, 03 Dec 2026 21:34:00 GMT"
+          },
+          {
+            "title": "Do Androids Dream of Electric Layoffs? - Truthdig",
+            "source": "Truthdig",
+            "pub_date": "Thu, 03 Dec 2026 17:17:10 GMT"
+          },
+          {
+            "title": "Tech Layoffs Hit 206,817 as AI Spend Estimate Nears $700B - shattered.io",
+            "source": "shattered.io",
+            "pub_date": "Fri, 27 Nov 2026 14:30:19 GMT"
+          },
+          {
+            "title": "SAP weighing 10K-person layoffs, reports say - HR Executive",
+            "source": "HR Executive",
+            "pub_date": "Wed, 02 Dec 2026 16:24:24 GMT"
+          },
+          {
+            "title": "Amazon lays off hundreds of corporate employees - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "pub_date": "Wed, 02 Dec 2026 12:43:31 GMT"
+          },
+          {
+            "title": "Tech Layoffs Are Huge And Getting Huger - 24/7 Wall St.",
+            "source": "24/7 Wall St.",
+            "pub_date": "Wed, 02 Dec 2026 19:33:00 GMT"
+          },
+          {
+            "title": "Amazon cuts hundreds more corporate jobs - Axios",
+            "source": "Axios",
+            "pub_date": "Wed, 02 Dec 2026 11:28:43 GMT"
+          },
+          {
+            "title": "A viral TikTok about Copilot leaking layoffs is a joke. Security experts say the risk is real - Yahoo Tech",
+            "source": "Yahoo Tech",
+            "pub_date": "Thu, 03 Dec 2026 19:03:59 GMT"
+          },
+          {
+            "title": "I was laid off from Meta, then moved my family to South Korea. Lower living costs are helping me build my startup. - Business Insider",
+            "source": "Business Insider",
+            "pub_date": "Tue, 01 Dec 2026 11:00:00 GMT"
+          }
+        ]
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai detector",
+          "ai",
+          "ai checker",
+          "airpods",
+          "ai mode",
+          "aileen wuornos",
+          "ai humanizer",
+          "airpods pro 3",
+          "ai enma"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt app",
+          "chatgpt dots",
+          "chatgpt images",
+          "chatgpt download",
+          "chatgpt zero",
+          "chatgpt gpt",
+          "chatgpt desktop"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phones 2026",
+          "new phones apple",
+          "new phone find my friends not working",
+          "new phone who dis game",
+          "new phone plans",
+          "new phones coming out in 2026",
+          "new phone number"
+        ],
+        "tech & ai": [
+          "tech & ai",
+          "tech & ai mckinsey",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    }
+  },
+  "hacker_news": [
+    {
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "points": 791,
+      "comments": 195,
+      "created_at": "2026-12-03T17:32:51Z"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "points": 742,
+      "comments": 404,
+      "created_at": "2026-12-03T12:26:38Z"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "points": 603,
+      "comments": 225,
+      "created_at": "2026-12-03T17:20:53Z"
+    },
+    {
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "points": 489,
+      "comments": 412,
+      "created_at": "2026-12-03T16:22:57Z"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "points": 394,
+      "comments": 144,
+      "created_at": "2026-12-03T15:52:34Z"
+    },
+    {
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "points": 365,
+      "comments": 117,
+      "created_at": "2026-12-03T16:37:44Z"
+    },
+    {
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "points": 343,
+      "comments": 147,
+      "created_at": "2026-12-03T19:24:34Z"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "points": 276,
+      "comments": 48,
+      "created_at": "2026-12-03T18:29:02Z"
+    },
+    {
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "points": 259,
+      "comments": 84,
+      "created_at": "2026-12-03T08:07:51Z"
+    },
+    {
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "points": 209,
+      "comments": 112,
+      "created_at": "2026-12-03T13:20:42Z"
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "points": 189,
+      "comments": 121,
+      "created_at": "2026-12-03T21:41:18Z"
+    },
+    {
+      "title": "All software sucks (2007)",
+      "url": "https://harmful.cat-v.org/software/",
+      "points": 183,
+      "comments": 212,
+      "created_at": "2026-12-03T13:16:56Z"
+    },
+    {
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "points": 179,
+      "comments": 57,
+      "created_at": "2026-11-30T21:08:14Z"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "points": 158,
+      "comments": 34,
+      "created_at": "2026-12-03T20:30:54Z"
+    },
+    {
+      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "points": 154,
+      "comments": 94,
+      "created_at": "2026-12-02T21:04:24Z"
+    },
+    {
+      "title": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "points": 153,
+      "comments": 43,
+      "created_at": "2026-12-02T21:15:08Z"
+    },
+    {
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "points": 143,
+      "comments": 49,
+      "created_at": "2026-12-01T10:17:41Z"
+    },
+    {
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "points": 141,
+      "comments": 12,
+      "created_at": "2026-12-03T14:02:25Z"
+    },
+    {
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "points": 123,
+      "comments": 46,
+      "created_at": "2026-12-03T14:15:12Z"
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "points": 118,
+      "comments": 37,
+      "created_at": "2026-12-03T20:15:19Z"
+    },
+    {
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "points": 216,
+      "comments": 202,
+      "created_at": "2026-12-03T20:58:47Z"
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "points": 98,
+      "comments": 25,
+      "created_at": "2026-12-03T18:30:20Z"
+    },
+    {
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "points": 103,
+      "comments": 89,
+      "created_at": "2026-12-03T17:59:50Z"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "points": 396,
+      "comments": 144,
+      "created_at": "2026-12-03T15:52:34Z"
+    },
+    {
+      "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+      "points": 44,
+      "comments": 17,
+      "created_at": "2026-12-03T14:56:10Z"
+    },
+    {
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "points": 141,
+      "comments": 12,
+      "created_at": "2026-12-03T14:02:25Z"
+    },
+    {
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "points": 533,
+      "comments": 412,
+      "created_at": "2026-12-03T08:18:38Z"
+    },
+    {
+      "title": "Sanders Declares a National Emergency on AI",
+      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+      "points": 57,
+      "comments": 45,
+      "created_at": "2026-12-03T01:34:12Z"
+    },
+    {
+      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "points": 51,
+      "comments": 22,
+      "created_at": "2026-12-03T00:23:12Z"
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "points": 984,
+      "comments": 224,
+      "created_at": "2026-12-02T21:26:00Z"
+    },
+    {
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "url": "https://therightsmonster.org/",
+      "points": 44,
+      "comments": 49,
+      "created_at": "2026-12-02T20:55:39Z"
+    },
+    {
+      "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+      "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+      "points": 47,
+      "comments": 16,
+      "created_at": "2026-12-02T18:33:38Z"
+    },
+    {
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "points": 189,
+      "comments": 169,
+      "created_at": "2026-12-02T18:22:32Z"
+    },
+    {
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "points": 614,
+      "comments": 507,
+      "created_at": "2026-12-02T18:00:41Z"
+    },
+    {
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "points": 132,
+      "comments": 23,
+      "created_at": "2026-12-02T17:13:01Z"
+    },
+    {
+      "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+      "points": 55,
+      "comments": 25,
+      "created_at": "2026-12-02T17:05:49Z"
+    },
+    {
+      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+      "points": 48,
+      "comments": 3,
+      "created_at": "2026-12-02T16:23:29Z"
+    },
+    {
+      "title": "SubQSavant: 4M Context Window LLM",
+      "url": "https://subq.ai/",
+      "points": 61,
+      "comments": 15,
+      "created_at": "2026-12-02T16:21:27Z"
+    },
+    {
+      "title": "AI 'prepping' for the medium term",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "points": 162,
+      "comments": 185,
+      "created_at": "2026-12-02T16:04:33Z"
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "points": 238,
+      "comments": 269,
+      "created_at": "2026-12-02T14:48:05Z"
+    }
+  ],
+  "wikipedia_top": [
+    {
+      "article": "Main_Page",
+      "views": 3842467,
+      "rank": 1
+    },
+    {
+      "article": "Warren_Buffett",
+      "views": 1903088,
+      "rank": 2
+    },
+    {
+      "article": "Michael_Caine",
+      "views": 1542466,
+      "rank": 3
+    },
+    {
+      "article": "Special:Search",
+      "views": 728407,
+      "rank": 4
+    },
+    {
+      "article": "Wikipedia:Featured_pictures",
+      "views": 566795,
+      "rank": 5
+    },
+    {
+      "article": "Shakira_Caine",
+      "views": 565097,
+      "rank": 6
+    },
+    {
+      "article": "Michael_Caine_filmography",
+      "views": 301516,
+      "rank": 7
+    },
+    {
+      "article": ".xxx",
+      "views": 254564,
+      "rank": 8
+    },
+    {
+      "article": "Susan_Buffett",
+      "views": 244405,
+      "rank": 9
+    },
+    {
+      "article": "Patricia_Haines",
+      "views": 228938,
+      "rank": 10
+    },
+    {
+      "article": "Howard_Graham_Buffett",
+      "views": 198497,
+      "rank": 11
+    },
+    {
+      "article": "Berkshire_Hathaway",
+      "views": 184857,
+      "rank": 12
+    },
+    {
+      "article": "Deaths_in_2026",
+      "views": 170921,
+      "rank": 13
+    },
+    {
+      "article": "Susan_Alice_Buffett",
+      "views": 162308,
+      "rank": 14
+    },
+    {
+      "article": "Peter_Buffett",
+      "views": 141885,
+      "rank": 15
+    },
+    {
+      "article": "Ramayana:_Part_1",
+      "views": 124868,
+      "rank": 16
+    },
+    {
+      "article": "List_of_highest-grossing_Indian_films",
+      "views": 112481,
+      "rank": 17
+    },
+    {
+      "article": "Chi_McBride",
+      "views": 100372,
+      "rank": 18
+    },
+    {
+      "article": "Howard_Warren_Buffett",
+      "views": 93476,
+      "rank": 19
+    },
+    {
+      "article": "Charlie_Munger",
+      "views": 91378,
+      "rank": 20
+    },
+    {
+      "article": "Stanley_Caine",
+      "views": 88285,
+      "rank": 21
+    },
+    {
+      "article": "Howard_Buffett",
+      "views": 86400,
+      "rank": 22
+    },
+    {
+      "article": "John_Wayne",
+      "views": 83731,
+      "rank": 23
+    },
+    {
+      "article": "Haloti_Ngata",
+      "views": 83190,
+      "rank": 24
+    },
+    {
+      "article": "Huw_Edwards",
+      "views": 79222,
+      "rank": 25
+    },
+    {
+      "article": "Jeff_Bezos",
+      "views": 78204,
+      "rank": 26
+    },
+    {
+      "article": "ChatGPT",
+      "views": 78031,
+      "rank": 27
+    },
+    {
+      "article": "Elizabeth_Holmes",
+      "views": 76647,
+      "rank": 28
+    },
+    {
+      "article": "You_Can_See_Everything",
+      "views": 73087,
+      "rank": 29
+    },
+    {
+      "article": "The_Great_Escaper",
+      "views": 72264,
+      "rank": 30
+    },
+    {
+      "article": "Jose_Chameleone",
+      "views": 70132,
+      "rank": 31
+    },
+    {
+      "article": "Ansel_Adams",
+      "views": 68943,
+      "rank": 32
+    },
+    {
+      "article": "Grand_Theft_Auto_VI",
+      "views": 67849,
+      "rank": 33
+    },
+    {
+      "article": "Avengers:_Doomsday",
+      "views": 61164,
+      "rank": 34
+    },
+    {
+      "article": "The_Hunting_Wives",
+      "views": 59787,
+      "rank": 35
+    },
+    {
+      "article": "The_Hunger_Games:_Sunrise_on_the_Reaping",
+      "views": 58471,
+      "rank": 36
+    },
+    {
+      "article": "Ramayana_(2026_film)",
+      "views": 58018,
+      "rank": 37
+    },
+    {
+      "article": "Hunter_Schafer",
+      "views": 57990,
+      "rank": 38
+    },
+    {
+      "article": "Portal:Current_events",
+      "views": 56271,
+      "rank": 39
+    },
+    {
+      "article": "Thinking_In_Systems:_A_Primer",
+      "views": 54374,
+      "rank": 40
+    },
+    {
+      "article": "Amanda_Seyfried",
+      "views": 53924,
+      "rank": 41
+    },
+    {
+      "article": "Woman_of_Peiting",
+      "views": 53663,
+      "rank": 42
+    },
+    {
+      "article": "Jack_Skipper",
+      "views": 53336,
+      "rank": 43
+    },
+    {
+      "article": "Bernard_Kay",
+      "views": 52768,
+      "rank": 44
+    },
+    {
+      "article": "Trinity_(2026_TV_series)",
+      "views": 51853,
+      "rank": 45
+    },
+    {
+      "article": "The_Body_(TV_series)",
+      "views": 51372,
+      "rank": 46
+    },
+    {
+      "article": "Teetotalism",
+      "views": 50876,
+      "rank": 47
+    },
+    {
+      "article": "Jensen_Huang",
+      "views": 48938,
+      "rank": 48
+    },
+    {
+      "article": "Constitution_(132nd_Amendment)_Bill,_2026",
+      "views": 48847,
+      "rank": 49
+    },
+    {
+      "article": "2026_Spanish_general_election",
+      "views": 48690,
+      "rank": 50
+    }
+  ],
+  "outlet_headlines": [
+    {
+      "outlet": "TechCrunch",
+      "title": "T. Rowe Price raises $880M for late-stage startups"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Inference startup Baseten raises $3B at $30B valuation"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The most important indicator in AI hasn’t turned red yet"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "YouTube TV’s base plan price is increasing by $7"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Silicon Valley, is this your king?"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Rumors of the encryption AI apocalypse keep coming"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "9 big moments from Jensen Huang’s hearing"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Congress to Jensen: Seriously?"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know."
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Ford issues massive recall after exhaust leaks kill two"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Flock's cameras are everywhere. Its customers are starting to disappear."
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist."
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Amazon just broke its own record for the largest launch contract in history"
+    }
+  ]
+}
