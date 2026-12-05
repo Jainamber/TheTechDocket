@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script id="ttd-theme">/* Theme toggle (T1) - the ONE approved inline script: light is the
+default for everyone; dark only by reader choice, remembered in localStorage.
+Owner-approved 2026-07-24. Gates D07/D18 pin it: this id, inline-only,
+under 1500 chars, no network. Runs pre-paint so there is no flash. */
+(function(){try{if(localStorage.getItem("ttd-theme")==="dark"){document.documentElement.setAttribute("data-theme","dark")}
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("themepill");if(!b){return}
+function cur(){return document.documentElement.getAttribute("data-theme")==="dark"}
+function paint(){b.setAttribute("aria-pressed",cur()?"true":"false")}
+b.addEventListener("click",function(){var d=!cur();if(d){document.documentElement.setAttribute("data-theme","dark")}else{document.documentElement.removeAttribute("data-theme")}
+try{localStorage.setItem("ttd-theme",d?"dark":"light")}catch(e){}paint()});paint()})}catch(e){}})()</script>
+<title>SpaceXSI $150.5B GPU Cloud: Google, Anthropic &amp; $10/hr Cuts</title>
+<meta name="description" content="SpaceX&#39;s SpaceXSI unit holds $150.5B in Google and Anthropic GPU deals, builds $74B in data centers, and cuts mid-size Blackwell spot pricing to $10–$12/hr.">
+<link rel="canonical" href="https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7M4KPLZK1B"></script>
+<script src="/assets/analytics.js" defer></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Tech Docket" href="https://thetechdocket.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Tech Docket">
+<meta property="og:title" content="SpaceXSI $150.5B GPU Cloud: Google, Anthropic &amp; $10/hr Cuts">
+<meta property="og:description" content="SpaceX&#39;s SpaceXSI unit holds $150.5B in Google and Anthropic GPU deals, builds $74B in data centers, and cuts mid-size Blackwell spot pricing to $10–$12/hr.">
+<meta property="og:url" content="https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/">
+<meta property="og:image" content="https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates-16x9.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Architectural comparison of SpaceXSI GPU cluster leases for Google and Anthropic alongside Oracle AI data center capex and Stable Gated DeltaNet-2 training stability">
+<meta property="og:locale" content="en_US">
+
+<meta property="article:published_time" content="2026-11-30T07:00:00+05:30">
+<meta property="article:modified_time" content="2026-11-30T07:00:00+05:30">
+<meta property="article:author" content="https://thetechdocket.com/authors/amber-jain/">
+<meta property="article:section" content="Chips &amp; Hardware">
+<meta property="article:tag" content="spacex">
+<meta property="article:tag" content="nvidia">
+<meta property="article:tag" content="google">
+<meta property="article:tag" content="anthropic">
+<meta property="article:tag" content="ai-infrastructure">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SpaceXSI $150.5B GPU Cloud: Google, Anthropic &amp; $10/hr Cuts">
+<meta name="twitter:description" content="SpaceX&#39;s SpaceXSI unit holds $150.5B in Google and Anthropic GPU deals, builds $74B in data centers, and cuts mid-size Blackwell spot pricing to $10–$12/hr.">
+<meta name="twitter:image" content="https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates-16x9.jpg">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/"}, "headline": "SpaceXSI $150.5B GPU Cloud: Google, Anthropic & $10/hr Cuts", "description": "SpaceX's SpaceXSI unit holds $150.5B in Google and Anthropic GPU deals, builds $74B in data centers, and cuts mid-size Blackwell spot pricing to $10–$12/hr.", "image": ["https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates-16x9.jpg", "https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates-4x3.jpg", "https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates-1x1.jpg"], "datePublished": "2026-11-30T07:00:00+05:30", "dateModified": "2026-11-30T07:00:00+05:30", "author": {"@type": "Person", "name": "Amber Jain", "url": "https://thetechdocket.com/authors/amber-jain/", "sameAs": ["https://news.ycombinator.com/user?id=Amber_Jain"]}, "publisher": {"@type": "Organization", "name": "The Tech Docket", "url": "https://thetechdocket.com/", "logo": {"@type": "ImageObject", "url": "https://thetechdocket.com/assets/logo-112x112.png", "width": 112, "height": 112}}, "citation": ["https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg", "https://dev.to/den0011/tech-layoffs-in-2026-what-the-open-data-actually-shows-4gki", "https://attacksurfacescan.com/blog/drupal-core-cve-2026-136716-kev", "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html", "https://www.mtfxgroup.com/tools/historical-currency-exchange-rates/usd-to-inr-rate/"], "keywords": "SpaceXSI GPU cloud Google Anthropic Blackwell pricing, spacex, nvidia, google, anthropic, ai-infrastructure"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetechdocket.com/"}, {"@type": "ListItem", "position": 2, "name": "Chips & Hardware", "item": "https://thetechdocket.com/topics/hardware/"}, {"@type": "ListItem", "position": 3, "name": "SpaceXSI $150.5B GPU Cloud: Google, Anthropic & $10/hr Cuts"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is SpaceX selling GPU compute to Google and Anthropic instead of training only its own frontier models?", "acceptedAnswer": {"@type": "Answer", "text": "Internal briefings and post-IPO filings indicate that management concluded leasing large-scale contiguous GPU clusters to rival frontier labs generates higher immediate cash flow than competing solely on model weights, turning the renamed SpaceXSI infrastructure division into the company's largest revenue generator."}}, {"@type": "Question", "name": "Why are mid-size GPU cluster spot rates falling while multi-billion-dollar hyperscaler leases keep climbing?", "acceptedAnswer": {"@type": "Answer", "text": "Frontier pretraining requires tens of thousands of GPUs wired together with non-blocking fabric inside a single contiguous power envelope, creating acute scarcity at the top end even as smaller clusters under a few thousand cards become plentiful on the spot rental market."}}, {"@type": "Question", "name": "What causes hybrid linear-attention models like Gated DeltaNet-2 to crash during long-context training?", "acceptedAnswer": {"@type": "Answer", "text": "When the recurrent state erasure operator is mathematically non-normal, small directional amplifications compound across tens of thousands of tokens until the hidden state overflows into not-a-number errors, a failure mode resolved by enforcing symmetric erasure and decay-regulated residual writes."}}]}</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "The Tech Docket", "url": "https://thetechdocket.com/", "logo": "https://thetechdocket.com/assets/logo-112x112.png", "email": "jainamber88@gmail.com", "sameAs": []}</script>
+<style>
+:root{--ink:#131519;--ink2:#3b414d;--muted:#646c7c;--bg:#ffffff;--soft:#f4f6fa;--line:#e4e8ef;--accent:#4348c8;--accent-ink:#32379e;--k-ai-models:#4338ca;--k-ai-tools:#0f766e;--k-big-tech:#7c3aed;--k-hardware:#b45309;--k-policy:#57534e;--k-explainers:#047857;--k-cybersecurity:#b91c1c;--k-jobs:#0369a1;--keep-bg:#fdf3d7;--keep-ink:#7a5c00;--t-ai-models:#ecedfb;--t-ai-tools:#e2f3f1;--t-big-tech:#f1e9fd;--t-hardware:#fbeedd;--t-policy:#efeeec;--t-explainers:#e1f4ec;--t-cybersecurity:#fee2e2;--t-jobs:#e0f2fe;--fu:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--fs:Georgia,"Iowan Old Style","Times New Roman",serif;--fm:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--fu);color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent-ink)}
+h1,h2,h3{text-wrap:balance}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+@media (prefers-reduced-motion:no-preference){a,nav.hubs a,.share a{transition:color .12s ease,background-color .12s ease,border-color .12s ease}}
+.skip{position:absolute;left:-999px;top:0;z-index:9;background:var(--accent);color:#fff;font-weight:700;font-size:14px;padding:9px 16px;border-radius:0 0 10px 0;text-decoration:none}
+.skip:focus{left:0}
+header.site{border-bottom:1px solid var(--line);background:var(--bg)}
+header.site::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#4348c8,#818cf8 22%,#5eead4 42%,#c4b5fd 60%,#fbbf24 79%,#34d399 100%)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+.brandbar{display:flex;align-items:baseline;gap:14px;padding:21px 0 4px;flex-wrap:wrap}
+.brand{font-size:29px;font-weight:800;letter-spacing:-.7px;color:var(--ink);text-decoration:none}
+.brand b{color:var(--accent)}
+.tagline{color:var(--muted);font-family:var(--fm);font-size:11.5px;letter-spacing:.01em}
+nav.hubs{display:flex;gap:0 24px;flex-wrap:wrap;padding:4px 0 0;font-family:var(--fm);font-size:13px}
+nav.hubs a{text-decoration:none;color:var(--ink2);font-weight:500;padding:6px 0 11px;border-bottom:2px solid transparent;margin-bottom:-1px}
+nav.hubs a:hover{color:var(--accent-ink);border-color:var(--line)}
+nav.hubs a[aria-current]{color:var(--accent-ink);border-color:var(--accent);font-weight:700}
+.nl-short{display:none}
+.themepill{margin-left:auto;display:inline-flex;align-self:center;border:1px solid var(--line);border-radius:99px;overflow:hidden;cursor:pointer;font-family:var(--fm);font-size:10.5px;background:transparent;padding:0;line-height:1}
+.themepill span{padding:6px 12px;color:var(--muted)}
+.themepill .tp-l{background:var(--ink);color:var(--bg);font-weight:700}
+html[data-theme=dark] .themepill .tp-l{background:transparent;color:var(--muted);font-weight:400}
+html[data-theme=dark] .themepill .tp-d{background:var(--ink);color:var(--bg);font-weight:700}
+@media (max-width:560px){.brandbar{position:relative;padding-right:86px}.brand{font-size:23.5px}.themepill{position:absolute;right:0;top:21px;margin-left:0}.themepill span{padding:5px 9px;font-size:9.5px}}
+main{padding:32px 0 46px}
+.kicker{font-family:var(--fm);font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-ink);text-decoration:none}
+a.kicker:hover{text-decoration:underline;text-decoration-thickness:2px}
+.k-ai-models{color:var(--k-ai-models)}.k-ai-tools{color:var(--k-ai-tools)}.k-big-tech{color:var(--k-big-tech)}.k-hardware{color:var(--k-hardware)}.k-policy{color:var(--k-policy)}.k-explainers{color:var(--k-explainers)}.k-cybersecurity{color:var(--k-cybersecurity)}.k-jobs{color:var(--k-jobs)}
+.dt{color:var(--muted);font-family:var(--fm);font-size:11.5px;font-weight:400}
+.no{font-family:var(--fm);font-size:12px;font-weight:400;color:var(--muted);padding-top:3px}
+.home .tagline{display:none}
+.home-h1{margin:6px 0 34px;max-width:58ch}
+.hh-name{display:block;font-family:var(--fm);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 8px}
+.hh-tag{display:block;font-family:var(--fs);font-size:clamp(22px,3vw,29px);font-weight:700;letter-spacing:-.2px;line-height:1.22;color:var(--ink)}
+.itile{display:inline-flex;align-items:center;justify-content:center;flex:none;border-radius:14px;background:var(--tile-bg,var(--soft));color:var(--tile-ink,var(--accent));box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 16%,transparent);text-decoration:none}
+.itile svg{width:46%;height:46%;display:block}
+.i-ai-models{--tile-bg:var(--t-ai-models);--tile-ink:var(--k-ai-models)}.i-ai-tools{--tile-bg:var(--t-ai-tools);--tile-ink:var(--k-ai-tools)}.i-big-tech{--tile-bg:var(--t-big-tech);--tile-ink:var(--k-big-tech)}.i-hardware{--tile-bg:var(--t-hardware);--tile-ink:var(--k-hardware)}.i-policy{--tile-bg:var(--t-policy);--tile-ink:var(--k-policy)}.i-explainers{--tile-bg:var(--t-explainers);--tile-ink:var(--k-explainers)}.i-cybersecurity{--tile-bg:var(--t-cybersecurity);--tile-ink:var(--k-cybersecurity)}.i-jobs{--tile-bg:var(--t-jobs);--tile-ink:var(--k-jobs)}
+.feature{display:grid;grid-template-columns:1fr;gap:18px 34px;margin:0 0 16px;align-items:center;padding:22px 22px 24px;border-radius:18px;background:color-mix(in srgb,var(--tile-bg,var(--soft)) 55%,var(--bg))}
+.feature .itile{width:72px;height:72px;border-radius:18px}
+.feature a.t{display:block;font-family:var(--fs);font-size:clamp(26px,3.5vw,37px);font-weight:700;letter-spacing:-.3px;line-height:1.13;color:var(--ink);text-decoration:none;margin:10px 0 0}
+.feature a.t:hover{color:var(--accent-ink)}
+.feature .dek{color:var(--ink2);font-family:var(--fs);font-size:17px;line-height:1.6;margin:12px 0 0;max-width:56ch}
+@media (min-width:860px){.feature{grid-template-columns:1fr auto;padding:30px 36px 32px}.feature .f-text{order:-1}.feature .itile{width:132px;height:132px;border-radius:30px}.feature .itile svg{width:50%;height:50%}}
+h2.sect{font-family:var(--fm);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px;margin:40px 0 4px}
+h2.sect::before{content:"";display:inline-block;width:18px;height:3px;border-radius:2px;background:var(--accent);margin-right:10px;vertical-align:3px}
+.grid{display:grid;grid-template-columns:1fr}
+.card{display:grid;grid-template-columns:26px 64px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.card .itile{width:64px;height:64px;border-radius:15px}
+.kline{display:block;margin:0 0 7px}
+.card a.t{font-family:var(--fs);font-weight:700;text-decoration:none;color:var(--ink);font-size:20px;line-height:1.28;letter-spacing:-.2px;display:block}
+.card a.t:hover{color:var(--accent-ink)}
+.card .d{color:var(--muted);font-size:14.5px;line-height:1.55;margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:560px){.card{grid-template-columns:44px 1fr;gap:6px 14px;padding:17px 0}.card .no{display:none}.card .itile{width:44px;height:44px;border-radius:11px}.card a.t{font-size:18.5px;line-height:1.28}.card .d{display:-webkit-box;margin-top:7px}.card .kline{margin-bottom:6px}}
+.alllink{display:inline-block;margin:20px 0 0;font-family:var(--fm);font-weight:700;font-size:13px;color:var(--accent-ink);text-decoration:none}
+.alllink:hover{text-decoration:underline}
+article.post{max-width:660px;margin:0 auto}
+.crumbs{font-family:var(--fm);font-size:11.5px;color:var(--muted);margin:0 0 18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumbs a{color:var(--muted)}
+.crumbs a:hover{color:var(--accent-ink)}
+.postkick{display:inline-block;margin:0 0 10px}
+h1{font-family:var(--fs);font-size:clamp(31px,5vw,44px);line-height:1.14;letter-spacing:-.4px;margin:.15em 0 .4em}
+.byline{display:flex;gap:9px;align-items:center;color:var(--muted);font-family:var(--fm);font-size:12px;margin:0 0 26px;flex-wrap:wrap}
+.byline a{font-weight:600;color:var(--ink2)}
+.hero-ico{margin:0 0 14px}
+.hero-ico .itile{width:60px;height:60px;border-radius:16px}
+.post h2{font-family:var(--fs);font-size:25.5px;margin:1.7em 0 .5em;letter-spacing:-.2px;line-height:1.25}
+.post h3{font-family:var(--fs);font-size:20px;margin:1.4em 0 .4em}
+.post p,.post li{font-family:var(--fs);font-size:17.5px;line-height:1.78}
+.post p{text-wrap:pretty}
+.post li{margin-bottom:.35em}
+.post a{text-underline-offset:3px;text-decoration-thickness:1px}
+.post img{max-width:100%;height:auto;border-radius:10px}
+.post table{border-collapse:collapse;width:100%;font-family:var(--fu);font-size:14.5px;margin:1.4em 0;line-height:1.5}
+.post th,.post td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+.post th{background:var(--soft);font-family:var(--fm);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+.post blockquote{border-left:3px solid var(--accent);margin:1.4em 0;padding:.5em 1.2em;color:var(--ink2);background:var(--soft);border-radius:0 10px 10px 0;font-style:italic}
+.answer-first{font-size:18px;line-height:1.68;color:var(--ink2);background:var(--soft);border-left:4px solid var(--accent);padding:16px 20px 17px;border-radius:0 12px 12px 0}
+.answer-first::before{content:"The Signal";display:block;font:700 10.5px/1 var(--fm);letter-spacing:.15em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 9px;font-style:normal}
+.disclaimer,.methodology{font-family:var(--fu);font-size:13.5px;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:26px 0;line-height:1.6}
+.sources{margin-top:36px;border-top:1px solid var(--line);padding-top:18px}
+.sources h2,.post h2#faq,.related h2.sect{font-family:var(--fm);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:.2em 0 .8em;line-height:1.4}
+.sources h2::before,.post h2#faq::before{content:"";display:inline-block;width:18px;height:3px;border-radius:2px;background:var(--accent);margin-right:10px;vertical-align:3px}
+.post h2#faq{margin-top:2.2em;border-bottom:1px solid var(--line);padding-bottom:10px}
+.sources ol{padding-left:20px;font-family:var(--fu);font-size:14.5px;line-height:1.7;color:var(--ink2)}
+.sources li{margin-bottom:5px}
+.share{display:flex;gap:9px;flex-wrap:wrap;margin:30px 0;font-family:var(--fm);font-size:12px}
+.share a{border:1px solid var(--line);border-radius:99px;padding:7px 14px;text-decoration:none;font-weight:500;color:var(--ink2);background:transparent}
+.share a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.related{margin-top:8px}
+.cardlist{list-style:none;padding:0;margin:0;display:block}
+.cardlist li{border-bottom:1px solid var(--line);padding:15px 2px;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
+.cardlist .itile{width:44px;height:44px;border-radius:11px}
+.related .cardlist li{display:block}
+.cardlist a.t{font-family:var(--fs);font-weight:700;text-decoration:none;color:var(--ink);font-size:18px;line-height:1.32}
+.cardlist a.t:hover{color:var(--accent-ink)}
+.cardlist .m{color:var(--muted);font-size:13px;margin-top:5px;line-height:1.5}
+.listh1{font-size:clamp(26px,4vw,34px)}
+.intro{color:var(--muted);font-family:var(--fs);max-width:660px;margin:.2em 0 0;font-size:16.5px}
+.empty{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:18px 20px;color:var(--muted);max-width:560px}
+.docketstrip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(232px,262px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:16px 2px 18px;margin:0 -2px}
+.docketstrip .dcard{scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-top:3px solid var(--rail,var(--accent));border-radius:12px;background:var(--soft);padding:14px 16px 15px;text-decoration:none;min-height:120px}
+.dcard .dtt{font-family:var(--fs);font-weight:700;color:var(--ink);font-size:16.5px;line-height:1.32;letter-spacing:-.1px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.dcard .dsrc{margin-top:auto;color:var(--muted);font-family:var(--fm);font-size:11px}
+.dcard:hover{border-bottom-color:var(--accent)}
+.dcard.dmore{justify-content:center;border-top-color:var(--line);background:transparent;font-family:var(--fm);font-weight:700;font-size:13px;color:var(--accent-ink)}
+.docketpage .dockh1{margin:.1em 0 .3em}
+.dockh1 .dash{display:inline-block;width:26px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--k-ai-models),var(--k-hardware),var(--k-explainers));margin-right:12px;vertical-align:8px}
+.docketpage .dateline{color:var(--muted);font-family:var(--fm);font-size:12px;margin:0 0 8px}
+.docketlist{list-style:none;margin:24px 0 0;padding:0}
+.dentry{position:relative;border-top:1px solid var(--line);padding:22px 8px 22px 74px}
+.docketlist.show-mom .dentry{padding-right:96px}
+.dentry:first-child{border-top:0}
+.dentry:last-child{border-bottom:1px solid var(--line)}
+.dentry::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--rail,var(--accent))}
+.dentry .dno{position:absolute;left:16px;top:22px;font-family:var(--fm);font-size:27px;font-weight:400;line-height:1;letter-spacing:-1px;font-variant-numeric:tabular-nums;color:var(--rail,var(--muted))}
+.dentry h2{font-family:var(--fs);font-size:21px;line-height:1.26;margin:0 0 8px;letter-spacing:-.2px}
+.dentry h2 a{text-decoration:none;color:var(--ink)}
+.dentry h2 a:hover{color:var(--accent-ink)}
+.dentry .ddek{margin:0 0 9px;font-family:var(--fs);font-size:16.5px;line-height:1.6;color:var(--ink2);max-width:62ch}
+.dentry .ddek strong{color:var(--ink);font-weight:700}
+.dwhy{margin:0 0 8px;font-size:14.5px;line-height:1.55;color:var(--ink2);max-width:64ch}
+.dwhy .lab{font-family:var(--fm);font-size:10px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--accent-ink);margin-right:8px}
+.dwhy.cp .lab{color:var(--k-hardware)}
+.dentry .dmeta{margin:0;color:var(--muted);font-family:var(--fm);font-size:11.5px}
+.dentry .dmeta a{color:var(--muted)}
+.dmom{position:absolute;right:6px;top:23px;font-family:var(--fm);font-size:11px;color:var(--k-explainers);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.dlead{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bg);background:var(--accent);border-radius:4px;padding:2px 7px;margin-left:6px;vertical-align:1px;display:inline-block;white-space:nowrap}
+.dtag{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:1px;display:inline-block;white-space:nowrap}
+.dpick{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);border:1px solid var(--accent);border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:1px;display:inline-block;white-space:nowrap}
+.dfoot{color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);margin-top:28px;padding:16px 2px 0;max-width:76ch;line-height:1.65}
+.dfoot a{color:var(--muted);text-decoration:underline}
+.swipehint{display:none;color:var(--muted);font-family:var(--fm);font-size:11px;margin:4px 0 0}
+.docketline{font-family:var(--fm);font-size:12.5px;font-weight:700;margin:24px 0 0}
+.dstat{margin:0 0 9px;font-family:var(--fm);font-size:19px;font-weight:700;letter-spacing:-.4px;color:var(--rail,var(--accent-ink));font-variant-numeric:tabular-nums}
+.dcomm{margin:0 0 8px;font-family:var(--fs);font-style:italic;font-size:14px;line-height:1.55;color:var(--muted);border-left:2px solid var(--line);padding-left:10px;max-width:60ch}
+.dcomm .dattr{font-family:var(--fm);font-size:10.5px;font-style:normal;white-space:nowrap}
+.dkeep{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--keep-ink);background:var(--keep-bg);border-radius:4px;padding:2px 7px;margin-left:6px;vertical-align:1px;display:inline-block;white-space:nowrap}
+.dshare{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 0;font-family:var(--fm);font-size:10.5px}
+.dshare a{border:1px solid var(--line);border-radius:99px;padding:4px 11px;text-decoration:none;font-weight:500;color:var(--muted)}
+.dshare a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.showrow{color:var(--muted);font-family:var(--fm);font-size:11.5px;margin:2px 0 8px;line-height:1.95}
+.showrow .lab{letter-spacing:.09em;text-transform:uppercase;font-size:10.5px}
+.showrow a{color:var(--muted);text-decoration:none}
+.showrow a:hover{color:var(--accent-ink)}
+.showrow a.on{color:var(--accent-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.deckgrid{columns:3 260px;column-gap:16px;margin:16px 0 0}
+.deckcard{break-inside:avoid;border:1px solid var(--line);border-top:3px solid var(--rail,var(--accent));border-radius:12px;background:var(--soft);padding:15px 17px 13px;margin:0 0 16px}
+.deckcard .kline{margin:0 0 4px}
+.deckcard h2{font-family:var(--fs);font-size:18.5px;line-height:1.3;margin:6px 0 8px;letter-spacing:-.2px}
+.deckcard h2 a{text-decoration:none;color:var(--ink)}
+.deckcard h2 a:hover{color:var(--accent-ink)}
+.deckcard .ddek{font-family:var(--fs);font-size:14.5px;line-height:1.55;margin:0 0 9px;color:var(--ink2)}
+.deckcard .ddek strong{color:var(--ink)}
+.deckcard .dstat{font-size:17px;margin:0 0 7px}
+.deckcard .dmeta{color:var(--muted);font-family:var(--fm);font-size:10.5px;margin:0;line-height:1.6}
+.deckcard .dmeta a{color:var(--muted)}
+.deckcard .dcdate{float:right;font-family:var(--fm);font-size:10.5px;color:var(--muted);text-decoration:none;font-variant-numeric:tabular-nums}
+.deckcard .dcdate:hover{color:var(--accent-ink)}
+@media (max-width:719px){
+nav.hubs{flex-wrap:wrap;overflow-x:visible;gap:2px 14px;padding:6px 0 8px;mask-image:none;-webkit-mask-image:none;font-size:12.5px}
+nav.hubs a{flex:0 0 auto;white-space:nowrap;padding:4px 0 6px;margin-bottom:0}
+.nl-full{display:none}
+.nl-short{display:inline}
+.docketlist{display:flex;overflow-x:auto;gap:14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scroll-padding-left:2px;padding:10px 2px 16px}
+.dentry{flex:0 0 88%;scroll-snap-align:start;scroll-snap-stop:always;border:1px solid var(--line);border-radius:14px;background:var(--soft);padding:16px 17px 18px;overflow:hidden;min-height:min(66svh,560px);display:flex;flex-direction:column}
+.dentry>div{display:flex;flex-direction:column;flex:1;min-height:0}
+.dentry .dshare{margin-top:auto;padding-top:12px}
+.dentry:last-child{border-bottom:1px solid var(--line)}
+.dentry::before{left:0;right:0;top:0;bottom:auto;width:auto;height:5px;border-radius:0}
+.dentry .dno{position:static;display:block;font-size:30px;margin:0 0 8px}
+.dentry h2{font-size:19px}
+.dentry .ddek,.dwhy{max-width:none}
+.dmom{position:static;display:inline-block;margin:6px 0 0}
+.swipehint{display:block}
+}
+@supports selector(::scroll-marker){
+@media (max-width:719px){
+.docketlist{scroll-marker-group:after}
+.docketlist::scroll-marker-group{display:flex;justify-content:center;gap:7px;padding:12px 0 2px}
+.dentry::scroll-marker{content:"";width:7px;height:7px;border-radius:99px;background:var(--line)}
+.dentry::scroll-marker:target-current{background:var(--accent);width:16px}
+.dentry::scroll-marker:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.swipehint{display:none}
+}
+}
+footer.site{border-top:1px solid var(--line);margin-top:60px;padding:30px 0 48px;color:var(--muted);font-size:13.5px}
+footer.site nav{display:flex;gap:8px 24px;flex-wrap:wrap;margin-bottom:14px;font-family:var(--fm);font-size:12.5px}
+footer.site a{color:var(--muted);text-decoration:none}
+footer.site a:hover{color:var(--accent-ink);text-decoration:underline}
+footer.site p{margin:0;max-width:74ch;line-height:1.65}
+footer.site p a{text-decoration:underline}
+.standfirst{font-family:var(--fs);font-size:19px;line-height:1.56;color:var(--ink2);margin:2px 0 18px;max-width:33em}
+.toc{margin:0 0 28px;padding:15px 19px 13px;background:var(--soft);border:1px solid var(--line);border-radius:12px}
+.toclabel{display:block;font-family:var(--fm);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 9px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t;column-width:250px;column-gap:28px}
+.toc li{counter-increment:t;margin:0 0 6px;font-size:14px;line-height:1.45;break-inside:avoid}
+.toc li::before{content:counter(t,decimal-leading-zero);font-family:var(--fm);font-size:10.5px;color:var(--muted);margin-right:8px}
+.toc a{color:var(--ink2);text-decoration:none;font-weight:600}
+.toc a:hover{color:var(--accent-ink);text-decoration:underline}
+.post h2[id]{scroll-margin-top:14px}
+.body>p:first-of-type::first-letter{font-family:var(--fs);float:left;font-size:3.1em;line-height:.82;padding:5px 9px 0 0;font-weight:700;color:var(--ink)}
+.body>p:last-child::after{content:" ■";color:var(--accent);font-size:.7em;vertical-align:1px}
+.docketstrip{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.docketstrip::-webkit-scrollbar{height:8px}
+.docketstrip::-webkit-scrollbar-thumb{background:var(--line);border-radius:99px}
+.docketstrip::-webkit-scrollbar-track{background:transparent}
+@media (max-width:560px){.post table{display:block;overflow-x:auto}.post th,.post td{min-width:118px}}
+html[data-theme=dark]{--ink:#e9ebf2;--ink2:#c4cad7;--muted:#98a1b3;--bg:#0d0f14;--soft:#161a22;--line:#252b37;--accent:#818cf8;--accent-ink:#a5b0ff;--k-ai-models:#a5b0ff;--k-ai-tools:#5eead4;--k-big-tech:#c4b5fd;--k-hardware:#fbbf24;--k-policy:#b8b2ab;--k-explainers:#6ee7b7;--k-cybersecurity:#f87171;--k-jobs:#38bdf8;--keep-bg:#2c2612;--keep-ink:#e3c76a;--t-ai-models:#1c1f36;--t-ai-tools:#0f2624;--t-big-tech:#241b38;--t-hardware:#2d2113;--t-policy:#24221f;--t-explainers:#0f2820}
+html[data-theme=dark] .skip{color:#0d0f14}
+.nl{border:1px solid var(--line);background:var(--soft);border-radius:12px;padding:20px 22px;margin:40px 0}
+.nl h2{margin:0 0 5px;font-family:var(--fs);font-size:20px;letter-spacing:-.2px;line-height:1.25}
+.nl p{margin:0 0 14px;color:var(--ink2);font-size:14.5px;max-width:60ch}
+.nl form{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.nl label{font-family:var(--fm);font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);flex:1 0 100%}
+.nl input[type=email]{flex:1 1 250px;min-width:0;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 13px}
+.nl input[type=email]::placeholder{color:var(--muted)}
+.nl button{font-family:var(--fm);font-size:13px;font-weight:700;letter-spacing:.02em;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:11px 20px;cursor:pointer}
+.nl button:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+.nl .fine{margin:11px 0 0;font-family:var(--fm);font-size:11px;color:var(--muted)}
+html[data-theme=dark] .nl button{color:#0d0f14}
+</style>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <div class="brandbar">
+      <a class="brand" href="/">The Tech <b>Docket</b></a>
+      <span class="tagline">Daily signal on tech &amp; AI — what the world is searching, and why</span>
+      <button id="themepill" class="themepill" type="button" aria-pressed="false" aria-label="Toggle dark theme"><span class="tp-l">Light</span><span class="tp-d">Dark</span></button>
+    </div>
+    <nav class="hubs" aria-label="Topics">
+      <a class="navdocket" href="/docket/">Today's Docket</a><a class="navdeck" href="/deck/">The Deck</a><a href="/topics/jobs/"><span class="nl-full">Tech Jobs &amp; Layoffs</span><span class="nl-short">Tech Jobs &amp; Layoffs</span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+
+<article class="post">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> / <a href="/topics/hardware/">Chips &amp; Hardware</a> / <span>SpaceXSI $150.5B GPU Cloud: Google, Anthropic &amp; $10/hr Cuts</span>
+  </nav>
+  <div class="hero-ico"><span class="itile i-hardware"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 6a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -12"/><path d="M9 9h6v6h-6l0 -6"/><path d="M3 10h2"/><path d="M3 14h2"/><path d="M10 3v2"/><path d="M14 3v2"/><path d="M21 10h-2"/><path d="M21 14h-2"/><path d="M14 21v-2"/><path d="M10 21v-2"/></svg></span></div>
+  <a class="kicker postkick k-hardware" href="/topics/hardware/">Chips &amp; Hardware</a>
+  <h1>SpaceXSI $150.5B GPU Cloud: Google, Anthropic &amp; $10/hr Cuts</h1>
+  <div class="standfirst">SpaceX&#39;s SpaceXSI unit holds $150.5B in Google and Anthropic GPU deals, builds $74B in data centers, and cuts mid-size Blackwell spot pricing to $10–$12/hr.</div>
+  <div class="byline">
+    <span>By <a href="https://thetechdocket.com/authors/amber-jain/">Amber Jain</a></span>
+    <span>·</span>
+    <time datetime="2026-11-30T07:00:00+05:30">Published November 30, 2026</time>
+    
+    <span>·</span><span>7 min read</span>
+  </div>
+  <div class="disclaimer" role="note"><strong>Note:</strong> This article covers financial technology for general information only — it is not investment, tax or financial advice. Consult a qualified adviser before financial decisions.</div>
+
+  
+  <nav class="toc" aria-label="Contents">
+    <span class="toclabel">Contents</span>
+    <ol><li><a href="#inside-spacexsi-1505-billion-in-google-and-anthropic-gpu-leases">Inside SpaceXSI: $150.5 Billion in Google and Anthropic GPU Leases</a></li><li><a href="#why-long-context-training-crashes-stable-gated-deltanet-2-at-token-52736">Why Long-Context Training Crashes: Stable Gated DeltaNet-2 at Token 52,736</a></li><li><a href="#from-payroll-to-data-centers-oracles-162-capex-surge-and-cisas-nov-30-patch-cliff">From Payroll to Data Centers: Oracle’s 162% Capex Surge and CISA’s Nov 30 Patch Cliff</a></li><li><a href="#the-india-angle-landed-blackwell-spot-gpu-math-for-bengaluru-and-hyderabad-ai-labs">The India Angle: Landed Blackwell Spot GPU Math for Bengaluru and Hyderabad AI Labs</a></li><li><a href="#what-to-watch">What to Watch</a></li></ol>
+  </nav>
+  
+
+  <div class="body"><p>SpaceX&rsquo;s renamed AI infrastructure division, <strong>SpaceXSI</strong>, now generates more than half of the company&rsquo;s post-IPO revenue—anchored by up to <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">$120.5 billion in compute contracts with Anthropic and a $30 billion, 110,000-GPU lease with Google</a>. Even as contiguous frontier cluster rents climb, SpaceXSI cut mid-size Nvidia Blackwell spot rates to <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">$10–$12 per hour</a>, reshaping cloud GPU economics.</p>
+<h2 id="inside-spacexsi-1505-billion-in-google-and-anthropic-gpu-leases">Inside SpaceXSI: $150.5 Billion in Google and Anthropic GPU Leases</h2>
+<p>SpaceX&rsquo;s regulatory filings and Elon Musk&rsquo;s November 28 confirmation reveal that Google wants to expand its existing <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">$30 billion (<code>$920 million/month</code>) lease covering 110,000 Nvidia GPUs, while Anthropic holds contracts worth up to $120.5 billion (<code>~$3.1 billion/month</code>)</a> once full capacity delivers in December 2026.</p>
+<p>Following SpaceX&rsquo;s June 2026 public listing—a milestone we tracked earlier in <a href="/articles/google-spacex-stake-94-billion/">Google&rsquo;s SpaceX Stake: What the $94.1 Billion Filing Shows</a>—the company renamed its AI compute arm <strong>SpaceXSI</strong> and committed more than <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">$74 billion toward new data center campuses across Texas and Arizona</a>. Google&rsquo;s current multi-year agreement runs from October 2026 through June 2029 at <strong>$920 million per month</strong> (roughly <strong>$30 billion</strong> total) for <strong>110,000 Nvidia GPUs</strong>, host CPUs, memory, and networking, with an mutual <strong>90-day termination notice</strong> clause.</p>
+<p>What makes SpaceXSI&rsquo;s pricing disclosure essential for infrastructure buyers is the sharp bifurcation between mega-clusters and mid-tier allocations. As Musk and SemiAnalysis noted on November 28–29, rental pricing continues to rise for massive, contiguous training clusters above 50,000 GPUs, whereas orders below <strong>5,000 GPUs</strong> are getting cheaper—prompting SpaceXSI to cut spot pricing on mid-size Blackwell clusters to <strong>$10 to $12 per GPU-hour</strong> while shopping a separate <strong>50,000-card H200 cluster</strong> to enterprise buyers (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community AI Daily Digest</a>). That dynamic extends the hyperscaler financing loops we examined in <a href="/articles/nvidia-circular-financing-inside-530b-demand-engine/">Nvidia Circular Financing: Inside the $530B Demand Engine</a> and <a href="/articles/amd-anthropic-deal-mi450/">AMD&rsquo;s $5B Anthropic Deal: 2GW of MI450 Chips, Explained</a>.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Infrastructure / Architecture Milestone (Nov 29–30, 2026)</th>
+<th style="text-align: left;">Cluster Scale / Model Footprint</th>
+<th style="text-align: left;">Verified Financial or Technical Metric</th>
+<th style="text-align: left;">Primary Operational Takeaway</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>SpaceXSI — Anthropic Frontier Compute Contract</strong></td>
+<td style="text-align: left;">Contiguous mega-cluster (full delivery Dec 2026)</td>
+<td style="text-align: left;">Up to <strong>$120.5B</strong> total at <strong>~$3.1B/month</strong> (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community</a>)</td>
+<td style="text-align: left;">Largest single customer of SpaceXSI, driving &gt;50% of SpaceX post-IPO revenue</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SpaceXSI — Google Cloud GPU Lease &amp; Spot Tier</strong></td>
+<td style="text-align: left;"><strong>110,000 Nvidia GPUs</strong> (Oct 2026–Jun 2029) + <strong>50,000-card H200</strong> block</td>
+<td style="text-align: left;"><strong>$30B</strong> (<code>$920M/mo</code>, 90-day exit); mid-size Blackwell spot cut to <strong>$10–$12/hr</strong> (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community</a>)</td>
+<td style="text-align: left;">Sub-5,000 GPU clusters get cheaper even as &gt;50K contiguous fabric commands a premium</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Oracle Cloud Infrastructure (OCI) Payroll-to-Capex Shift</strong></td>
+<td style="text-align: left;">Global cloud campuses (FY26 actuals &amp; FY27 guidance)</td>
+<td style="text-align: left;">Headcount <strong>-13%</strong> (<code>-21,000</code> to <code>141,000</code>) vs. capex <strong>+162% to $55.7B</strong>; <strong>$90–$95B</strong> FY27 capex (<a href="https://dev.to/den0011/tech-layoffs-in-2026-what-the-open-data-actually-shows-4gki" rel="noopener" target="_blank">DEV Community</a>)</td>
+<td style="text-align: left;">OCI revenue surged <strong>93% to $5.8B/quarter</strong> as payroll dollars shifted directly into GPU capex</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>MemTensor Stable Gated DeltaNet-2 (<code>arXiv:2611.34051</code>)</strong></td>
+<td style="text-align: left;"><strong>1.6B</strong> params trained on <strong>83B</strong> tokens (3:1 hybrid linear/full attention)</td>
+<td style="text-align: left;">Fixes <strong>3/8</strong> pretrain &amp; <strong>4/8</strong> post-train <code>NaN</code> crashes (token <strong>52,736</strong> overflow); <strong>+6.8 RULER</strong> at <strong>128K</strong> (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community</a>)</td>
+<td style="text-align: left;">Symmetric erasure prevents recurrent state blowups during long-context training</td>
+</tr>
+</tbody>
+</table>
+<h2 id="why-long-context-training-crashes-stable-gated-deltanet-2-at-token-52736">Why Long-Context Training Crashes: Stable Gated DeltaNet-2 at Token 52,736</h2>
+<p>Renting cheaper Blackwell clusters only saves money if long-context training runs actually converge: MemTensor&rsquo;s new <strong>Stable Gated DeltaNet-2 (<code>arXiv:2611.34051</code>)</strong> study proves that baseline Gated DeltaNet-2 (<code>GDN-2</code>) suffered fatal <code>NaN</code> crashes in <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">3 of 8 pretraining runs and 4 of 8 post-training runs, overflowing its recurrent state at token 52,736 on training step 2,058</a>.</p>
+<p>Hybrid linear-attention architectures—which interleave three linear-attention layers with one full-attention layer to keep long-sequence key-value memory compact—have become the default blueprint for efficient 128K-to-1M context models. However, when <code>GDN-2</code> introduced independent channel-wise control over state erasure and writing, its erase operator became mathematically non-normal. Across sequences past 50,000 tokens, tiny directional gains in the reading and modification axes multiplied exponentially until the fixed-size recurrent state overflowed floating-point limits (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community AI Daily Digest</a>).</p>
+<p>To eliminate those crashes without sacrificing in-context retrieval, the researchers introduced two architectural patches across <strong>1.6 billion-parameter</strong> models trained on <strong>83 billion tokens</strong>: <strong>symmetric erasure</strong> (forcing state propagation to remain strictly non-expansive) and <strong>decay-regulated residual writing</strong>. In 128K-context recurrent evaluations, the stabilized variant trained with zero <code>NaN</code> failures and gained <strong>+6.8 points on average RULER score</strong> while preserving downstream accuracy (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community AI Daily Digest</a>).</p>
+<h2 id="from-payroll-to-data-centers-oracles-162-capex-surge-and-cisas-nov-30-patch-cliff">From Payroll to Data Centers: Oracle&rsquo;s 162% Capex Surge and CISA&rsquo;s Nov 30 Patch Cliff</h2>
+<p>Across enterprise technology, the <strong>$74 billion</strong> SpaceXSI buildout mirrors a stark balance-sheet reallocation documented on November 29: Oracle reduced full-time headcount by <a href="https://dev.to/den0011/tech-layoffs-in-2026-what-the-open-data-actually-shows-4gki" rel="noopener" target="_blank">13% (<code>21,000</code> net roles, from <code>162,000</code> to <code>141,000</code>) in FY26 while boosting capital expenditure 162% to $55.7 billion and guiding $90–$95 billion for FY27</a>.</p>
+<p>Internal workforce documents show that inside Oracle&rsquo;s America Cloud Infrastructure unit, <strong>546 of 7,185 covered employees</strong> were cut—with <strong>Software Developer III</strong> as the single most impacted title—even as quarterly cloud infrastructure revenue climbed <strong>93% to $5.8 billion</strong> (<a href="https://dev.to/den0011/tech-layoffs-in-2026-what-the-open-data-actually-shows-4gki" rel="noopener" target="_blank">DEV Community Open Layoff Data Audit</a>). Across all US industries, Challenger logged <strong>121,401 AI-cited job cuts</strong> from January through October 2026 (out of <strong>617,189</strong> total announced cuts), while Stanford&rsquo;s Digital Economy Lab found employment of <strong>22-to-25-year-olds</strong> in AI-exposed software roles sits <strong>19% below baseline</strong> and Anthropic reported junior share on its technical teams fell from <strong>21% to 14%</strong> since early 2025 (<a href="https://dev.to/den0011/tech-layoffs-in-2026-what-the-open-data-actually-shows-4gki" rel="noopener" target="_blank">DEV Community Open Layoff Data Audit</a>).</p>
+<p>Shrinking infrastructure and operations teams also increases exposure to perimeter security debt. Today—<strong>Monday, November 30, 2026</strong>—is CISA&rsquo;s mandatory federal remediation deadline under <strong>BOD 26-04</strong> and <strong>BOD 22-01</strong> for three actively exploited vulnerabilities added to the Known Exploited Vulnerabilities catalog on November 27:
+- <strong>Drupal Core <code>CVE-2026-136716</code> (CVSS 9.8, CWE-754):</strong> An unauthenticated access-bypass flaw in the exposed Drupal installer allowing full administrator site takeover on production instances left in unusual or incomplete installation states (<a href="https://attacksurfacescan.com/blog/drupal-core-cve-2026-136716-kev" rel="noopener" target="_blank">Attack Surface Scan</a>).
+- <strong>OSGeo GeoServer <code>CVE-2026-120705</code> (CVSS 8.6) &amp; <code>CVE-2026-129243</code> (CVSS 8.8):</strong> An unauthenticated XML injection in <code>GetFeatureById</code> (<code>CVE-2026-120705</code>, reported by Eye Security and probed in the wild per watchTowr) and a service-prefix authorization bypass (<code>CVE-2026-129243</code>, using prefixes like <code>x/WFS</code>) that chain into unauthenticated remote code execution (<a href="https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html" rel="noopener" target="_blank">Security Affairs</a>).</p>
+<p>Meanwhile, SAP confirmed on November 26–27 under internal codename <strong>Project Granite</strong> that it restricted GitHub access, suspended automated build pipelines, and rotated code-signing keys after attackers reportedly used stolen employee authentication tokens to copy and alter GitHub source code—the third major vendor developer-token breach this season after 1Password and Grafana (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community AI Daily Digest</a>).</p>
+<h2 id="the-india-angle-landed-blackwell-spot-gpu-math-for-bengaluru-and-hyderabad-ai-labs">The India Angle: Landed Blackwell Spot GPU Math for Bengaluru and Hyderabad AI Labs</h2>
+<p>For Indian AI model labs, SaaS engineering teams, and Global Capability Centres in Bengaluru, Hyderabad, and Chennai, SpaceXSI&rsquo;s <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">$10 to $12 per GPU-hour spot pricing on sub-5,000-card Blackwell clusters</a> offers an immediate way to cut pretraining burn—provided teams factor in India&rsquo;s cross-border tax and forex stack at <a href="https://www.mtfxgroup.com/tools/historical-currency-exchange-rates/usd-to-inr-rate/" rel="noopener" target="_blank">₹92.9955 per USD on MTFX</a>.</p>
+<p>Consider a Bengaluru AI startup or enterprise GCC renting a <strong>256-GPU Blackwell cluster</strong> for a <strong>500-hour</strong> (<code>128,000 GPU-hour</code>) domain pretraining run (such as a 128K-context hybrid linear-attention checkpoint):
+- <strong>SpaceXSI Mid-Size Spot Tier ($10/GPU-hour floor to $12/GPU-hour ceiling):</strong> At <strong>$10/GPU-hour</strong>, 128,000 GPU-hours cost <strong>$1,280,000</strong> (<code>₹11,90,34,240</code> nominal at <a href="https://www.mtfxgroup.com/tools/historical-currency-exchange-rates/usd-to-inr-rate/" rel="noopener" target="_blank">₹92.9955/USD on MTFX</a>). Adding a <strong>3.5% cross-border banking/forex markup</strong> (<code>₹41,66,198</code>) and <strong>18% IGST under reverse-charge mechanism</strong> (<code>₹2,21,76,079</code>) brings total landed cost to <strong>₹14,53,76,517 (~₹14.54 crore)</strong>—or <strong>₹17,44,51,820 (~₹17.45 crore)</strong> at the <strong>$12/GPU-hour</strong> ceiling (<code>$1,536,000</code> base).
+- <strong>Savings vs. Legacy $17/GPU-hour On-Demand Pricing &amp; Crash Avoidance:</strong> Compared with a legacy <strong>$17/GPU-hour</strong> on-demand quote (<code>$2,176,000</code> base / <strong>₹24,71,40,079</strong> landed with 3.5% forex and 18% IGST), booking a sub-5,000-GPU spot block at <code>$10–$12/hr</code> saves <strong>₹7.27 crore to ₹10.18 crore (29.4% to 41.2%)</strong> per training cycle—updating the hardware break-even benchmarks in <a href="/articles/real-cost-of-running-ai/">The Real Cost of Running AI: Tokens, GPUs, Power</a> and our <a href="/topics/hardware/">Chips &amp; Hardware hub</a>. Moreover, applying Stable Gated DeltaNet-2&rsquo;s symmetric erasure patch prevents the <strong>37.5% (<code>3 of 8</code>) pretraining <code>NaN</code> failure rate</strong> (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community AI Daily Digest</a>), avoiding <strong>₹5.45 crore</strong> in wasted compute on aborted runs.</p>
+<h2 id="what-to-watch">What to Watch</h2>
+<p>AI infrastructure buyers, foundation-model researchers, and enterprise security teams should monitor three concrete developments over the coming weeks:
+- <strong>SpaceXSI December 2026 Capacity Delivery &amp; Google Expansion:</strong> Watch whether SpaceXSI completes delivery of Anthropic&rsquo;s <strong>$3.1 billion/month</strong> capacity tranche in December 2026 and whether Google signs a second multi-billion-dollar tranche beyond its current <strong>110,000-GPU</strong> lease (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community AI Daily Digest</a>).
+- <strong>Symmetric Erasure Adoption in Open-Weight Hybrid Models:</strong> Track whether upcoming Q4 2026 checkpoints on vLLM and Hugging Face integrate <code>arXiv:2611.34051</code> symmetric erasure to eliminate &gt;50K-token recurrent state overflows (<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">DEV Community AI Daily Digest</a>).
+- <strong>Post-Deadline CISA KEV Scans &amp; Build-Pipeline Token Hardening:</strong> Following today&rsquo;s <strong>November 30</strong> CISA deadline for Drupal Core <code>CVE-2026-136716</code> (<a href="https://attacksurfacescan.com/blog/drupal-core-cve-2026-136716-kev" rel="noopener" target="_blank">Attack Surface Scan</a>) and GeoServer <code>CVE-2026-120705</code> / <code>CVE-2026-129243</code> (<a href="https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html" rel="noopener" target="_blank">Security Affairs</a>)—and SAP&rsquo;s Project Granite code-signing key rotation—audit all internet-facing CMS/GIS servers and enforce hardware-backed short-lived GitHub tokens across CI/CD pipelines.</p></div>
+
+  
+  <h2 id="faq">Frequently asked questions</h2>
+  
+  <h3>Why is SpaceX selling GPU compute to Google and Anthropic instead of training only its own frontier models?</h3>
+  <p>Internal briefings and post-IPO filings indicate that management concluded leasing large-scale contiguous GPU clusters to rival frontier labs generates higher immediate cash flow than competing solely on model weights, turning the renamed SpaceXSI infrastructure division into the company&#39;s largest revenue generator.</p>
+  
+  <h3>Why are mid-size GPU cluster spot rates falling while multi-billion-dollar hyperscaler leases keep climbing?</h3>
+  <p>Frontier pretraining requires tens of thousands of GPUs wired together with non-blocking fabric inside a single contiguous power envelope, creating acute scarcity at the top end even as smaller clusters under a few thousand cards become plentiful on the spot rental market.</p>
+  
+  <h3>What causes hybrid linear-attention models like Gated DeltaNet-2 to crash during long-context training?</h3>
+  <p>When the recurrent state erasure operator is mathematically non-normal, small directional amplifications compound across tens of thousands of tokens until the hidden state overflows into not-a-number errors, a failure mode resolved by enforcing symmetric erasure and decay-regulated residual writes.</p>
+  
+  
+
+  <div class="share" aria-label="Share this article">
+    <a href="https://twitter.com/intent/tweet?url=https%3A//thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/&text=SpaceXSI%20%24150.5B%20GPU%20Cloud%3A%20Google%2C%20Anthropic%20%26%20%2410/hr%20Cuts" rel="noopener" target="_blank">Share on X</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/" rel="noopener" target="_blank">LinkedIn</a>
+    <a href="https://wa.me/?text=SpaceXSI%20%24150.5B%20GPU%20Cloud%3A%20Google%2C%20Anthropic%20%26%20%2410/hr%20Cuts%20https%3A//thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/" rel="noopener" target="_blank">WhatsApp</a>
+    <a href="https://www.reddit.com/submit?url=https%3A//thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/&title=SpaceXSI%20%24150.5B%20GPU%20Cloud%3A%20Google%2C%20Anthropic%20%26%20%2410/hr%20Cuts" rel="noopener" target="_blank">Reddit</a>
+    <a href="https://news.ycombinator.com/submitlink?u=https%3A//thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/&t=SpaceXSI%20%24150.5B%20GPU%20Cloud%3A%20Google%2C%20Anthropic%20%26%20%2410/hr%20Cuts" rel="noopener" target="_blank">Hacker News</a>
+  </div>
+
+  <section class="sources">
+    <h2 id="sources">Sources &amp; further reading</h2>
+    <ol>
+      <li><a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg" rel="noopener" target="_blank">AI Daily Digest (Nov 29, 2026): OpenAI Countersues Apple, SpaceX Sells Compute to Google, and Stable Gated DeltaNet-2 — DEV Community</a> <em>(primary source)</em></li>
+      <li><a href="https://dev.to/den0011/tech-layoffs-in-2026-what-the-open-data-actually-shows-4gki" rel="noopener" target="_blank">Tech Layoffs in 2026: What the Open Data Actually Shows (Oracle Headcount vs. $55.7B Capex) — DEV Community</a> <em>(primary source)</em></li>
+      <li><a href="https://attacksurfacescan.com/blog/drupal-core-cve-2026-136716-kev" rel="noopener" target="_blank">CVE-2026-136716: Drupal Core Exploited, Added to CISA KEV (Due Nov 30, 2026) — Attack Surface Scan</a> <em>(primary source)</em></li>
+      <li><a href="https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html" rel="noopener" target="_blank">U.S. CISA Adds Drupal Core and GeoServer Flaws to Known Exploited Vulnerabilities Catalog — Security Affairs</a></li>
+      <li><a href="https://www.mtfxgroup.com/tools/historical-currency-exchange-rates/usd-to-inr-rate/" rel="noopener" target="_blank">US Dollar to Indian Rupee Historical Exchange Rates (Nov 29, 2026: 1 USD = 92.9955 INR) — MTFX</a> <em>(primary source)</em></li>
+      
+    </ol>
+  </section>
+
+  <div class="methodology">
+    <strong>How this article was made:</strong> topic selected from same-day search-trend
+    and community-momentum data across India and the US; researched, drafted and
+    fact-checked with AI assistance under the site's automated quality gates
+    (source citations, originality, no-clickbait and accuracy checks), on the
+    editorial standards set by Amber Jain. Details in our
+    <a href="/editorial-policy/">editorial policy</a>.
+    Spotted an error? <a href="mailto:jainamber88@gmail.com?subject=Correction: spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates">Email a correction</a>.
+  </div>
+
+  <p class="docketline">More of today, in 60 seconds: <a href="/docket/">Today's Docket →</a></p>
+
+  
+
+
+  
+  <section class="related">
+    <h2 class="sect">Related on The Tech Docket</h2>
+    <ul class="cardlist">
+      
+      <li><a class="t" href="/articles/tsmc-a14-1-4nm-pdk-v0-9-boost-cells-14-percent-speed-23-percent-power/">TSMC A14 1.4nm PDK v0.9 Ready: Boost Cells Cut Power by 23%</a>
+        <div class="m">Chips &amp; Hardware · November 27, 2026</div></li>
+      
+      <li><a class="t" href="/articles/nvidia-circular-financing-inside-530b-demand-engine/">Nvidia Circular Financing: Inside the $530B Demand Engine</a>
+        <div class="m">Chips &amp; Hardware · November 15, 2026</div></li>
+      
+      <li><a class="t" href="/articles/nvidia-scarcity-allegations-did-chipmaker-fund-own-sales/">Nvidia Scarcity Allegations: Did It Fund Its Own GPU Sales?</a>
+        <div class="m">Chips &amp; Hardware · November 14, 2026</div></li>
+      
+    </ul>
+  </section>
+  
+</article>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/about/">About</a>
+      <a href="/editorial-policy/">Editorial policy</a>
+      <a href="/authors/amber-jain/">Author</a>
+      <a href="/sitemap/">All articles</a>
+      <a href="https://thetechdocket.com/feed.xml">RSS</a>
+      <a href="mailto:jainamber88@gmail.com">Contact</a>
+    </nav>
+    <p>© 2026 The Tech Docket. Independent, first-party publication. Search-demand data informs what we cover; a disclosed human + AI editorial process produces it — see our <a href="/editorial-policy/">editorial policy</a>.</p>
+  </div>
+</footer>
+<script data-goatcounter="https://thetechdocket.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

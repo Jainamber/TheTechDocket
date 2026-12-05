@@ -8,6 +8,55 @@
   <atom:link href="https://thetechdocket.com/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <item>
+    <title>CERT-In Issues PQC Directive as CISA Flags Azure APIM Flaw</title>
+    <link>https://thetechdocket.com/articles/cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten/</guid>
+    <pubDate>Sat, 05 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[CERT-In issues critical PQC advisory CIAD-2026-0063 for ML-KEM-1024 and ML-DSA-87 as CISA adds Azure APIM (CVSS 9.8) and PingIDM flaws to KEV under BOD 26-04.]]></description>
+  </item>
+  <item>
+    <title>OpenAI Ships GPT-6.2 Cyber as Grok Build Adds Token Fees</title>
+    <link>https://thetechdocket.com/articles/openai-gpt-cyber-grok-build-token-rate-langflow-cves/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/openai-gpt-cyber-grok-build-token-rate-langflow-cves/</guid>
+    <pubDate>Fri, 04 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[OpenAI ships GPT-6.2 Cyber after 12/12 UK AISI range breaches as SpaceX Grok Build adds third-party token fees and IBM flags 29 Langflow CVEs (two CVSS 9.9).]]></description>
+  </item>
+  <item>
+    <title>NL2Repo-Pro Scores Opus 5.5 at 61.7% FAR as JetBrains Cuts</title>
+    <link>https://thetechdocket.com/articles/nl2repo-pro-opus-far-61-jetbrains-voluntary-exits/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/nl2repo-pro-opus-far-61-jetbrains-voluntary-exits/</guid>
+    <pubDate>Thu, 03 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[NL2Repo-Pro benchmarks 150 real 74K-LOC repos: Claude Opus 5.5 leads at 61.7% FAR (only 7/150 complete) as JetBrains opens voluntary exits and GCC AI jobs rise.]]></description>
+  </item>
+  <item>
+    <title>Amazon Ergo 1.1T Hits 2,200 Tok/s on Trainium3SR at $1/$3</title>
+    <link>https://thetechdocket.com/articles/amazon-ergo-1-1t-open-weights-trainium3sr-2200-tps-bedrock/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/amazon-ergo-1-1t-open-weights-trainium3sr-2200-tps-bedrock/</guid>
+    <pubDate>Wed, 02 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[AWS unveils Amazon Ergo, a 1.1T open-weights MoE model running at 2,200 tokens/sec on Trainium3SR at $1/$3 per 1M tokens alongside Greenlight and Nitro v7.]]></description>
+  </item>
+  <item>
+    <title>Gemini 4 Carbon Price Doubles to $4/$20 as Agent Audits Hit</title>
+    <link>https://thetechdocket.com/articles/gemini-4-carbon-ga-price-doubling-copilot-delta-residue/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/gemini-4-carbon-ga-price-doubling-copilot-delta-residue/</guid>
+    <pubDate>Tue, 01 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Google Gemini 4 Carbon API pricing doubles today to $4/$20 per 1M tokens as Microsoft audits 7,660 Copilot agent patches and cyber responders hit capacity.]]></description>
+  </item>
+  <item>
+    <title>SpaceXSI $150.5B GPU Cloud: Google, Anthropic &amp; $10/hr Cuts</title>
+    <link>https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[SpaceX's SpaceXSI unit holds $150.5B in Google and Anthropic GPU deals, builds $74B in data centers, and cuts mid-size Blackwell spot pricing to $10–$12/hr.]]></description>
+  </item>
+  <item>
+    <title>OS-Omni Benchmark: Claude Opus 5.5 Hits 68.5% as iOS Lags</title>
+    <link>https://thetechdocket.com/articles/os-omni-benchmark-claude-opus-5-5-gemini-4-argon-ios-gap/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/os-omni-benchmark-claude-opus-5-5-gemini-4-argon-ios-gap/</guid>
+    <pubDate>Sun, 29 Nov 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[NeurIPS 2026's 300-task OS-Omni benchmark tests computer agents on 6 OSes: Claude Opus 5.5 leads at 68.5%, while Gemini 4 Argon drops from 95.8% to 18.8%.]]></description>
+  </item>
+  <item>
     <title>Anthropic Rewrites Messages API in Rust: Claude Cuts CPU 70%</title>
     <link>https://thetechdocket.com/articles/anthropic-claude-rust-messages-api-rewrite-70-percent-cpu-cut/</link>
     <guid isPermaLink="true">https://thetechdocket.com/articles/anthropic-claude-rust-messages-api-rewrite-70-percent-cpu-cut/</guid>
@@ -97,55 +146,6 @@
     <guid isPermaLink="true">https://thetechdocket.com/articles/java4shell-cve-2026-114938-openjdk-patch-guide/</guid>
     <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
     <description><![CDATA[Oracle Java SE 17–27 and GraalVM face CVE-2026-114938 (Java4Shell) on AVX-512 x86-64 CPUs. Affected builds, JVM flags, and CERT-In CIAD-2026-0061 fixes.]]></description>
-  </item>
-  <item>
-    <title>What Rises When Tech Jobs Fall: 5 Shifts Paying in 2027</title>
-    <link>https://thetechdocket.com/articles/what-rises-when-tech-jobs-fall-2027-shifts/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/what-rises-when-tech-jobs-fall-2027-shifts/</guid>
-    <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Global tech layoffs hit 139,004 in 2026, yet US business services added 269,000 jobs. 5 sectors, solo models, and GCC hubs expanding into 2027.]]></description>
-  </item>
-  <item>
-    <title>Inkling 2 Mini: 26B Looped AI Model Built for Laptops</title>
-    <link>https://thetechdocket.com/articles/inkling-2-mini-looped-transformer-laptops/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/inkling-2-mini-looped-transformer-laptops/</guid>
-    <pubDate>Sat, 21 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Thinking Machines Lab releases Inkling 2 Mini, an Apache 2.0 26.4B looped transformer scoring 79.2% on SWE-bench Verified in a 20GB laptop footprint.]]></description>
-  </item>
-  <item>
-    <title>AI-Generated Code: Why Critics Say It Must Be Open Source</title>
-    <link>https://thetechdocket.com/articles/ai-generated-code-critics-say-must-be-open/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/ai-generated-code-critics-say-must-be-open/</guid>
-    <pubDate>Mon, 16 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Exploring the debate on why AI-generated code should default to open source, legal precedents in the US and India, and local developer costs.]]></description>
-  </item>
-  <item>
-    <title>Nvidia Circular Financing: Inside the $530B Demand Engine</title>
-    <link>https://thetechdocket.com/articles/nvidia-circular-financing-inside-530b-demand-engine/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/nvidia-circular-financing-inside-530b-demand-engine/</guid>
-    <pubDate>Sun, 15 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[An in-depth analysis of NVIDIA's circular financing strategy, the $105B OpenAI Ohio deal, and the internal rift that led to Jensen Huang's resignation.]]></description>
-  </item>
-  <item>
-    <title>Nvidia Scarcity Allegations: Did It Fund Its Own GPU Sales?</title>
-    <link>https://thetechdocket.com/articles/nvidia-scarcity-allegations-did-chipmaker-fund-own-sales/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/nvidia-scarcity-allegations-did-chipmaker-fund-own-sales/</guid>
-    <pubDate>Sat, 14 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Investigating allegations that Nvidia engineered GPU scarcity by funding AI startups to buy its own chips, and what this means for global and Indian markets.]]></description>
-  </item>
-  <item>
-    <title>Dwarf Planet Candidate 2026 ED138 Found Orbiting Beyond Pluto</title>
-    <link>https://thetechdocket.com/articles/dwarf-planet-candidate-2026-ed138-found-orbiting-beyond/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/dwarf-planet-candidate-2026-ed138-found-orbiting-beyond/</guid>
-    <pubDate>Fri, 13 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Astronomers have discovered 2026 ED138, a potential dwarf planet with a 282-year orbit, hiding in the Milky Way's glare. Here is the science and the India angle.]]></description>
-  </item>
-  <item>
-    <title>Smart Home Local Control: Why Your Devices Must Work Offline</title>
-    <link>https://thetechdocket.com/articles/smart-home-local-control-your-devices-must-work/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/smart-home-local-control-your-devices-must-work/</guid>
-    <pubDate>Wed, 11 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[A decade of smart home automation reveals why cloud-dependent devices fail and how local-first architectures like MQTT, Tasmota, and Matter 1.4 are fixing it.]]></description>
   </item>
 </channel>
 </rss>

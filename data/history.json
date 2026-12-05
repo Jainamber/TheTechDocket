@@ -611,6 +611,24 @@
       },
       "gate_report": "data/gate-reports/2026-11-25-deepmind-gemini-4-carbon-lean-4-quantum-circuits-290x.json",
       "url": "https://thetechdocket.com/articles/deepmind-gemini-4-carbon-lean-4-quantum-circuits-290x/"
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten",
+      "title": "CERT-In Issues PQC Directive as CISA Flags Azure APIM Flaw",
+      "keyword": "cert in ciad 2026 0063 post quantum cryptography azure apim cve",
+      "hub": "policy",
+      "published_at": "2026-12-05T08:03:50.895032+05:30",
+      "review": {
+        "facts_verified": true,
+        "sources_checked": true,
+        "title_promise_check": true,
+        "no_fabrication": true,
+        "policy_pass": true,
+        "reviewed_at": "2026-12-05T06:34:00+05:30"
+      },
+      "gate_report": "data/gate-reports/2026-12-05-cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten.json",
+      "url": "https://thetechdocket.com/articles/cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten/"
     }
   ]
 }
