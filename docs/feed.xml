@@ -8,6 +8,13 @@
   <atom:link href="https://thetechdocket.com/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <item>
+    <title>Cognition Hits $78B Valuation as Qwen 4 Runs on Apple M5</title>
+    <link>https://thetechdocket.com/articles/cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona/</guid>
+    <pubDate>Sun, 06 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Devin maker Cognition raises $3B+ at $78B valuation ($1.4B+ ARR) as Alibaba releases Apache 2.0 Qwen4-35B-A3B for Apple Silicon and TSMC clarifies $265B Arizona.]]></description>
+  </item>
+  <item>
     <title>CERT-In Issues PQC Directive as CISA Flags Azure APIM Flaw</title>
     <link>https://thetechdocket.com/articles/cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten/</link>
     <guid isPermaLink="true">https://thetechdocket.com/articles/cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten/</guid>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://thetechdocket.com/articles/india-it-headcount-gcc-hiring-2026-divergence/</guid>
     <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
     <description><![CDATA[India's top five IT firms shed 6,981 net roles in FY26, yet GCCs leased 19.2M sq ft in H1 2026. Q2 headcount shifts, EPFO ceiling math, and hiring reality.]]></description>
-  </item>
-  <item>
-    <title>Java4Shell (CVE-2026-114938): Affected Java Builds &amp; Fix</title>
-    <link>https://thetechdocket.com/articles/java4shell-cve-2026-114938-openjdk-patch-guide/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/java4shell-cve-2026-114938-openjdk-patch-guide/</guid>
-    <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Oracle Java SE 17–27 and GraalVM face CVE-2026-114938 (Java4Shell) on AVX-512 x86-64 CPUs. Affected builds, JVM flags, and CERT-In CIAD-2026-0061 fixes.]]></description>
   </item>
 </channel>
 </rss>
