@@ -1,0 +1,1389 @@
+{
+  "date": "2026-12-10",
+  "generated_by": "engine.fetchers",
+  "sources_status": {
+    "trends_rss_IN": "ok",
+    "news_IN_artificial i": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=artificial%20intelligence&hl=en-IN&gl=IN&ceid=IN:en",
+    "news_IN_AI India": "ok",
+    "suggest_IN_ai": "ok",
+    "suggest_IN_chatgpt": "ok",
+    "suggest_IN_new phone": "ok",
+    "suggest_IN_tech & ai": "ok",
+    "trends_rss_US": "ok",
+    "news_US_artificial i": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=artificial%20intelligence&hl=en-US&gl=US&ceid=US:en",
+    "news_US_AI India": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI%20India&hl=en-US&gl=US&ceid=US:en",
+    "suggest_US_ai": "ok",
+    "suggest_US_chatgpt": "ok",
+    "suggest_US_new phone": "ok",
+    "suggest_US_tech & ai": "ok",
+    "hn": "ok",
+    "wiki_en": "ok",
+    "outlets": "ok"
+  },
+  "markets": {
+    "IN": {
+      "label": "India",
+      "trends_rss": [
+        {
+          "title": "कंपनी",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 06:00:00 -0800",
+          "news": []
+        },
+        {
+          "title": "స్టాక్ మార్కెట్",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 05:50:00 -0800",
+          "news": [
+            {
+              "headline": "Stock market: సూచీలకు నష్టాలు: సెన్సెక్స్‌ 673, నిఫ్టీ 244 పాయింట్లు డౌన్‌",
+              "source": "Eenadu",
+              "url": "https://www.eenadu.net/telugu-news/business/sensex-down-673-points-on-december-10th/0101/126225026"
+            },
+            {
+              "headline": "లాభాల స్వీకరణతో ఆవిరైన మార్నింగ్ జోరు.. 71 పాయింట్లు తగ్గిన సెన్సెక్స్, 26,000 దిగువన ముగిసిన నిఫ్టీ!",
+              "source": "Andhrajyothy",
+              "url": "https://www.andhrajyothy.com/2026/business/stock-market-closing-sensex-drops-71-points-nifty-ends-below-26000-profit-booking-avn-1583630.html"
+            },
+            {
+              "headline": "స్టాక్ మార్కెట్లో మళ్ళీ అదే కథ.. 26,000 స్థాయి వద్ద నిఫ్టీ వెనకడుగు.. భారీ నష్టాలతో ముగిసిన సూచీలు",
+              "source": "Goodreturns",
+              "url": "https://telugu.goodreturns.in/market-update/stock-market-closing-bell-why-are-investors-selling-despite-positive-market-signals-061003.html"
+            }
+          ]
+        },
+        {
+          "title": "బోర్డు పరీక్ష",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 05:50:00 -0800",
+          "news": [
+            {
+              "headline": "CBSE: 10, 12 తరగతి పరీక్షలు.. సీబీఎస్‌ఈ కీలక ఆదేశాలు",
+              "source": "Eenadu",
+              "url": "https://www.eenadu.net/telugu-news/india/cbse-asks-schools-to-ensure-75-per-cent-attendance-for-class-10-and-12-students/0701/126225058"
+            },
+            {
+              "headline": "సీబీఎస్ఈ బోర్డు పరీక్ష కేంద్రాల్లో సీసీటీవీ తప్పనిసరి.. మార్గదర్శకాలు జారీ | Hindustan Times Telugu",
+              "source": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/telugu/news/cbse-board-exam-2027-cctv-mandatory-exam-centres-dates-261796287766207.html"
+            },
+            {
+              "headline": "CBSE | సీబీఎస్ఈ 10, 12వ త‌ర‌గ‌తి ప‌రీక్ష‌లు.. ప్రిన్సిపాళ్ల‌కు బోర్డు కీల‌క ఆదేశాలు..!",
+              "source": "Namasthe Telangana",
+              "url": "https://www.ntnews.com/nipuna-education/cbse-issues-strict-attendance-guidelines-for-class-10-12-board-exams-2027-2581241"
+            }
+          ]
+        },
+        {
+          "title": "विधेयक",
+          "approx_traffic": "2000+",
+          "pub_date": "Thu, 10 Dec 2026 05:40:00 -0800",
+          "news": [
+            {
+              "headline": "'पवार की पार्टी से रिश्ते तोड़े कांग्रेस...', CWC मीटिंग में एकमत से बोले नेता, राहुल ने परिसीमन को बताया मौका",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/india/politics/story/congress-cwc-meeting-rahul-gandhi-mallikarjun-kharge-ncp-alliance-delimitation-ntcppl-dskc-2718894-2026-12-10"
+            },
+            {
+              "headline": "बिहार-महाराष्ट्र में गठबंधन तोड़ने का सुझाव, परिसीमन के खिलाफ प्रस्ताव | CWC की",
+              "source": "ABP News",
+              "url": "https://www.abplive.com/news/india/congress-on-delimitation-bill-rahul-gandhi-remark-rjd-in-cwc-meeting-3225526"
+            },
+            {
+              "headline": "'2029 अभी दूर है', परिसीमन बिल पर साथ छोड़ने के बाद भी RJD और NCP (SP) से गठबंधन नहीं तोड़ेगी कांग्रेस",
+              "source": "Jagran",
+              "url": "https://www.jagran.com/politics/national-congress-wont-break-alliance-with-rjd-ncp-sp-over-delimitation-bill-40464121.html"
+            }
+          ]
+        },
+        {
+          "title": "খান স্যার",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 05:40:00 -0800",
+          "news": [
+            {
+              "headline": "তুবড়ে গিয়েছে গাড়ি, ফেটেছে কপাল, দুর্ঘটনায় আহত বিহারের জনপ্রিয় শিক্ষক খান স্যর! রইল ভিডিয়ো",
+              "source": "Anandabazar Patrika",
+              "url": "https://www.anandabazar.com/viral/popular-tutor-khan-sir-injured-in-accident-in-bihar-dgtl/cid/1732047"
+            },
+            {
+              "headline": "Khan Sir Injured: দুর্ঘটনার কবলে খান স্যর, গুরুতর আহত, একেবারে দুমড়েমুচড়ে গেল ফরচুনার গাড়ি",
+              "source": "ABP Ananda",
+              "url": "https://bengali.abplive.com/news/khan-sir-aka-faisal-khan-injured-in-car-accident-popular-educator-is-out-of-danger-1201708"
+            },
+            {
+              "headline": "Khan Sir injured: ভয়াবহ দুর্ঘটনার কবলে খান স্যার, চোখ ও মাথায় গুরুতর আঘাত; দুমড়ে-মুচড়ে গেল গাড়ি",
+              "source": "TV9 Bangla",
+              "url": "https://tv9bangla.com/india/khan-sir-injured-in-road-accident-near-arrah-in-bihar-1367092.html"
+            }
+          ]
+        },
+        {
+          "title": "cpi data today",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 05:40:00 -0800",
+          "news": [
+            {
+              "headline": "CPI Report Today: Dow, Nasdaq Futures Fall Ahead of Latest Inflation Data— Live Updates",
+              "source": "WSJ",
+              "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026"
+            },
+            {
+              "headline": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
+              "source": "Bloomberg.com",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+            },
+            {
+              "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+              "source": "Reuters",
+              "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "title": "नेहा बोरा",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 10 Dec 2026 05:30:00 -0800",
+          "news": [
+            {
+              "headline": "AISA की नेहा बोहरा के खिलाफ बाराखंबा थाने में FIR, आज SIR के खिलाफ कई संगठनों ने मंडी हाउस में किया प्रदर्श",
+              "source": "India TV Hindi",
+              "url": "https://www.indiatv.in/delhi/fir-filed-against-neha-bohra-at-barakhamba-police-station-she-protest-at-mandi-house-against-sir-2026-12-10-1259114"
+            },
+            {
+              "headline": "नेहा बोरा पर FIR, परिसीमन के खिलाफ मंडी हाउस प्रोटेस्ट में थीं शामिल, हिरासत में 40 लोग",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/india/news/story/neha-bora-fir-delhi-mandi-house-protest-against-delimitation-and-sir-ntc-dhrj-rpti-2719005-2026-12-10"
+            },
+            {
+              "headline": "दिल्ली में SIR के खिलाफ प्रदर्शन पर कार्रवाई, नेहा बोरा के खिलाफ FIR दर्ज; हिरासत में 30 प्रदर्शनकारी",
+              "source": "Inshorts",
+              "url": "https://inshorts.com/hi/news/sir-%E0%A4%B5-%E0%A4%B0-%E0%A4%A7--%E0%A4%86%E0%A4%87%E0%A4%B8--%E0%A4%85%E0%A4%A7-%E0%A4%AF%E0%A4%95-%E0%A4%B7-%E0%A4%A8-%E0%A4%B9--%E0%A4%AC-%E0%A4%B0--%E0%A4%AA%E0%A4%B0-fir--30-%E0%A4%B9-%E0%A4%B0-%E0%A4%B8%E0%A4%A4-%E0%A4%AE---1796906265184"
+            }
+          ]
+        },
+        {
+          "title": "cpi data us",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 10 Dec 2026 05:30:00 -0800",
+          "news": [
+            {
+              "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+            },
+            {
+              "headline": "Consumer prices fell in November for first time in five months as gas prices tumbled | CNN Business",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/10/economy/us-inflation-cpi-consumer-prices-november"
+            },
+            {
+              "headline": "November CPI report: Gas got cheaper but prices are still broadly rising",
+              "source": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-prices-are-still-broadly-rising-133802019.html"
+            }
+          ]
+        },
+        {
+          "title": "us inflation data",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 10 Dec 2026 05:30:00 -0800",
+          "news": [
+            {
+              "headline": "Daily Navigator- 10/12/2026 – Market Outlook",
+              "source": "www.sc.com",
+              "url": "https://www.sc.com/sg/market-outlook/daily-navigator-10-12-2026/"
+            },
+            {
+              "headline": "Forex Today: US Dollar stabilizes after Fed decision, focus shifts to inflation data",
+              "source": "FXStreet",
+              "url": "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-after-fed-decision-focus-shifts-to-inflation-data-202612100748"
+            },
+            {
+              "headline": "US Dollar Price Forecast: DXY Rests on 104.56 as EUR/USD Tests 1.0891, GBP/USD Breaks Out",
+              "source": "FXEmpire",
+              "url": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-rests-on-104-56-as-eur-usd-tests-1-0891-gbp-usd-breaks-out-1651152"
+            }
+          ]
+        },
+        {
+          "title": "शेयर बाज़ार",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 10 Dec 2026 05:30:00 -0800",
+          "news": [
+            {
+              "headline": "Stock Market Crash: US से एक साथ आईं दो खबरें, फिर अचानक बिखरा शेयर बाजार, RIL में भूचाल",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/business/news/story/stock-market-crash-sensex-nifty-big-fall-after-fed-rate-hike-india-us-trade-deal-delay-update-tutc-dskc-2718851-2026-12-10"
+            },
+            {
+              "headline": "Sensex-Nifty Today: शेयर बाजार में बड़ी कंपनियों पर दबाव, छोटे शेयरों में दिखा दम; रियल्टी और PSU बैंक चमके",
+              "source": "Navbharat Live",
+              "url": "https://navbharatlive.com/business/sensex-nifty-today-largecap-stocks-under-pressure-smallcap-stocks-rally-realty-psu-banks-gain-ags10"
+            },
+            {
+              "headline": "सेंसेक्स 673 अंक गिरकर 83,840 पर बंद: निफ्टी भी 244 अंक नीचे आया; आईटी और मेटल शेयर्स में ज्यादा बिकवाली रही",
+              "source": "Dainik Bhaskar",
+              "url": "https://www.bhaskar.com/g/business/news/nifty-sensex-market-update-it-auto-stocks-live-139942184.html"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "artificial intelligence": null,
+        "AI India": [
+          {
+            "title": "GCC carve-outs gain pace as AI rewrites global IT strategies - The Hindu",
+            "source": "The Hindu",
+            "pub_date": "Thu, 10 Dec 2026 10:52:32 GMT"
+          },
+          {
+            "title": "Kimberly-Clark Weighs Sale of India GCC, With Genpact Among Potential Buyers - Analytics India Magazine",
+            "source": "Analytics India Magazine",
+            "pub_date": "Wed, 09 Dec 2026 08:13:33 GMT"
+          },
+          {
+            "title": "India and Belgium review cooperation in defence, semiconductors, AI, critical minerals and counter-terrorism - News On AIR",
+            "source": "News On AIR",
+            "pub_date": "Wed, 09 Dec 2026 01:47:22 GMT"
+          },
+          {
+            "title": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "pub_date": "Wed, 09 Dec 2026 00:43:00 GMT"
+          },
+          {
+            "title": "EY launches Techathon 7.0, challenging students to build voice-first AI solutions for India - EY",
+            "source": "EY",
+            "pub_date": "Wed, 09 Dec 2026 11:44:24 GMT"
+          },
+          {
+            "title": "AI give and take: 20 lakh jobs may go, 40 lakh new roles could emerge in IT sector - India Today",
+            "source": "India Today",
+            "pub_date": "Wed, 09 Dec 2026 05:30:48 GMT"
+          },
+          {
+            "title": "Hiring by SaaS companies in India decline 7% in 2026 as focus shifts to AI skills: report - YourStory.com",
+            "source": "YourStory.com",
+            "pub_date": "Thu, 10 Dec 2026 11:29:51 GMT"
+          },
+          {
+            "title": "52% of Indian CEOs plan workforce cuts as AI reshapes jobs, CA firms face structural shift - ETCFO.com",
+            "source": "ETCFO.com",
+            "pub_date": "Thu, 10 Dec 2026 06:56:15 GMT"
+          },
+          {
+            "title": "AI and India's technology partnerships with the world - The New Indian Express",
+            "source": "The New Indian Express",
+            "pub_date": "Wed, 09 Dec 2026 03:20:47 GMT"
+          },
+          {
+            "title": "India’s first AI-fabricated evidence case? Lessons from Boston Ivy - Bar and Bench",
+            "source": "Bar and Bench",
+            "pub_date": "Wed, 09 Dec 2026 14:30:51 GMT"
+          },
+          {
+            "title": "AI agents talking to each other in Neuralese, humans can't understand it: Microsoft president - India Today",
+            "source": "India Today",
+            "pub_date": "Wed, 09 Dec 2026 02:53:03 GMT"
+          },
+          {
+            "title": "91 per cent of Indian marketing leaders yet to scale AI adoption - Indian Television Dot Com",
+            "source": "Indian Television Dot Com",
+            "pub_date": "Thu, 10 Dec 2026 11:59:49 GMT"
+          },
+          {
+            "title": "India Is More Than an Anti-AI Trade - Barron's",
+            "source": "Barron's",
+            "pub_date": "Thu, 10 Dec 2026 11:55:00 GMT"
+          },
+          {
+            "title": "India can offer the world people-centric alternative in AI, must build own models: Sarvam founder Pratyush Kumar - YourStory.com",
+            "source": "YourStory.com",
+            "pub_date": "Thu, 10 Dec 2026 07:55:00 GMT"
+          },
+          {
+            "title": "As AI weaponises cyber warfare, DRDO steps up India's digital defences - The Times of India",
+            "source": "The Times of India",
+            "pub_date": "Thu, 10 Dec 2026 11:49:00 GMT"
+          },
+          {
+            "title": "Foxconn Looks Beyond iPhones, Explores AI Server Manufacturing in India: Report - Analytics India Magazine",
+            "source": "Analytics India Magazine",
+            "pub_date": "Thu, 10 Dec 2026 08:31:16 GMT"
+          },
+          {
+            "title": "Indian central bank issues guidelines on financial sector AI adoption - Reuters",
+            "source": "Reuters",
+            "pub_date": "Thu, 10 Dec 2026 10:55:39 GMT"
+          },
+          {
+            "title": "Should AI Venture In India Require Action From Jabil (JBL) Investors? - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "pub_date": "Thu, 10 Dec 2026 10:13:00 GMT"
+          },
+          {
+            "title": "India powers global medical AI innovation, but foreign firms reap IP gains - Business Standard",
+            "source": "Business Standard",
+            "pub_date": "Thu, 10 Dec 2026 09:51:17 GMT"
+          },
+          {
+            "title": "YouTube India MD Gunjan Soni Interview: What’s next for creators, CTV, AI, ads and the future of media - Storyboard18",
+            "source": "Storyboard18",
+            "pub_date": "Thu, 10 Dec 2026 13:06:02 GMT"
+          },
+          {
+            "title": "Why India's AI stocks deserve a closer look than the market gave them - Upstox",
+            "source": "Upstox",
+            "pub_date": "Thu, 10 Dec 2026 09:34:17 GMT"
+          },
+          {
+            "title": "Amazon steps up India export push, targets $80 billion in overseas sales by 2030 - Fortune India",
+            "source": "Fortune India",
+            "pub_date": "Thu, 10 Dec 2026 12:22:44 GMT"
+          },
+          {
+            "title": "Amazon rolls out AI tools for sellers, targets 10% of India's textile exports by 2030 - Entrackr",
+            "source": "Entrackr",
+            "pub_date": "Thu, 10 Dec 2026 09:59:03 GMT"
+          },
+          {
+            "title": "Indians Love AI Shopping, But Only 1 In 5 Will Let It Handle Payments: Survey - NDTV Profit",
+            "source": "NDTV Profit",
+            "pub_date": "Thu, 10 Dec 2026 14:02:02 GMT"
+          },
+          {
+            "title": "Watch Why AI Could be a Gamechanger for Countries Like India - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT"
+          }
+        ]
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai detector",
+          "ai",
+          "ai checker",
+          "airpods",
+          "ai mode",
+          "airpods pro 3",
+          "aileen wuornos",
+          "air canada",
+          "airfrance"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt app",
+          "chatgpt free",
+          "chatgpt download",
+          "chatgpt dots",
+          "chatgpt desktop",
+          "chatgpt images",
+          "chatpat astra",
+          "chatgpt plans"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phone find my friends not working",
+          "new phones 2026",
+          "new phone who dis game",
+          "new phone plans",
+          "new phones coming out in 2026",
+          "new phones apple",
+          "new phone number"
+        ],
+        "tech & ai": [
+          "tech & ai",
+          "tech & ai mckinsey",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    },
+    "US": {
+      "label": "Global (US proxy)",
+      "trends_rss": [
+        {
+          "title": "china",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 10 Dec 2026 05:50:00 -0800",
+          "news": [
+            {
+              "headline": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html"
+            },
+            {
+              "headline": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+              "source": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html"
+            },
+            {
+              "headline": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+              "source": "Department of Justice (.gov)",
+              "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+            }
+          ]
+        },
+        {
+          "title": "julianne moore",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 10 Dec 2026 05:50:00 -0800",
+          "news": [
+            {
+              "headline": "‘The Debut’ Review: A Show Can Save a Life",
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html"
+            },
+            {
+              "headline": "Julianne Moore and Jesse Eisenberg on the joys, anxieties and mysterious compulsions of acting",
+              "source": "AP News",
+              "url": "https://apnews.com/article/debut-julianne-moore-jesse-eisenberg-b8120cd687130e2b6d52cfe14321991d"
+            },
+            {
+              "headline": "Julianne Moore Won’t Perform Her ‘Debut’ Song at Oscars if It’s Nominated: ‘I Cannot Imagine Singing Live Ever’",
+              "source": "Variety",
+              "url": "https://variety.com/2026/film/awards/julianne-moore-wont-perform-debut-song-oscars-1236969746/"
+            }
+          ]
+        },
+        {
+          "title": "lily collins",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 10 Dec 2026 05:40:00 -0800",
+          "news": [
+            {
+              "headline": "Lily Collins Reveals She Gave an Emotional Goodbye Speech on Her Last Day of Filming Emily in Paris : ‘It Was Overwhelming’ (Exclusive)",
+              "source": "People.com",
+              "url": "https://people.com/lily-collins-emotional-speech-last-day-emily-in-paris-final-season-exclusive-12360961"
+            },
+            {
+              "headline": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
+              "source": "Vogue",
+              "url": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09"
+            },
+            {
+              "headline": "‘Emily In Paris’ Season 6 NYC Premiere Red Carpet Photos",
+              "source": "Deadline",
+              "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
+            }
+          ]
+        },
+        {
+          "title": "hayley atwell",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 05:30:00 -0800",
+          "news": [
+            {
+              "headline": "Hayley Atwell's 10/10 Tomb Raider Series On Netflix Can Be Binged In A Single Weekend",
+              "source": "ScreenRant",
+              "url": "https://screenrant.com/legend-of-the-tomb-raider-hayley-atwell-short-watch-netflix/"
+            },
+            {
+              "headline": "Hayley Atwell's Netflix Tomb Raider Series Delivers A Masterclass In Adventure",
+              "source": "ScreenRant",
+              "url": "https://screenrant.com/tomb-raider-legend-lara-croft-hayley-atwell-netflix-masterclass-adventure/"
+            },
+            {
+              "headline": "In ‘Much Ado,’ Tom Hiddleston and Hayley Atwell Will Make You Swoon",
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/19/theater/much-ado-about-nothing-review-hiddleston-atwell-broadway.html"
+            }
+          ]
+        },
+        {
+          "title": "economic calendar",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 05:20:00 -0800",
+          "news": [
+            {
+              "headline": "US Dollar Rises Early Thursday Before Jobless Claims, S&P Global Services Data",
+              "source": "Moomoo",
+              "url": "https://www.moomoo.com/news/post/1006562931/us-dollar-rises-early-thursday-before-jobless-claims-s-p"
+            },
+            {
+              "headline": "Thursday’s Economic Calendar",
+              "source": "Seeking Alpha",
+              "url": "https://seekingalpha.com/news/4680738-thursdays-economic-calendar"
+            },
+            {
+              "headline": "US Dollar Rises Early Thursday Ahead of Jobless Claims, CPI",
+              "source": "www.marketscreener.com",
+              "url": "https://www.marketscreener.com/news/us-dollar-rises-early-thursday-ahead-of-jobless-claims-cpi-ce7850dbd081f720"
+            }
+          ]
+        },
+        {
+          "title": "jack osbourne",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 10 Dec 2026 05:00:00 -0800",
+          "news": [
+            {
+              "headline": "Jack Osbourne Says His Daughter Maple, 4, Has Been ‘Crying’ at School About Her Late Grandpa Ozzy",
+              "source": "People.com",
+              "url": "https://people.com/jack-osbourne-says-daughter-maple-has-been-crying-at-school-about-late-grandpa-ozzy-osbourne-12363040"
+            },
+            {
+              "headline": "Jack Osbourne Opens Up About the Quiet At-Home Side of Ozzy Osbourne—and How It Shaped His Life With 5 Girls",
+              "source": "Realtor.com",
+              "url": "https://www.realtor.com/news/celebrity-real-estate/jack-osbourne-remembers-life-at-home-ozzy-osbourne/"
+            },
+            {
+              "headline": "Jack Osbourne Reveals His Late Dad Ozzy Is Still the First Name on His Favorite Contacts List",
+              "source": "Parade Magazine",
+              "url": "https://parade.com/celebrities/jack-osbourne-reveals-his-late-dad-ozzy-is-still-the-first-name-on-his-favorite-contacts-list"
+            }
+          ]
+        },
+        {
+          "title": "essence festival 2027",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 10 Dec 2026 05:00:00 -0800",
+          "news": [
+            {
+              "headline": "Essence Festival is moving from New Orleans to Atlanta",
+              "source": "The Atlanta Journal-Constitution",
+              "url": "https://www.ajc.com/news/2026/12/essence-festival-is-moving-from-new-orleans-to-atlanta/"
+            },
+            {
+              "headline": "Atlanta lands Essence Fest after New Orleans split",
+              "source": "Axios",
+              "url": "https://www.axios.com/local/atlanta/2026/12/10/essence-fest-2027-atlanta-new-orleans-july-fourth"
+            },
+            {
+              "headline": "This new festival will replace ESSENCE Fest in New Orleans in 2027",
+              "source": "WWLTV.com",
+              "url": "https://www.wwltv.com/article/entertainment/events/festivals/this-new-festival-will-replace-essence-fest-in-new-orleans-in-2027/289-8db10233-f2c1-4233-b25b-4ec80b9fac7d"
+            }
+          ]
+        },
+        {
+          "title": "keith hernandez",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 04:50:00 -0800",
+          "news": [
+            {
+              "headline": "“Some Lies, Some Exaggerations”: Keith Hernandez Makes Eye-Opening Remark About SNY’s Mets Coverage",
+              "source": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/mlb/articles/lies-exaggerations-keith-hernandez-makes-035015136.html"
+            },
+            {
+              "headline": "Keith Hernandez talks Mets, Tarik Skubal, MLB lockout, stories from 1986",
+              "source": "BVM Sports",
+              "url": "https://bvmsports.com/2026/12/08/keith-hernandez-talks-mets-tarik-skubal-mlb-lockout-stories-from-1986/"
+            },
+            {
+              "headline": "Keith Hernandez Explains SNY's Approach to Retaining Viewers During Mets Blowouts",
+              "source": "재경일보",
+              "url": "https://news.jkn.co.kr/editions/english/post/1156953"
+            }
+          ]
+        },
+        {
+          "title": "dadeschools",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 10 Dec 2026 04:40:00 -0800",
+          "news": [
+            {
+              "headline": "Miami-Dade schools lost 88,000 students. Now they're considering employee buyouts",
+              "source": "NBC 6 South Florida",
+              "url": "https://www.nbcmiami.com/news/local/miami-dade-schools-lost-88000-students-now-theyre-considering-employee-buyouts/3897803/"
+            },
+            {
+              "headline": "Miami-Dade schools consider ‘early retirement’ buyouts to save millions",
+              "source": "Miami Herald",
+              "url": "https://www.miamiherald.com/news/local/education/article318472157.html"
+            },
+            {
+              "headline": "NBC 6. . Just years after facing a teacher shortage, Miami-Dade County Public Schools is now considering early retirement buyouts to reduce costs. With enrollment declining and potential school closures ahead, the district says the proposal could help protect its financial future.\n\n#MiamiDade #PublicSchools #Schools",
+              "source": "Facebook",
+              "url": "https://www.facebook.com/NBC6SouthFlorida/videos/from-teacher-shortages-to-buyouts-miami-dade-schools-face-a-major-shift/1151865500758083/"
+            }
+          ]
+        },
+        {
+          "title": "putin",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 10 Dec 2026 04:40:00 -0800",
+          "news": [
+            {
+              "headline": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+            },
+            {
+              "headline": "Takeaways from Putin’s epic end-of-year press conference",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl"
+            },
+            {
+              "headline": "Russian President Putin's hours-long end-of-year Q&A dominated by Ukraine war - as it happened",
+              "source": "Reuters",
+              "url": "https://www.reuters.com/live/live-putin-set-answer-hours-questions-live-tv-with-ukraine-focus-2026-12-10/"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "artificial intelligence": null,
+        "AI India": null
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai detector",
+          "ai",
+          "ai checker",
+          "airpods",
+          "ai mode",
+          "airpods pro 3",
+          "aileen wuornos",
+          "air canada",
+          "airfrance"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt app",
+          "chatgpt download",
+          "chatgpt dots",
+          "chatgpt desktop",
+          "chatgpt images",
+          "chatgpt zero",
+          "chatpat astra"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phone find my friends not working",
+          "new phones 2026",
+          "new phone who dis game",
+          "new phone plans",
+          "new phones coming out in 2026",
+          "new phones apple",
+          "new phone number"
+        ],
+        "tech & ai": [
+          "tech & ai",
+          "tech & ai mckinsey",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    }
+  },
+  "hacker_news": [
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "points": 1197,
+      "comments": 484,
+      "created_at": "2026-12-09T18:16:47Z"
+    },
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "points": 974,
+      "comments": 168,
+      "created_at": "2026-12-10T12:11:35Z"
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "points": 668,
+      "comments": 316,
+      "created_at": "2026-12-09T21:16:45Z"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "points": 572,
+      "comments": 185,
+      "created_at": "2026-12-09T14:59:58Z"
+    },
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "points": 540,
+      "comments": 319,
+      "created_at": "2026-12-10T10:10:33Z"
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "points": 499,
+      "comments": 236,
+      "created_at": "2026-12-09T21:29:44Z"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "points": 379,
+      "comments": 132,
+      "created_at": "2026-12-10T04:39:10Z"
+    },
+    {
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "points": 359,
+      "comments": 172,
+      "created_at": "2026-12-10T11:14:54Z"
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "points": 289,
+      "comments": 112,
+      "created_at": "2026-12-09T21:03:04Z"
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "points": 278,
+      "comments": 163,
+      "created_at": "2026-12-10T02:39:35Z"
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "points": 271,
+      "comments": 88,
+      "created_at": "2026-12-09T19:05:35Z"
+    },
+    {
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "points": 235,
+      "comments": 77,
+      "created_at": "2026-12-08T13:18:55Z"
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "points": 203,
+      "comments": 80,
+      "created_at": "2026-12-10T00:10:33Z"
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "points": 201,
+      "comments": 45,
+      "created_at": "2026-12-10T01:10:32Z"
+    },
+    {
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "points": 156,
+      "comments": 68,
+      "created_at": "2026-12-09T01:34:33Z"
+    },
+    {
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "points": 135,
+      "comments": 25,
+      "created_at": "2026-12-10T12:50:21Z"
+    },
+    {
+      "title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "url": "https://toaster.locust.lol",
+      "points": 128,
+      "comments": 19,
+      "created_at": "2026-12-08T03:48:29Z"
+    },
+    {
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "points": 121,
+      "comments": 72,
+      "created_at": "2026-12-10T10:00:28Z"
+    },
+    {
+      "title": "Stolen ebike recovery, the FLIT way",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "points": 101,
+      "comments": 68,
+      "created_at": "2026-12-10T09:37:38Z"
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "points": 96,
+      "comments": 31,
+      "created_at": "2026-12-10T08:34:00Z"
+    },
+    {
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "points": 53,
+      "comments": 0,
+      "created_at": "2026-12-10T06:20:01Z"
+    },
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "points": 387,
+      "comments": 280,
+      "created_at": "2026-12-10T04:24:35Z"
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "points": 93,
+      "comments": 100,
+      "created_at": "2026-12-09T22:38:06Z"
+    },
+    {
+      "title": "The Last Boring Slide",
+      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "points": 85,
+      "comments": 83,
+      "created_at": "2026-12-09T22:02:28Z"
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "points": 669,
+      "comments": 316,
+      "created_at": "2026-12-09T21:16:45Z"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "points": 248,
+      "comments": 265,
+      "created_at": "2026-12-09T21:02:22Z"
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "points": 434,
+      "comments": 146,
+      "created_at": "2026-12-09T18:24:12Z"
+    },
+    {
+      "title": "Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active",
+      "url": "https://tangled.org/kaeden.codes/airband",
+      "points": 41,
+      "comments": 6,
+      "created_at": "2026-12-09T17:36:05Z"
+    },
+    {
+      "title": "AI's water use is colossal – scientists are now revealing just how big",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "points": 57,
+      "comments": 54,
+      "created_at": "2026-12-09T16:43:20Z"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "points": 573,
+      "comments": 185,
+      "created_at": "2026-12-09T14:59:58Z"
+    },
+    {
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "points": 117,
+      "comments": 173,
+      "created_at": "2026-12-09T14:33:33Z"
+    },
+    {
+      "title": "Why are we taking AI executives seriously?",
+      "url": null,
+      "points": 816,
+      "comments": 752,
+      "created_at": "2026-12-09T14:23:33Z"
+    },
+    {
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": null,
+      "points": 396,
+      "comments": 236,
+      "created_at": "2026-12-09T10:29:58Z"
+    },
+    {
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "points": 116,
+      "comments": 138,
+      "created_at": "2026-12-09T00:33:18Z"
+    },
+    {
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "points": 61,
+      "comments": 89,
+      "created_at": "2026-12-08T19:15:16Z"
+    },
+    {
+      "title": "A.I. may threaten vital tool for digital security, NSA fears",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "points": 58,
+      "comments": 81,
+      "created_at": "2026-12-08T18:55:56Z"
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "points": 511,
+      "comments": 1320,
+      "created_at": "2026-12-08T18:25:27Z"
+    },
+    {
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "points": 225,
+      "comments": 128,
+      "created_at": "2026-12-08T17:50:55Z"
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "points": 1303,
+      "comments": 590,
+      "created_at": "2026-12-08T17:03:55Z"
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "points": 624,
+      "comments": 198,
+      "created_at": "2026-12-08T17:00:16Z"
+    }
+  ],
+  "wikipedia_top": [
+    {
+      "article": "Main_Page",
+      "views": 3687246,
+      "rank": 1
+    },
+    {
+      "article": "Special:Search",
+      "views": 795988,
+      "rank": 2
+    },
+    {
+      "article": "Wikipedia:Featured_pictures",
+      "views": 556765,
+      "rank": 3
+    },
+    {
+      "article": "Primitive_accumulation",
+      "views": 329428,
+      "rank": 4
+    },
+    {
+      "article": "Frank_Miller",
+      "views": 233380,
+      "rank": 5
+    },
+    {
+      "article": "Killing_of_Jacky_Jie_Cai_Liang",
+      "views": 185803,
+      "rank": 6
+    },
+    {
+      "article": "Alexandria_Ocasio-Cortez",
+      "views": 182299,
+      "rank": 7
+    },
+    {
+      "article": ".xxx",
+      "views": 174320,
+      "rank": 8
+    },
+    {
+      "article": "Deaths_in_2026",
+      "views": 146353,
+      "rank": 9
+    },
+    {
+      "article": "Ramayana_(2026_film)",
+      "views": 125585,
+      "rank": 10
+    },
+    {
+      "article": "Eetha",
+      "views": 119595,
+      "rank": 11
+    },
+    {
+      "article": "Maatrubhumi:_May_War_Rest_in_Peace",
+      "views": 117620,
+      "rank": 12
+    },
+    {
+      "article": "Avengers:_Doomsday",
+      "views": 105352,
+      "rank": 13
+    },
+    {
+      "article": "Jeff_Bezos",
+      "views": 86166,
+      "rank": 14
+    },
+    {
+      "article": "List_of_highest-grossing_Indian_films",
+      "views": 84757,
+      "rank": 15
+    },
+    {
+      "article": "Presley_Gerber",
+      "views": 83732,
+      "rank": 16
+    },
+    {
+      "article": "Ulrich_Siegmund",
+      "views": 74056,
+      "rank": 17
+    },
+    {
+      "article": ".xyz",
+      "views": 70221,
+      "rank": 18
+    },
+    {
+      "article": "Michael_Caine",
+      "views": 69508,
+      "rank": 19
+    },
+    {
+      "article": "Ansel_Adams",
+      "views": 68964,
+      "rank": 20
+    },
+    {
+      "article": "Jun_Maeda",
+      "views": 67962,
+      "rank": 21
+    },
+    {
+      "article": "Ruby_Franke",
+      "views": 67611,
+      "rank": 22
+    },
+    {
+      "article": "Elizabeth_Holmes",
+      "views": 60839,
+      "rank": 23
+    },
+    {
+      "article": "Portal:Current_events",
+      "views": 55653,
+      "rank": 24
+    },
+    {
+      "article": "You_Can_See_Everything",
+      "views": 55182,
+      "rank": 25
+    },
+    {
+      "article": "Hilda_Dajč",
+      "views": 54149,
+      "rank": 26
+    },
+    {
+      "article": "Emma_Corrin",
+      "views": 53455,
+      "rank": 27
+    },
+    {
+      "article": "Saxony-Anhalt",
+      "views": 52784,
+      "rank": 28
+    },
+    {
+      "article": "Godzilla_x_Kong:_Supernova",
+      "views": 52668,
+      "rank": 29
+    },
+    {
+      "article": "Nidal_Hasan",
+      "views": 52434,
+      "rank": 30
+    },
+    {
+      "article": "Scene_(2026_film)",
+      "views": 52063,
+      "rank": 31
+    },
+    {
+      "article": "Nancy_Grace_Roman_Space_Telescope",
+      "views": 49950,
+      "rank": 32
+    },
+    {
+      "article": "Grand_Theft_Auto_VI",
+      "views": 49811,
+      "rank": 33
+    },
+    {
+      "article": "Warren_Buffett",
+      "views": 49057,
+      "rank": 34
+    },
+    {
+      "article": "Harry_McKirdy",
+      "views": 48638,
+      "rank": 35
+    },
+    {
+      "article": "Alternative_for_Germany",
+      "views": 47760,
+      "rank": 36
+    },
+    {
+      "article": "2025_Pahalgam_attack",
+      "views": 46752,
+      "rank": 37
+    },
+    {
+      "article": "Abc_conjecture",
+      "views": 46441,
+      "rank": 38
+    },
+    {
+      "article": "Chuck_Schumer",
+      "views": 45974,
+      "rank": 39
+    },
+    {
+      "article": "Pride_and_Prejudice_(2026_TV_series)",
+      "views": 44005,
+      "rank": 40
+    },
+    {
+      "article": "Wrestlepalooza_(2026)",
+      "views": 43836,
+      "rank": 41
+    },
+    {
+      "article": "Anna's_Archive",
+      "views": 43692,
+      "rank": 42
+    },
+    {
+      "article": "Star_domain",
+      "views": 41364,
+      "rank": 43
+    },
+    {
+      "article": "2028_United_States_Senate_election_in_New_York",
+      "views": 40939,
+      "rank": 44
+    },
+    {
+      "article": "Amanda_Seyfried",
+      "views": 40571,
+      "rank": 45
+    },
+    {
+      "article": "Sinéad_O'Connor",
+      "views": 40116,
+      "rank": 46
+    },
+    {
+      "article": "File:Traffic_Sign_GR_-_KOK_2009_-_R-54.svg",
+      "views": 39630,
+      "rank": 47
+    },
+    {
+      "article": "The_Hunger_Games:_Sunrise_on_the_Reaping",
+      "views": 39539,
+      "rank": 48
+    },
+    {
+      "article": "Jack_Lowden",
+      "views": 39024,
+      "rank": 49
+    },
+    {
+      "article": "The_Body_(TV_series)",
+      "views": 37632,
+      "rank": 50
+    }
+  ],
+  "outlet_headlines": [
+    {
+      "outlet": "TechCrunch",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Uber launches EV charging features to get more drivers to go electric"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "You might be able to get an iPhone Duo for the holidays after all"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "AI’s Jevons paradox may be losing steam"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "I wore Google’s trendy new AI glasses for a week"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "How do you capture a data center?"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Dune: Part Three ends the trilogy in breathtaking form"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Just how shady is Trump’s Nvidia stock?"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "The Verge’s 2026 gift guide for dads"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Microsoft finally addresses years of complaints about Windows Search"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Google will spin up quantum computer at MIT in 2028"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Chiding EPA, scientists say it’s clear climate change impacts health"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial."
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms"
+    }
+  ]
+}
