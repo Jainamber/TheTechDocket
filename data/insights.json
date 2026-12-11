@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T19:51:14.242121+05:30",
+  "generated_at": "2026-12-11T20:27:01.070717+05:30",
   "page_stats": {
-    "real-cost-of-running-ai": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 5
-    },
     "cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona": {
       "clicks": 0,
       "impressions": 0,
       "visits": 4
     },
     "os-omni-benchmark-claude-opus-5-5-gemini-4-argon-ios-gap": {
+      "clicks": 0,
+      "impressions": 0,
+      "visits": 3
+    },
+    "real-cost-of-running-ai": {
       "clicks": 0,
       "impressions": 0,
       "visits": 3
@@ -138,8 +138,8 @@
     }
   },
   "hub_performance": {
-    "hardware": 6,
     "big-tech": 5,
+    "hardware": 4,
     "policy": 11,
     "cybersecurity": 2,
     "ai-models": 1,
