@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T20:27:01.070717+05:30",
+  "generated_at": "2026-12-12T20:13:29.762519+05:30",
   "page_stats": {
+    "real-cost-of-running-ai": {
+      "clicks": 0,
+      "impressions": 0,
+      "visits": 5
+    },
     "cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona": {
       "clicks": 0,
       "impressions": 0,
       "visits": 4
     },
     "os-omni-benchmark-claude-opus-5-5-gemini-4-argon-ios-gap": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 3
-    },
-    "real-cost-of-running-ai": {
       "clicks": 0,
       "impressions": 0,
       "visits": 3
@@ -61,11 +61,6 @@
       "impressions": 0,
       "visits": 1
     },
-    "cert-in-ciad-2026-0062-payment-workflow-fraud-ai-agents": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
     "anthropic-claude-rust-messages-api-rewrite-70-percent-cpu-cut": {
       "clicks": 0,
       "impressions": 0,
@@ -87,16 +82,6 @@
       "visits": 1
     },
     "openai-jony-ive-device": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "eu-ai-act-august-2026-what-changed": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "ai-models-hacking-companies-safety-tests": {
       "clicks": 0,
       "impressions": 0,
       "visits": 1
@@ -126,11 +111,6 @@
       "impressions": 0,
       "visits": 1
     },
-    "openai-agent-hugging-face-breach": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
     "eu-google-android-ai-assistants": {
       "clicks": 0,
       "impressions": 0,
@@ -138,10 +118,10 @@
     }
   },
   "hub_performance": {
+    "hardware": 6,
     "big-tech": 5,
-    "hardware": 4,
-    "policy": 11,
-    "cybersecurity": 2,
+    "policy": 8,
+    "cybersecurity": 1,
     "ai-models": 1,
     "jobs": 1
   },
