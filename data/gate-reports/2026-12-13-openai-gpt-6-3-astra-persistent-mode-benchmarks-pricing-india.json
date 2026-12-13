@@ -1,8 +1,8 @@
 {
   "slug": "openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india",
-  "checked_at": "2026-12-13T11:24:59.277103+05:30",
-  "passed": false,
-  "hard_failures": 1,
+  "checked_at": "2026-12-13T11:44:18.746145+05:30",
+  "passed": true,
+  "hard_failures": 0,
   "soft_warnings": 0,
   "results": [
     {
@@ -254,7 +254,7 @@
     {
       "gate": "S14-in-sitemap-feed",
       "level": "hard",
-      "ok": false,
+      "ok": true,
       "detail": "must be in sitemap.xml; and in feed.xml while inside the newest 20"
     },
     {
