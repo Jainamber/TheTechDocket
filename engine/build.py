@@ -135,13 +135,18 @@ def article_context(cfg, a: dict, arts: list[dict]) -> dict:
             {"@type": "ListItem", "position": 3, "name": a["title"]},
         ],
     }
+    norm_faq = [
+        {"q": f.get("q") or f.get("question") or "",
+         "a": f.get("a") or f.get("answer") or ""}
+        for f in (a.get("faq") or []) if isinstance(f, dict)
+    ]
     faq_jsonld = None
-    if a.get("faq"):
+    if norm_faq:
         faq_jsonld = {
             "@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [{"@type": "Question", "name": f["q"],
                             "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
-                           for f in a["faq"]]}
+                           for f in norm_faq]}
 
     _body_html = render_markdown(cfg, a["_body_md"])
     _words = len(a["_body_md"].split())
@@ -193,7 +198,7 @@ def article_context(cfg, a: dict, arts: list[dict]) -> dict:
         "icon": _icon_name(a),
         "icon_svg": icons.svg_icon(_icon_name(a)),
         "sources": a.get("sources", []),
-        "faq": norm_faq,
+        "faq": norm_faq or None,
         "ymyl_disclaimer": ymyl_map.get(a.get("ymyl")) if a.get("ymyl") else None,
         "blogposting_jsonld": Markup(json.dumps(blogposting, ensure_ascii=False)),
         "breadcrumb_jsonld": Markup(json.dumps(breadcrumb, ensure_ascii=False)),
