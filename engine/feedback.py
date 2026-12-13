@@ -95,6 +95,11 @@ def build_insights() -> dict:
     hist = {p["slug"]: p for p in load_history()["published"]}
     visits = fetch_goatcounter(cfg)
     pages, queries = _read_gsc_csvs()
+    if not visits and not pages and not queries and INSIGHTS.exists():
+        existing = load_insights()
+        if existing.get('page_stats') or existing.get('winning_queries'):
+            print('insights: preserved existing data/insights.json (no local GoatCounter/GSC input)')
+            return existing
 
     page_stats: dict[str, dict] = defaultdict(
         lambda: {"clicks": 0, "impressions": 0, "visits": 0})

@@ -34,8 +34,8 @@ jobs:
 
       - name: Install build & Drive auth dependencies
         run: |
-          python -m pip install --upgrade pip
-          pip install pyyaml jinja2 markdown pillow markupsafe google-auth
+          python -m pip install --upgrade pip beautifulsoup4 requests
+          pip install pyyaml jinja2 markdown pillow markupsafe google-auth beautifulsoup4 requests
 
       - name: Resolve IST date & check 3-day trial circuit breaker
         id: trial
@@ -80,7 +80,7 @@ jobs:
         if: steps.trial.outputs.allowed == 'true' && steps.pull.outputs.pull_code == '0'
         id: pub
         env:
-          GOATCOUNTER_API_TOKEN: ${{ secrets.GOATCOUNTER_API_TOKEN }}
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_API_TOKEN }}
         run: |
           TODAY="${{ steps.trial.outputs.today }}"
           PUBLISHED_ANY=0

@@ -217,7 +217,7 @@ docket:
 # deliberately NO per-card URLs (thin-content control). Gated by D18.
 deck:
   enabled: true
-  max_cards: 90          # newest cards shown on /deck/ and each hub page
+  max_cards: 70          # newest cards shown on /deck/ and each hub page
   page_weight_kb: 150    # D18 budget for /deck/ index.html
 
 # Social carousel export (Instagram-first; proposal 2026-07-23 Phase B).

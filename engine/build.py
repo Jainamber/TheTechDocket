@@ -193,7 +193,7 @@ def article_context(cfg, a: dict, arts: list[dict]) -> dict:
         "icon": _icon_name(a),
         "icon_svg": icons.svg_icon(_icon_name(a)),
         "sources": a.get("sources", []),
-        "faq": a.get("faq"),
+        "faq": norm_faq,
         "ymyl_disclaimer": ymyl_map.get(a.get("ymyl")) if a.get("ymyl") else None,
         "blogposting_jsonld": Markup(json.dumps(blogposting, ensure_ascii=False)),
         "breadcrumb_jsonld": Markup(json.dumps(breadcrumb, ensure_ascii=False)),

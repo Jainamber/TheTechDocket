@@ -918,3 +918,625 @@ built 48 article(s) -> C:\NewStartsNov\TheTechDocket\docs
 [PASS] S15-desc-not-title
 
 ALL HARD GATES PASSED (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-06-cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona.json
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[PASS] G08-no-clickbait
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[PASS] G22-ymyl
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[PASS] S07-word-count
+[PASS] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[PASS] S14-in-sitemap-feed
+[PASS] S15-desc-not-title
+
+ALL HARD GATES PASSED (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-06-cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona.json
+pushed ΓåÆ https://thetechdocket.com/articles/cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona/
+2026-12-06 11:54:13 | Article publish finished (build=0, gate=0, publish=0)
+2026-12-06 11:54:13 | Publishing docket for 2026-12-06
+DOCKET hard-gate failures ΓÇö refusing to publish the docket. The article publish is unaffected.
+[PASS] D01-docket-built
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[PASS] D04-no-clickbait
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[PASS] D07-zero-js
+[PASS] D08-page-weight
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[PASS] D17-card-anchors
+[FAIL] D18-deck-integrity - deck 151KB (budget 150KB)
+[PASS] D19-social-slides
+[PASS] D09-canonicals
+
+DOCKET GATE FAILURES: 1 (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-06-docket.json
+2026-12-06 11:54:14 | Docket publish finished (exit=1)
+2026-12-06 11:54:14 | Refreshing Launchpad share-kit for: cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-06\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-06\launchpad.html
+Target Subreddit: r/technology (Mandatory Flair: 'Discussion')
+2026-12-06 11:54:15 | Launchpad refresh finished (exit=0)
+2026-12-06 11:54:15 | Refreshing Analytics feedback & North Star HTML report
+insights: C:\NewStartsNov\TheTechDocket\data\insights.json (pages=0, queries=0, boost_terms=0)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-06 11:54:16 | Analytics refresh finished (feedback=0, report=0)
+Everything up-to-date
+2026-12-06 11:54:18 | git push exit=0
+2026-12-07 14:07:13 | === Auto-Publish check for 2026-12-07 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+From https://github.com/jainamber/thetechdocket
+ * branch            main       -> FETCH_HEAD
+   41ebfe8..4484374  main       -> origin/main
+Updating 41ebfe8..4484374
+Created autostash: b4e32a6
+Fast-forward
+ data/inbox/2026-12-06.json | 1783 ++++++++++++++++++++++++++++++++++++++++++++
+ data/inbox/2026-12-07.json | 1767 +++++++++++++++++++++++++++++++++++++++++++
+ data/insights.json         |   95 +--
+ 3 files changed, 3551 insertions(+), 94 deletions(-)
+ create mode 100644 data/inbox/2026-12-06.json
+ create mode 100644 data/inbox/2026-12-07.json
+Applying autostash resulted in conflicts.
+Your changes are safe in the stash.
+You can run "git stash pop" or "git stash drop" at any time.
+2026-12-07 14:07:22 | git pull exit=0
+2026-12-07 14:07:22 | No article file found for 2026-12-07 yet.
+2026-12-07 14:07:22 | No docket file found for 2026-12-07 yet.
+2026-12-07 14:07:22 | Refreshing Analytics feedback & North Star HTML report
+insights: C:\NewStartsNov\TheTechDocket\data\insights.json (pages=0, queries=0, boost_terms=0)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-07 14:07:45 | Analytics refresh finished (feedback=0, report=0)
+Everything up-to-date
+2026-12-07 14:07:47 | git push exit=0
+2026-12-09 02:14:05 | === Auto-Publish check for 2026-12-09 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+error: Pulling is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+2026-12-09 02:14:05 | git pull exit=128
+2026-12-09 02:14:05 | No article file found for 2026-12-09 yet.
+2026-12-09 02:14:05 | No docket file found for 2026-12-09 yet.
+2026-12-09 02:14:05 | Refreshing Analytics feedback & North Star HTML report
+insights: C:\NewStartsNov\TheTechDocket\data\insights.json (pages=0, queries=0, boost_terms=0)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-09 02:14:11 | Analytics refresh finished (feedback=0, report=0)
+To https://github.com/jainamber/thetechdocket
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/jainamber/thetechdocket'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-09 02:14:21 | git push exit=1
+2026-12-09 21:27:08 | === Auto-Publish check for 2026-12-09 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+error: Pulling is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+2026-12-09 21:27:09 | git pull exit=128
+2026-12-09 21:27:09 | Building & gating article: openrouter-state-of-ai-2026-agent-tokens-pricing
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+built page missing ΓÇö run `python -m engine.run build` first
+2026-12-09 21:27:25 | BLOCKED: deterministic gate failed for 'openrouter-state-of-ai-2026-agent-tokens-pricing' (exit=1).
+2026-12-09 21:27:25 | Building site for docket 2026-12-09
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+2026-12-09 21:27:26 | Publishing docket for 2026-12-09
+[FAIL] D01-docket-built - docs/docket/<date>/ + docs/docket/ must exist and carry data-date=2026-12-09 ΓÇö run `build` first
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[PASS] D04-no-clickbait
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[FAIL] D07-zero-js - unexpected scripts: 
+[WARN] D08-page-weight - html 999KB (<=90)
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[FAIL] D17-card-anchors - li ids must be unique d1..dN ΓÇö got []
+[FAIL] D18-deck-integrity - deck 151KB (budget 150KB)
+[PASS] D19-social-slides
+[FAIL] D09-canonicals - dated canonical must be https://thetechdocket.com/docket/2026-12-09/, /docket/ must point at the latest dated page, and the dated URL must be in sitemap.xml
+
+DOCKET GATE FAILURES: 5 (1 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-09-docket.json
+DOCKET hard-gate failures ΓÇö refusing to publish the docket. The article publish is unaffected.
+2026-12-09 21:27:29 | Docket publish finished (exit=1)
+2026-12-09 21:27:29 | Refreshing Launchpad share-kit for: openrouter-state-of-ai-2026-agent-tokens-pricing
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-09\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-09\launchpad.html
+Target Subreddit: r/LocalLLaMA (Mandatory Flair: 'Discussion')
+2026-12-09 21:27:30 | Launchpad refresh finished (exit=0)
+2026-12-09 21:27:30 | Refreshing Analytics feedback & North Star HTML report
+insights: C:\NewStartsNov\TheTechDocket\data\insights.json (pages=0, queries=0, boost_terms=0)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-09 21:27:32 | Analytics refresh finished (feedback=0, report=0)
+To https://github.com/jainamber/thetechdocket
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/jainamber/thetechdocket'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-09 21:27:34 | git push exit=1
+2026-12-10 11:49:14 | === Auto-Publish check for 2026-12-10 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+error: Pulling is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+2026-12-10 11:49:14 | git pull exit=128
+2026-12-10 11:49:14 | Building & gating article: nvidia-delayed-10q-federal-probes-taiwan-export-controls
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+built page missing ΓÇö run `python -m engine.run build` first
+2026-12-10 11:49:34 | BLOCKED: deterministic gate failed for 'nvidia-delayed-10q-federal-probes-taiwan-export-controls' (exit=1).
+2026-12-10 11:49:34 | Building site for docket 2026-12-10
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+2026-12-10 11:49:36 | Publishing docket for 2026-12-10
+DOCKET hard-gate failures ΓÇö refusing to publish the docket. The article publish is unaffected.
+[FAIL] D01-docket-built - docs/docket/<date>/ + docs/docket/ must exist and carry data-date=2026-12-10 ΓÇö run `build` first
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[PASS] D04-no-clickbait
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[FAIL] D07-zero-js - unexpected scripts: 
+[WARN] D08-page-weight - html 999KB (<=90)
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[FAIL] D17-card-anchors - li ids must be unique d1..dN ΓÇö got []
+[FAIL] D18-deck-integrity - deck 151KB (budget 150KB)
+[PASS] D19-social-slides
+[FAIL] D09-canonicals - dated canonical must be https://thetechdocket.com/docket/2026-12-10/, /docket/ must point at the latest dated page, and the dated URL must be in sitemap.xml
+
+DOCKET GATE FAILURES: 5 (1 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-10-docket.json
+2026-12-10 11:49:38 | Docket publish finished (exit=1)
+2026-12-10 11:49:38 | Refreshing Launchpad share-kit for: nvidia-delayed-10q-federal-probes-taiwan-export-controls
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-10\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-10\launchpad.html
+Target Subreddit: r/hardware (Mandatory Flair: 'News')
+2026-12-10 11:49:41 | Launchpad refresh finished (exit=0)
+2026-12-10 11:49:41 | Refreshing Analytics feedback & North Star HTML report
+insights: C:\NewStartsNov\TheTechDocket\data\insights.json (pages=0, queries=0, boost_terms=0)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-10 11:49:43 | Analytics refresh finished (feedback=0, report=0)
+To https://github.com/jainamber/thetechdocket
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/jainamber/thetechdocket'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-10 11:49:47 | git push exit=1
+2026-12-11 09:33:05 | === Auto-Publish check for 2026-12-11 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+error: Pulling is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+2026-12-11 09:33:05 | git pull exit=128
+2026-12-11 09:33:06 | Building & gating article: rbi-responsible-ai-guidance-2026-financial-sector-compliance
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+built page missing ΓÇö run `python -m engine.run build` first
+2026-12-11 09:33:27 | BLOCKED: deterministic gate failed for 'rbi-responsible-ai-guidance-2026-financial-sector-compliance' (exit=1).
+2026-12-11 09:33:27 | Building site for docket 2026-12-11
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+2026-12-11 09:33:30 | Publishing docket for 2026-12-11
+DOCKET hard-gate failures ΓÇö refusing to publish the docket. The article publish is unaffected.
+[FAIL] D01-docket-built - docs/docket/<date>/ + docs/docket/ must exist and carry data-date=2026-12-11 ΓÇö run `build` first
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[PASS] D04-no-clickbait
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[FAIL] D07-zero-js - unexpected scripts: 
+[WARN] D08-page-weight - html 999KB (<=90)
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[FAIL] D17-card-anchors - li ids must be unique d1..dN ΓÇö got []
+[FAIL] D18-deck-integrity - deck 151KB (budget 150KB)
+[PASS] D19-social-slides
+[FAIL] D09-canonicals - dated canonical must be https://thetechdocket.com/docket/2026-12-11/, /docket/ must point at the latest dated page, and the dated URL must be in sitemap.xml
+
+DOCKET GATE FAILURES: 5 (1 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-11-docket.json
+2026-12-11 09:33:35 | Docket publish finished (exit=1)
+2026-12-11 09:33:35 | Refreshing Launchpad share-kit for: rbi-responsible-ai-guidance-2026-financial-sector-compliance
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-11\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-11\launchpad.html
+Target Subreddit: r/technology (Mandatory Flair: 'Discussion')
+2026-12-11 09:33:38 | Launchpad refresh finished (exit=0)
+2026-12-11 09:33:38 | Refreshing Analytics feedback & North Star HTML report
+insights: C:\NewStartsNov\TheTechDocket\data\insights.json (pages=0, queries=0, boost_terms=0)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-11 09:33:42 | Analytics refresh finished (feedback=0, report=0)
+To https://github.com/jainamber/thetechdocket
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/jainamber/thetechdocket'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-11 09:33:49 | git push exit=1
+2026-12-12 11:13:39 | === Auto-Publish check for 2026-12-12 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+error: Pulling is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+2026-12-12 11:13:41 | git pull exit=128
+2026-12-12 11:13:42 | Building & gating article: google-gemini-transcribe-1-live-pricing-wer-whisper-india
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+built page missing ΓÇö run `python -m engine.run build` first
+2026-12-12 11:14:11 | BLOCKED: deterministic gate failed for 'google-gemini-transcribe-1-live-pricing-wer-whisper-india' (exit=1).
+2026-12-12 11:14:11 | Building site for docket 2026-12-12
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+2026-12-12 11:14:14 | Publishing docket for 2026-12-12
+DOCKET hard-gate failures ΓÇö refusing to publish the docket. The article publish is unaffected.
+[FAIL] D01-docket-built - docs/docket/<date>/ + docs/docket/ must exist and carry data-date=2026-12-12 ΓÇö run `build` first
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[PASS] D04-no-clickbait
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[FAIL] D07-zero-js - unexpected scripts: 
+[WARN] D08-page-weight - html 999KB (<=90)
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[FAIL] D17-card-anchors - li ids must be unique d1..dN ΓÇö got []
+[FAIL] D18-deck-integrity - deck 151KB (budget 150KB)
+[PASS] D19-social-slides
+[FAIL] D09-canonicals - dated canonical must be https://thetechdocket.com/docket/2026-12-12/, /docket/ must point at the latest dated page, and the dated URL must be in sitemap.xml
+
+DOCKET GATE FAILURES: 5 (1 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-12-docket.json
+2026-12-12 11:14:19 | Docket publish finished (exit=1)
+2026-12-12 11:14:19 | Refreshing Launchpad share-kit for: google-gemini-transcribe-1-live-pricing-wer-whisper-india
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-12\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-12\launchpad.html
+Target Subreddit: r/technology (Mandatory Flair: 'Discussion')
+2026-12-12 11:14:22 | Launchpad refresh finished (exit=0)
+2026-12-12 11:14:22 | Refreshing Analytics feedback & North Star HTML report
+insights: C:\NewStartsNov\TheTechDocket\data\insights.json (pages=0, queries=0, boost_terms=0)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-12 11:14:25 | Analytics refresh finished (feedback=0, report=0)
+To https://github.com/jainamber/thetechdocket
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/jainamber/thetechdocket'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-12 11:14:29 | git push exit=1
+2026-12-13 11:24:25 | === Auto-Publish check for 2026-12-13 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+error: Pulling is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+2026-12-13 11:24:26 | git pull exit=128
+2026-12-13 11:24:27 | Building & gating article: openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[PASS] G08-no-clickbait
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[PASS] G22-ymyl
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[PASS] S07-word-count
+[PASS] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[FAIL] S14-in-sitemap-feed - must be in sitemap.xml; and in feed.xml while inside the newest 20
+[PASS] S15-desc-not-title
+
+HARD GATE FAILURES: 1 (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-13-openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india.json
+2026-12-13 11:24:59 | BLOCKED: deterministic gate failed for 'openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india' (exit=1).
+2026-12-13 11:24:59 | Building site for docket 2026-12-13
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 198, in <module>
+    main()
+    ~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\run.py", line 98, in main
+    build_site()
+    ~~~~~~~~~~^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 896, in build_site
+    **article_context(cfg, a, arts))
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\NewStartsNov\TheTechDocket\engine\build.py", line 142, in article_context
+    "mainEntity": [{"@type": "Question", "name": f["q"],
+                                                 ~^^^^^
+KeyError: 'q'
+2026-12-13 11:25:05 | Publishing docket for 2026-12-13
+DOCKET hard-gate failures ΓÇö refusing to publish the docket. The article publish is unaffected.
+[FAIL] D01-docket-built - docs/docket/<date>/ + docs/docket/ must exist and carry data-date=2026-12-13 ΓÇö run `build` first
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[PASS] D04-no-clickbait
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[FAIL] D07-zero-js - unexpected scripts: 
+[WARN] D08-page-weight - html 999KB (<=90)
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[FAIL] D17-card-anchors - li ids must be unique d1..dN ΓÇö got []
+[FAIL] D18-deck-integrity - deck 151KB (budget 150KB)
+[PASS] D19-social-slides
+[FAIL] D09-canonicals - dated canonical must be https://thetechdocket.com/docket/2026-12-13/, /docket/ must point at the latest dated page, and the dated URL must be in sitemap.xml
+
+DOCKET GATE FAILURES: 5 (1 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-13-docket.json
+2026-12-13 11:25:14 | Docket publish finished (exit=1)
+2026-12-13 11:25:14 | Refreshing Launchpad share-kit for: openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-13\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-13\launchpad.html
+Target Subreddit: r/LocalLLaMA (Mandatory Flair: 'Discussion')
+2026-12-13 11:25:18 | Launchpad refresh finished (exit=0)
+2026-12-13 11:25:18 | Refreshing Analytics feedback & North Star HTML report
+insights: C:\NewStartsNov\TheTechDocket\data\insights.json (pages=0, queries=0, boost_terms=0)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-13 11:25:22 | Analytics refresh finished (feedback=0, report=0)
+To https://github.com/jainamber/thetechdocket
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/jainamber/thetechdocket'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-13 11:25:29 | git push exit=1
