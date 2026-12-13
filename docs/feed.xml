@@ -8,6 +8,55 @@
   <atom:link href="https://thetechdocket.com/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <item>
+    <title>OpenAI GPT-6.3 Astra: 24-Hour Mode, Native Video &amp; $8/$40</title>
+    <link>https://thetechdocket.com/articles/openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india/</guid>
+    <pubDate>Sun, 13 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[OpenAI's GPT-6.3 Astra adds native audio-video, 24-hour persistent mode, and 25% faster API at $8/$40 per 1M tokens, compared to Claude Fable 5.2 and Gemini 4 Neon.]]></description>
+  </item>
+  <item>
+    <title>Google Gemini Transcribe 1: 2.2% WER, 93 Languages &amp; $0.19/Hr</title>
+    <link>https://thetechdocket.com/articles/google-gemini-transcribe-1-live-pricing-wer-whisper-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/google-gemini-transcribe-1-live-pricing-wer-whisper-india/</guid>
+    <pubDate>Sat, 12 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Google's Gemini Transcribe 1 and Live 1 hit 2.2% batch WER across 93 languages at $0.19–$0.38/hr, compared against Whisper and Cohere with India INR math.]]></description>
+  </item>
+  <item>
+    <title>RBI Responsible AI Guidance 2026: 8 Pillars for Finance</title>
+    <link>https://thetechdocket.com/articles/rbi-responsible-ai-guidance-2026-financial-sector-compliance/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/rbi-responsible-ai-guidance-2026-financial-sector-compliance/</guid>
+    <pubDate>Fri, 11 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[RBI's Dec 10 Responsible AI Guidance covers all AI value-chain vendors in Indian finance across 8 pillars, with compliance cost math at ₹92.74/USD.]]></description>
+  </item>
+  <item>
+    <title>Nvidia Delayed 10-Q: Federal Probes &amp; $118B AI Guarantees</title>
+    <link>https://thetechdocket.com/articles/nvidia-delayed-10q-federal-probes-taiwan-export-controls/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/nvidia-delayed-10q-federal-probes-taiwan-export-controls/</guid>
+    <pubDate>Thu, 10 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Nvidia filed its delayed Q3 10-Q on Dec 9 with $115.8B revenue intact, disclosing federal probes, withdrawn audit reliance, Taiwan reviews, and India GPU math.]]></description>
+  </item>
+  <item>
+    <title>OpenRouter 2026: Agents Send 79% of Tokens as Prices Fall 84%</title>
+    <link>https://thetechdocket.com/articles/openrouter-state-of-ai-2026-agent-tokens-pricing/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/openrouter-state-of-ai-2026-agent-tokens-pricing/</guid>
+    <pubDate>Wed, 09 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[OpenRouter's 3.13-quadrillion-token State of AI 2026 report shows agents drive 79% of tokens while blended prices fell 84% to $0.14/1M, with India INR cost math.]]></description>
+  </item>
+  <item>
+    <title>Exchange OWA Zero-Day CVE-2026-145693 Hits CISA KEV Today</title>
+    <link>https://thetechdocket.com/articles/exchange-owa-zero-day-cve-2026-145693-cisa-kev-mitigation/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/exchange-owa-zero-day-cve-2026-145693-cisa-kev-mitigation/</guid>
+    <pubDate>Tue, 08 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Microsoft Exchange Server OWA zero-day CVE-2026-145693 (CVSS 9.3) enters CISA KEV with no permanent Exchange SE patch yet; run EOMT CSP mitigation now.]]></description>
+  </item>
+  <item>
+    <title>Voluntary Buyouts vs Statutory Layoffs: Dec 7 Cuts &amp; India</title>
+    <link>https://thetechdocket.com/articles/voluntary-buyouts-vs-statutory-layoffs-jetbrains-knightscope-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/voluntary-buyouts-vs-statutory-layoffs-jetbrains-knightscope-india/</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Amazon corporate separations begin Dec 7 as Knightscope files a 35% zero-severance 8-K, JetBrains and Mercedes-Benz open buyouts, and India GCC AI demand hits 64%.]]></description>
+  </item>
+  <item>
     <title>Cognition Hits $78B Valuation as Qwen 4 Runs on Apple M5</title>
     <link>https://thetechdocket.com/articles/cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona/</link>
     <guid isPermaLink="true">https://thetechdocket.com/articles/cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona/</guid>
@@ -97,55 +146,6 @@
     <guid isPermaLink="true">https://thetechdocket.com/articles/cisco-expressway-cve-2026-76466-root-rce-exploited-patch-guide/</guid>
     <pubDate>Tue, 24 Nov 2026 07:00:00 +0530</pubDate>
     <description><![CDATA[Attackers are exploiting Cisco Expressway CVE-2026-76466 (CVSS 9.8) for unauthenticated root access. Here are affected builds, IOCs, and the X15.5.20 patch.]]></description>
-  </item>
-  <item>
-    <title>Gemini 4 Neon Benchmarks: Speed, API Cost &amp; Antigravity Bug</title>
-    <link>https://thetechdocket.com/articles/gemini-4-neon-benchmarks-pricing-antigravity-desync/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/gemini-4-neon-benchmarks-pricing-antigravity-desync/</guid>
-    <pubDate>Mon, 23 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Google DeepMind's Gemini 4 Neon scores 61 on Artificial Analysis and 87.4 on LiveBench 2.0 at $3/$15 per 1M tokens, while Antigravity Pro users hit desyncs.]]></description>
-  </item>
-  <item>
-    <title>Watchlist-100 Audit: 6,397 Live Tech Roles vs. Layoff Noise</title>
-    <link>https://thetechdocket.com/articles/watchlist-100-ats-hiring-velocity-vs-layoff-headlines-2026/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/watchlist-100-ats-hiring-velocity-vs-layoff-headlines-2026/</guid>
-    <pubDate>Mon, 23 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Our first-party ATS crawl tracked 6,397 active Watchlist-100 roles across 71 feeds while November layoff rumors lacked WARN filings. Here is what is hiring.]]></description>
-  </item>
-  <item>
-    <title>10 Micro-Businesses to Replace a Tech Job in 2027 (With Math)</title>
-    <link>https://thetechdocket.com/articles/10-ai-micro-businesses-replace-tech-job-2027/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/10-ai-micro-businesses-replace-tech-job-2027/</guid>
-    <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Solo startups hit 36% in the US and 40% in APAC. 10 AI-powered micro-businesses for 2027 with startup costs, pricing math, and India export tax notes.]]></description>
-  </item>
-  <item>
-    <title>CERT-In CIAD-2026-0062: AI Agents &amp; Payment Workflow Fraud</title>
-    <link>https://thetechdocket.com/articles/cert-in-ciad-2026-0062-payment-workflow-fraud-ai-agents/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/cert-in-ciad-2026-0062-payment-workflow-fraud-ai-agents/</guid>
-    <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[CERT-In critical advisory CIAD-2026-0062 warns of payment workflow manipulation and AI-driven agentic attacks across Indian banks, fintechs, and vendors.]]></description>
-  </item>
-  <item>
-    <title>Cursor Weighs Dropping Chinese AI as Sarvam Sells DeepSeek</title>
-    <link>https://thetechdocket.com/articles/cursor-chinese-open-weight-models-sarvam-deepseek/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/cursor-chinese-open-weight-models-sarvam-deepseek/</guid>
-    <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[A 50-page US House report reveals Cursor, Airbnb, and DoorDash rely on Chinese open-weight models, even as India's Sarvam hosts DeepSeek at 450B tokens daily.]]></description>
-  </item>
-  <item>
-    <title>Global Tech Layoffs 2026: Statutory Filings vs. Headlines</title>
-    <link>https://thetechdocket.com/articles/global-tech-layoffs-2026-filings-vs-headlines/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/global-tech-layoffs-2026-filings-vs-headlines/</guid>
-    <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Global tech layoffs topped 139,000 in 2026, yet US BLS payrolls rose 885,000. How WARN notices, SEC filings, and India EPFO rules separate cuts from noise.]]></description>
-  </item>
-  <item>
-    <title>India IT Headcount vs. GCC Hiring in 2026: The Real Split</title>
-    <link>https://thetechdocket.com/articles/india-it-headcount-gcc-hiring-2026-divergence/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/india-it-headcount-gcc-hiring-2026-divergence/</guid>
-    <pubDate>Sun, 22 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[India's top five IT firms shed 6,981 net roles in FY26, yet GCCs leased 19.2M sq ft in H1 2026. Q2 headcount shifts, EPFO ceiling math, and hiring reality.]]></description>
   </item>
 </channel>
 </rss>
