@@ -665,6 +665,24 @@
       },
       "gate_report": "data/gate-reports/2026-12-13-voluntary-buyouts-vs-statutory-layoffs-jetbrains-knightscope-india.json",
       "url": "https://thetechdocket.com/articles/voluntary-buyouts-vs-statutory-layoffs-jetbrains-knightscope-india/"
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "exchange-owa-zero-day-cve-2026-145693-cisa-kev-mitigation",
+      "title": "Exchange OWA Zero-Day CVE-2026-145693 Hits CISA KEV Today",
+      "keyword": "microsoft exchange owa zero day cve 2026 145693 cisa kev",
+      "hub": "cybersecurity",
+      "published_at": "2026-12-13T11:43:56.831659+05:30",
+      "review": {
+        "facts_verified": true,
+        "sources_checked": true,
+        "title_promise_check": true,
+        "no_fabrication": true,
+        "policy_pass": true,
+        "reviewed_at": "2026-12-08T06:50:00+05:30"
+      },
+      "gate_report": "data/gate-reports/2026-12-13-exchange-owa-zero-day-cve-2026-145693-cisa-kev-mitigation.json",
+      "url": "https://thetechdocket.com/articles/exchange-owa-zero-day-cve-2026-145693-cisa-kev-mitigation/"
     }
   ]
 }
