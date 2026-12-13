@@ -71,6 +71,8 @@ def _save_trial_state(state: dict) -> None:
 def check_trial_allowed(run_date: str) -> tuple[bool, str]:
     """Return (allowed, reason). Auto-halts after TRIAL_END_DATE if trial failed."""
     state = _load_trial_state()
+    if state.get("always_on") and not state.get("halted"):
+        return True, "Cloud auto-publish active (always_on)."
     if state.get("halted"):
         return False, "Cloud auto-publish trial previously halted; leaving local Auto-Publish.ps1 fallback in charge."
 
