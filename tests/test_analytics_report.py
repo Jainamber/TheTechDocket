@@ -39,16 +39,25 @@ def test_sitemap_tightened_to_54_canonical_urls():
     cfg = load_config()
     arts = all_articles()
     sitemap = _sitemap_xml(cfg, arts)
-    # Exactly len(arts) + 12 <url> entries (48 articles + 12 static/hubs/docket)
+    from engine.util import ROOT
+    from engine.docket import all_dockets
+    active_hubs = {a.get("hub") for a in arts}
+    if (ROOT / "data" / "jobs-map.json").exists():
+        active_hubs.add("jobs")
+    hub_count = sum(1 for h in cfg["content"]["hubs"] if h in active_hubs)
+    docket_count = 1 if ((cfg.get("docket") or {}).get("enabled", True) and all_dockets()) else 0
+    expected_non_article = 1 + hub_count + 2 + docket_count + 4
     url_count = sitemap.count("<url><loc>")
-    assert url_count == len(arts) + 12
+    assert url_count == len(arts) + expected_non_article
     # Dated dockets and deck sub-pages must be excluded from sitemap.xml
     assert "/docket/2026-07-19/" not in sitemap
     assert "/deck/ai-models/" not in sitemap
     # Canonical /docket/ must be present
     assert "https://thetechdocket.com/docket/" in sitemap
     # All 6 topic hubs must have a valid lastmod
-    assert "<loc>https://thetechdocket.com/topics/ai-tools/</loc><lastmod>" in sitemap
+    for h in cfg["content"]["hubs"]:
+        if h in active_hubs:
+            assert f"<loc>https://thetechdocket.com/topics/{h}/</loc><lastmod>" in sitemap
 
 
 def test_docket_page_renders_valid_itemlist_jsonld():

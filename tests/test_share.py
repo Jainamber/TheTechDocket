@@ -23,10 +23,11 @@ def test_reddit_flair_mapping_and_api():
 
 
 def test_build_share_kit_generates_markdown():
-    res = build_share_kit(slug="discord-kills-electron-rust-windows-11",
+    sample_slug = all_articles()[0]["slug"]
+    res = build_share_kit(slug=sample_slug,
                           chosen_sub="developersIndia",
                           open_browser=False)
-    assert res["slug"] == "discord-kills-electron-rust-windows-11"
+    assert res["slug"] == sample_slug
     assert res["primary_sub"] == "developersIndia"
     assert res["flair"] == "News"
     assert "reddit.com/r/developersIndia/submit" in res["reddit_url"]
@@ -34,7 +35,7 @@ def test_build_share_kit_generates_markdown():
     path = pathlib.Path(res["path"])
     assert path.exists()
     content = path.read_text(encoding="utf-8")
-    assert "https://thetechdocket.com/articles/discord-kills-electron-rust-windows-11/" in content
+    assert f"https://thetechdocket.com/articles/{sample_slug}/" in content
     assert "news.ycombinator.com/submitlink" in content
     assert "reddit.com/r/developersIndia/submit" in content
     assert "Required Post Flair:" in content
@@ -44,7 +45,8 @@ def test_build_share_kit_generates_markdown():
 
 def test_build_share_kit_generates_launchpad_and_tracking():
     from engine.share import get_shared_slugs, mark_as_shared
-    res = build_share_kit(slug="discord-kills-electron-rust-windows-11",
+    sample_slug = all_articles()[0]["slug"]
+    res = build_share_kit(slug=sample_slug,
                           chosen_sub="developersIndia",
                           open_browser=False)
     assert res.get("launchpad_path") is not None
@@ -107,7 +109,7 @@ def test_llms_txt_and_robots_txt_spec():
     assert "# The Tech Docket" in llms
     assert "https://thetechdocket.com/sitemap.xml" in llms
     assert "https://thetechdocket.com/docket/" in llms
-    assert "https://thetechdocket.com/articles/discord-kills-electron-rust-windows-11/" in llms
+    assert f"https://thetechdocket.com/articles/{arts[0]['slug']}/" in llms
 
     robots = _robots_txt(cfg)
     assert "User-agent: OAI-SearchBot" in robots
