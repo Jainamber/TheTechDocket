@@ -683,6 +683,24 @@
       },
       "gate_report": "data/gate-reports/2026-12-13-exchange-owa-zero-day-cve-2026-145693-cisa-kev-mitigation.json",
       "url": "https://thetechdocket.com/articles/exchange-owa-zero-day-cve-2026-145693-cisa-kev-mitigation/"
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "openrouter-state-of-ai-2026-agent-tokens-pricing",
+      "title": "OpenRouter 2026: Agents Send 79% of Tokens as Prices Fall 84%",
+      "keyword": "openrouter state of ai 2026 agentic tokens blended price",
+      "hub": "ai-models",
+      "published_at": "2026-12-13T11:44:01.453686+05:30",
+      "review": {
+        "facts_verified": true,
+        "sources_checked": true,
+        "title_promise_check": true,
+        "no_fabrication": true,
+        "policy_pass": true,
+        "reviewed_at": "2026-12-09T06:55:00+05:30"
+      },
+      "gate_report": "data/gate-reports/2026-12-13-openrouter-state-of-ai-2026-agent-tokens-pricing.json",
+      "url": "https://thetechdocket.com/articles/openrouter-state-of-ai-2026-agent-tokens-pricing/"
     }
   ]
 }
