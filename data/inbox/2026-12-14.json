@@ -1,0 +1,1767 @@
+{
+  "date": "2026-12-14",
+  "generated_by": "engine.fetchers",
+  "sources_status": {
+    "trends_rss_IN": "ok",
+    "news_IN_smartphone l": "ok",
+    "news_IN_AI regulatio": "ok",
+    "suggest_IN_ai": "ok",
+    "suggest_IN_chatgpt": "ok",
+    "suggest_IN_new phone": "ok",
+    "suggest_IN_tech & ai": "ok",
+    "trends_rss_US": "ok",
+    "news_US_smartphone l": "ok",
+    "news_US_AI regulatio": "ok",
+    "suggest_US_ai": "ok",
+    "suggest_US_chatgpt": "ok",
+    "suggest_US_new phone": "ok",
+    "suggest_US_tech & ai": "ok",
+    "hn": "ok",
+    "wiki_en": "ok",
+    "outlets": "ok"
+  },
+  "markets": {
+    "IN": {
+      "label": "India",
+      "trends_rss": [
+        {
+          "title": "துரைமுருகன்",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:40:00 -0800",
+          "news": [
+            {
+              "headline": "கருத்துரிமை மீதான தாக்குதல்! இது மக்களாட்சியா? காட்டாட்சியா? சீமான் கண்டனம்",
+              "source": "DinaMani",
+              "url": "https://www.dinamani.com/tamilnadu/2026/Dec/13/ntk-seeman-condemns-the-arrest-of-saattai-duraimurugan-for-criticizing-the-tvk-government"
+            },
+            {
+              "headline": "`கைதாகிறாரா சாட்டை துரைமுருகன்?' - த.வெ.க தரப்பு பிளான் என்ன?",
+              "source": "Vikatan",
+              "url": "https://www.vikatan.com/government-and-politics/governance/tvk-plans-to-arrest-sattai-duraimurugan"
+            },
+            {
+              "headline": "த.வெ.க., பெண் பற்றி வீடியோ நா.த.க., நிர்வாகி மீது வழக்கு",
+              "source": "Dinamalar",
+              "url": "https://www.dinamalar.com/news/tamil-nadu-news/video-about-tvk-woman-sues-ntk-executive/4402599"
+            }
+          ]
+        },
+        {
+          "title": "స్టాక్",
+          "approx_traffic": "500+",
+          "pub_date": "Mon, 14 Dec 2026 05:30:00 -0800",
+          "news": [
+            {
+              "headline": "stock market: ఫ్లాట్‌గా ముగిసిన మార్కెట్‌ సూచీలు",
+              "source": "Eenadu",
+              "url": "https://www.eenadu.net/telugu-news/business/sensex-ends-flat-on-sec-14/0101/126227714"
+            },
+            {
+              "headline": "స్టాక్ మార్కెట్ అప్డేట్: సెన్సెక్స్, నిఫ్టీ ఇలా..",
+              "source": "Sakshi",
+              "url": "https://www.sakshi.com/telugu-news/business/stock-market-update-today-know-sensex-and-nifty-2987240"
+            },
+            {
+              "headline": "Stock Markets | రిటైల్ షేర్‌ల‌లో న‌ష్టం.. స్వ‌ల్ప న‌ష్టాల్లో ముగిసిన స్టాక్ మార్కెట్‌లు",
+              "source": "Namasthe Telangana",
+              "url": "https://www.ntnews.com/business/stock-markets-sensex-down-174-points-nifty-at-25886-in-closing-auction-session-2584102"
+            }
+          ]
+        },
+        {
+          "title": "വൈദ്യുതി",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:30:00 -0800",
+          "news": [
+            {
+              "headline": "വൈദ്യുതി പ്രതിസന്ധിക്ക് പരിഹാരം; മഹാരാഷ്ട്രയിലെ എസ്ടിപിഎല്ലുമായി കരാർ ഒപ്പിട്ട് കെഎസ്ഇബി, 540 മെഗാവാട്ട് ലഭിക്കും",
+              "source": "Manorama Online",
+              "url": "https://www.manoramaonline.com/news/latest-news/2026/12/14/kseb-signs-long-term-power-deal-to-overcome-crisis.html"
+            },
+            {
+              "headline": "സിന്നാര്‍ വൈദ്യുതി നിലയത്തില്‍ നിന്ന് ദീര്‍ഘകാല കരാറിന് അനുമതി",
+              "source": "Thejas News",
+              "url": "https://www.thejasnews.com/latestnews/approval-granted-for-a-long-term-contract-from-the-sinnar-power-plant-277991"
+            },
+            {
+              "headline": "ആശ്വാസം...; സിന്നാർ വൈദ്യുതി നിലയത്തിൽനിന്ന് ദീർഘകാല വൈദ്യുതി കരാറിന് അനുമതി, യൂണിറ്റിന് 5 രൂപ 28 പൈസ",
+              "source": "Mathrubhumi",
+              "url": "https://www.mathrubhumi.com/news/kerala/kerala-sinnar-power-plant-long-term-agreement-2026-nplu9ls6"
+            }
+          ]
+        },
+        {
+          "title": "ബാങ്ക്",
+          "approx_traffic": "500+",
+          "pub_date": "Mon, 14 Dec 2026 05:20:00 -0800",
+          "news": [
+            {
+              "headline": "വിലക്കയറ്റം വീണ്ടും ആർബിഐ 'സഹന പരിധി'ക്കു മുകളിൽ, പരിധി ലംഘിച്ച് തീവില; 'പലിശ ഭാരം' പൊള്ളിക്കും, കേരളത്തിന് ആശ്വാസം",
+              "source": "Manorama Online",
+              "url": "https://www.manoramaonline.com/business/economy/2026/12/14/india-retail-inflation-november-2026.html"
+            },
+            {
+              "headline": "ഇന്ത്യയിൽ തീ പിടിക്കുന്ന വിലക്കയറ്റം; കുടുംബ ബജറ്റുകൾക്ക് സമ്മർദ്ദം, നവംബറിൽ 6.17%, റോക്കറ്റായി ഉള്ളിവില",
+              "source": "The Economic Times Malayalam",
+              "url": "https://malayalam.economictimes.com/news/general/india-retail-inflation-hike-6-17-percent-2026-november-pressure-family-budget-onion-price/articleshow/136727663.cms"
+            },
+            {
+              "headline": "റിസര്‍വ് ബാങ്ക് വീണ്ടും പലിശനിരക്ക് വര്‍ധിപ്പിക്കുമോ?; പണപ്പെരുപ്പ നിരക്ക് ആറിന് മുകളില്‍ തന്നെ",
+              "source": "Samakalika Malayalam",
+              "url": "https://www.samakalikamalayalam.com/business-news/retail-inflation-rises-to-617-in-november-remains-above-rbis-upper-tolerance-limit"
+            }
+          ]
+        },
+        {
+          "title": "मियामी",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:20:00 -0800",
+          "news": [
+            {
+              "headline": "ट्रंप ने मियामी को कैसे दुनिया की सियासत का केंद्र बना दिया",
+              "source": "BBC",
+              "url": "https://www.bbc.com/hindi/articles/c3y0xzkjd7zlo"
+            },
+            {
+              "headline": "मियामी में जी20 नेताओं का दो दिवसीय शिखर सम्मेलन आज से शुरू",
+              "source": "News On AIR",
+              "url": "https://newsonair.gov.in/hi/a-two-day-g20-leaders-summit-begins-today-in-miami/"
+            },
+            {
+              "headline": "शी जिनपिंग के साथ डिनर, एर्दोगन से मुलाकात और वियतनाम से ट्रेड डील... ट्रंप के G20 एजेंडे में क्या-क्या?",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/world/story/trump-g20-summit-xi-dinner-erdogan-meeting-vietnam-trade-deal-ntc-aktw-dskc-2720523-2026-12-13"
+            }
+          ]
+        },
+        {
+          "title": "शनि",
+          "approx_traffic": "2000+",
+          "pub_date": "Mon, 14 Dec 2026 05:10:00 -0800",
+          "news": [
+            {
+              "headline": "Shani Gochar 2026: शनि की सीधी चाल से चमकेगी 4 राशियों की किस्मत, अगले 58 दिन बंपर लाभ!",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/religion/news/story/shani-margi-2026-4-lucky-zodiac-signs-next-58-days-shani-transit-taurus-libra-capricorn-aquarius-luck-tviss-dskc-2720787-2026-12-13"
+            },
+            {
+              "headline": "शनि मार्गी 11 दिसंबर: आज से बदल जाएगी इन 2 राशियों की किस्मत, करियर में छलांग और बड़े धन लाभ के योग",
+              "source": "India TV Hindi",
+              "url": "https://www.indiatv.in/religion/news-shani-margi-2026-aaj-se-badal-jayegi-2-rashiyon-ki-kismat-career-mein-trakki-aur-dhan-labh-ke-yog-2026-12-11-1259163"
+            },
+            {
+              "headline": "Aaj Ka Rashifal 11 December 2026: मीन में मार्गी हुए शनिदेव, जानें सभी 12 राशियों का हाल",
+              "source": "ABP News",
+              "url": "https://www.abplive.com/lifestyle/religion/aaj-ka-rashifal-11-december-2026-shani-margi-horoscope-mesh-to-meen-in-hindi-3225602"
+            }
+          ]
+        },
+        {
+          "title": "stock",
+          "approx_traffic": "500+",
+          "pub_date": "Mon, 14 Dec 2026 05:10:00 -0800",
+          "news": [
+            {
+              "headline": "Why is Perimeter stock surging today? By Investing.com",
+              "source": "Investing.com India",
+              "url": "https://in.investing.com/news/stock-market-news/why-is-perimeter-stock-surging-today-93CH-5756631"
+            },
+            {
+              "headline": "Perimeter Group to Replace Organon in the S&P SmallCap 600",
+              "source": "Securities.io",
+              "url": "https://www.securities.io/perimeter-group-to-replace-organon-in-the-s-and-p-smallcap-600/"
+            },
+            {
+              "headline": "Perimeter Group Joins S&P SmallCap 600 on Dec. 16",
+              "source": "kalkine.com",
+              "url": "https://kalkine.com/news/announcements/perimeter-group-joins-sp-smallcap-600-on-dec-16"
+            }
+          ]
+        },
+        {
+          "title": "ലിജു കൃഷ്ണ",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:10:00 -0800",
+          "news": [
+            {
+              "headline": "'ഗീതു മോഹൻദാസ് ഒരു നാടിന്റെ സിനിമാ സ്വപ്നങ്ങളെയാണ് നിങ്ങൾ വഞ്ചിച്ചത്', കുറിപ്പുമായി ലിജു കൃഷ്ണ",
+              "source": "Oneindia Malayalam",
+              "url": "https://malayalam.oneindia.com/movie-news/geethu-mohandas-you-have-betrayed-the-cinematic-dreams-of-an-entire-region-alleges-director-liju-607099.html"
+            },
+            {
+              "headline": "'Criminal tendencies, ego and revenge'; FEFKA reinstates film director Liju Krishna - CINEMA - CINE NEWS",
+              "source": "Kerala Kaumudi",
+              "url": "https://www.keralakaumudi.com/en/cinema/cine-news/liju-krishna-back-in-fefka-1835324"
+            },
+            {
+              "headline": "‘You shattered the dreams of an entire village; Geetu Mohandas, art, people and time will record your injustices’",
+              "source": "Kerala Kaumudi",
+              "url": "https://keralakaumudi.com/en/cinema/cine-news/liju-krishna-accuses-geetu-mohandas-of-ruining-maloor-villagers-film-dreams-1836841"
+            }
+          ]
+        },
+        {
+          "title": "u17 fifa world cup",
+          "approx_traffic": "2000+",
+          "pub_date": "Mon, 14 Dec 2026 05:10:00 -0800",
+          "news": [
+            {
+              "headline": "Italy taste rare World Cup success, beat Spain to win U17 title",
+              "source": "ESPN India",
+              "url": "https://www.espn.in/football/story/_/id/50771021/italy-spain-17-world-cup"
+            },
+            {
+              "headline": "Defeat in the U17 World Cup final for seven blaugranes",
+              "source": "FC Barcelona Website",
+              "url": "https://www.fcbarcelona.com/en/football/barca-academy/news/4623136/defeat-in-the-u17-world-cup-final-for-seven-blaugranes"
+            },
+            {
+              "headline": "Next generation shines at the 2026 FIFA U17 World Cup: Qatar deliver another successful FIFA tournament",
+              "source": "Goal.com",
+              "url": "https://www.goal.com/en-in/lists/next-generation-shines-at-the-2026-fifa-u17-world-cup-qatar-deliver-another-successful-fifa-tournament/bltca075ebe5474f843"
+            }
+          ]
+        },
+        {
+          "title": "kerala blasters vs punjab",
+          "approx_traffic": "20000+",
+          "pub_date": "Mon, 14 Dec 2026 05:00:00 -0800",
+          "news": [
+            {
+              "headline": "Kerala Blasters take on Punjab FC in ISL; Prime Volleyball League continues: Indian Sports LIVE, December 14",
+              "source": "ESPN India",
+              "url": "https://www.espn.in/espn/story/_/id/50776761/kerala-blasters-take-punjab-fc-isl-prime-volleyball-league-continues-indian-sports-live-december-14"
+            },
+            {
+              "headline": "Kerala Blasters goes up against gritty Punjab FC, aims to break Kochi hoodoo",
+              "source": "The Hindu",
+              "url": "https://www.thehindu.com/sport/football/kerala-blasters-goes-up-against-gritty-punjab-fc-aims-to-break-kochi-hoodoo/article71811756.ece"
+            },
+            {
+              "headline": "Blasters Eye Top-Six Boost Against Stubborn Punjab FC",
+              "source": "Indian Super League | Official Website",
+              "url": "https://www.indiansuperleague.com/news/blasters-eye-top-six-boost-against-stubborn-punjab-fc"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "smartphone launch": [
+          {
+            "title": "Realme unveils ‘Own Your Game’ brand slogan, sharpens focus on mobile gaming - ET BrandEquity",
+            "source": "ET BrandEquity",
+            "pub_date": "Mon, 14 Dec 2026 10:50:00 GMT"
+          },
+          {
+            "title": "Realme 17 Ultra design and colour options officially revealed ahead of India launch - 91Mobiles",
+            "source": "91Mobiles",
+            "pub_date": "Mon, 14 Dec 2026 10:22:37 GMT"
+          },
+          {
+            "title": "New laser-equipped rugged smartphone launches with 11,000 mAh battery and built-in camping light - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Mon, 14 Dec 2026 05:57:00 GMT"
+          },
+          {
+            "title": "Huawei Unveils Dual Wide Foldable Smartphone and Watch AIR for Global Launch - SME & Entrepreneurship Magazine",
+            "source": "SME & Entrepreneurship Magazine",
+            "pub_date": "Fri, 11 Dec 2026 08:30:00 GMT"
+          },
+          {
+            "title": "Citi: XIAOMI-W Launches Xiaomi 18 With Higher Smartphone Pricing and Expanded AI Edge Ecosystem Product Line - TradingView",
+            "source": "TradingView",
+            "pub_date": "Fri, 11 Dec 2026 10:38:03 GMT"
+          },
+          {
+            "title": "Huawei Global Innovative Product Launch Set for December 10 - ANTARA News",
+            "source": "ANTARA News",
+            "pub_date": "Mon, 14 Dec 2026 09:26:05 GMT"
+          },
+          {
+            "title": "Motorola launches Signature 27 flagship smartphone at Rs 1,34,999 - Indian Television Dot Com",
+            "source": "Indian Television Dot Com",
+            "pub_date": "Wed, 09 Dec 2026 12:14:17 GMT"
+          },
+          {
+            "title": "Knorr borrows the smartphone launch playbook to unveil its Pro 5G protein soups - Adgully",
+            "source": "Adgully",
+            "pub_date": "Mon, 07 Dec 2026 06:30:00 GMT"
+          },
+          {
+            "title": "Amazon plans multiple mobile AI devices for launch in 2027 - Investing.com",
+            "source": "Investing.com",
+            "pub_date": "Thu, 10 Dec 2026 11:18:38 GMT"
+          },
+          {
+            "title": "Vivo V80 FE India launch date officially revealed: here’s what to expect - 91Mobiles",
+            "source": "91Mobiles",
+            "pub_date": "Thu, 10 Dec 2026 04:15:49 GMT"
+          },
+          {
+            "title": "Affordable smartphone launches with dual displays and 64 MP camera for under $100 - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Mon, 14 Dec 2026 03:25:00 GMT"
+          },
+          {
+            "title": "Spacetalk Begins Smartphone Safety Pilot Ahead of December Launch - TradingView",
+            "source": "TradingView",
+            "pub_date": "Sun, 06 Dec 2026 23:52:18 GMT"
+          },
+          {
+            "title": "Motorola Signature 27 launching in India in December; iQOO 16 and OPPO Reno 17 expected - 91Mobiles",
+            "source": "91Mobiles",
+            "pub_date": "Mon, 30 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Vivo set to launch smartphone with ultra-thin 8,000mAh battery and Snapdragon 8s Gen 4 processor - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Fri, 11 Dec 2026 11:52:00 GMT"
+          },
+          {
+            "title": "Xiaomi 18 launches in China with Snapdragon 8 Elite Gen 6, 200MP Leica cameras, and more - 91Mobiles",
+            "source": "91Mobiles",
+            "pub_date": "Thu, 10 Dec 2026 11:56:32 GMT"
+          },
+          {
+            "title": "OnePlus officially launches 7,000mAh smartphone with 144Hz display - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Sun, 29 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "iQOO 16s camera specs, software update policy confirmed ahead of India launch - 91Mobiles",
+            "source": "91Mobiles",
+            "pub_date": "Fri, 11 Dec 2026 08:10:48 GMT"
+          },
+          {
+            "title": "Ultra-slim smartphone teased with 7-inch 2K AMOLED display and 7,000mAh battery - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Fri, 11 Dec 2026 00:36:00 GMT"
+          },
+          {
+            "title": "New iPhone 18 Pro-inspired affordable smartphone debuts with 90 Hz display and 2 TB expandable storage - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Fri, 11 Dec 2026 17:17:00 GMT"
+          },
+          {
+            "title": "Huawei unveils eight new products globally, led by Pura X Max foldable smartphone and Watch Air - varindia",
+            "source": "varindia",
+            "pub_date": "Fri, 11 Dec 2026 12:17:34 GMT"
+          },
+          {
+            "title": "i.safe MOBILE launch Zone 2/22 5G smartphone - Agg-Net",
+            "source": "Agg-Net",
+            "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Xiaomi 18 Pro India launch set for 7th January 2027 - MobiGyaan",
+            "source": "MobiGyaan",
+            "pub_date": "Thu, 10 Dec 2026 03:43:41 GMT"
+          },
+          {
+            "title": "Amazon plans to launch portable AI gadgets in 2027 - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "pub_date": "Thu, 10 Dec 2026 15:09:41 GMT"
+          },
+          {
+            "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. - Ars Technica",
+            "source": "Ars Technica",
+            "pub_date": "Thu, 10 Dec 2026 19:48:22 GMT"
+          },
+          {
+            "title": "5 upcoming flagship smartphones worth waiting for in India - 91Mobiles",
+            "source": "91Mobiles",
+            "pub_date": "Sat, 07 Nov 2026 08:00:00 GMT"
+          }
+        ],
+        "AI regulation": [
+          {
+            "title": "India favours risk-based approach to AI regulation, rules out blanket law - ET Enterprise AI",
+            "source": "ET Enterprise AI",
+            "pub_date": "Mon, 14 Dec 2026 09:16:23 GMT"
+          },
+          {
+            "title": "Microsoft President Calls on Congress to Move Faster on AI Rules - Bloomberg",
+            "source": "Bloomberg",
+            "pub_date": "Sun, 13 Dec 2026 18:25:35 GMT"
+          },
+          {
+            "title": "Microsoft founder Bill Gates on AI regulation, future of philanthropy and Trump Accounts - CNBC",
+            "source": "CNBC",
+            "pub_date": "Fri, 11 Dec 2026 13:57:00 GMT"
+          },
+          {
+            "title": "‘Regulation will be AI innovation’s best friend’: Experts discuss the future of artificial intelligence at ... - Firstpost",
+            "source": "Firstpost",
+            "pub_date": "Sun, 13 Dec 2026 18:35:52 GMT"
+          },
+          {
+            "title": "Andrew Bailey urges trust and regulation as AI grows - NewsBytes",
+            "source": "NewsBytes",
+            "pub_date": "Mon, 14 Dec 2026 13:34:37 GMT"
+          },
+          {
+            "title": "India favours risk-based AI regulation over blanket law - The Economic Times",
+            "source": "The Economic Times",
+            "pub_date": "Mon, 14 Dec 2026 00:30:00 GMT"
+          },
+          {
+            "title": "Business secretary warns against laws to slow AI development - BBC",
+            "source": "BBC",
+            "pub_date": "Sun, 06 Dec 2026 14:43:37 GMT"
+          },
+          {
+            "title": "AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog",
+            "source": "The Official Microsoft Blog",
+            "pub_date": "Tue, 08 Dec 2026 12:07:34 GMT"
+          },
+          {
+            "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns - Al Jazeera",
+            "source": "Al Jazeera",
+            "pub_date": "Wed, 09 Dec 2026 03:05:14 GMT"
+          },
+          {
+            "title": "Democrats must unite on AI regulation. Here’s our three-point plan | Nathan E Sanders and Bruce Schneier - The Guardian",
+            "source": "The Guardian",
+            "pub_date": "Wed, 25 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Differences between Ethics and Regulation in AI Development - infoq.com",
+            "source": "infoq.com",
+            "pub_date": "Mon, 14 Dec 2026 10:40:23 GMT"
+          },
+          {
+            "title": "Microsoft CEO joins growing calls for AI regulation - Semafor",
+            "source": "Semafor",
+            "pub_date": "Mon, 14 Dec 2026 12:00:00 GMT"
+          },
+          {
+            "title": "Microsoft’s president urges US Congress to accelerate AI regulation - A News",
+            "source": "A News",
+            "pub_date": "Mon, 14 Dec 2026 07:36:23 GMT"
+          },
+          {
+            "title": "Microsoft president urges incoming US Congress to accelerate AI regulation - Yeni Safak English",
+            "source": "Yeni Safak English",
+            "pub_date": "Mon, 14 Dec 2026 11:01:44 GMT"
+          },
+          {
+            "title": "Microsoft's Brad Smith urges US Congress to speed up AI regulation - Türkiye Today",
+            "source": "Türkiye Today",
+            "pub_date": "Mon, 14 Dec 2026 07:33:26 GMT"
+          },
+          {
+            "title": "Draft paper on AI regulation: Govt body may gather ‘intel’, firms can’t blame AI’s ‘probabilistic nature’ - ThePrint",
+            "source": "ThePrint",
+            "pub_date": "Fri, 11 Dec 2026 15:09:45 GMT"
+          },
+          {
+            "title": "AI regulation: the case for light touch and enlightened self-interest - The Strategist | ASPI's analysis and commentary site",
+            "source": "The Strategist | ASPI's analysis and commentary site",
+            "pub_date": "Mon, 14 Dec 2026 04:32:29 GMT"
+          },
+          {
+            "title": "Microsoft AI Regulation Push Targets Congress - remio",
+            "source": "remio",
+            "pub_date": "Mon, 14 Dec 2026 13:44:31 GMT"
+          },
+          {
+            "title": "Bank of England: AI Needs Public Trust and Regulation for Profit - Global Banking & Finance Review",
+            "source": "Global Banking & Finance Review",
+            "pub_date": "Mon, 14 Dec 2026 13:27:45 GMT"
+          },
+          {
+            "title": "UN rights chief renews call for tighter AI regulation - Al Jazeera",
+            "source": "Al Jazeera",
+            "pub_date": "Wed, 09 Dec 2026 17:00:03 GMT"
+          },
+          {
+            "title": "MI6 warning lifts UK public support for AI regulation - Ticker News",
+            "source": "Ticker News",
+            "pub_date": "Mon, 14 Dec 2026 11:20:35 GMT"
+          },
+          {
+            "title": "The people who really write the rules on AI - tovima.com",
+            "source": "tovima.com",
+            "pub_date": "Mon, 14 Dec 2026 12:11:23 GMT"
+          },
+          {
+            "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers - The Guardian",
+            "source": "The Guardian",
+            "pub_date": "Tue, 08 Dec 2026 14:00:00 GMT"
+          },
+          {
+            "title": "UN human rights chief urges AI regulation amid growing risk concerns - Reuters",
+            "source": "Reuters",
+            "pub_date": "Wed, 09 Dec 2026 09:44:41 GMT"
+          },
+          {
+            "title": "Don’t Use Taxes to Hold Back AI - Bloomberg",
+            "source": "Bloomberg",
+            "pub_date": "Mon, 14 Dec 2026 11:00:13 GMT"
+          }
+        ]
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai detector",
+          "ai",
+          "ai checker",
+          "airpods",
+          "ai mode",
+          "aileen wuornos",
+          "ai humanizer",
+          "airpods pro 3",
+          "aidvantage"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt app",
+          "chatgpt images",
+          "chatgpt download",
+          "chatgpt gpt",
+          "chatgpt zero",
+          "chatgpt desktop",
+          "chatgpt dots"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phones 2026",
+          "new phone find my friends not working",
+          "new phone who dis game",
+          "new phone plans",
+          "new phones coming out in 2026",
+          "new phone number",
+          "new phones apple"
+        ],
+        "tech & ai": [
+          "tech & ai mckinsey",
+          "tech & ai",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    },
+    "US": {
+      "label": "Global (US proxy)",
+      "trends_rss": [
+        {
+          "title": "arabella stanton",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:40:00 -0800",
+          "news": [
+            {
+              "headline": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
+              "source": "Variety",
+              "url": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/"
+            },
+            {
+              "headline": "‘Harry Potter’s New Hermione Arabella Stanton Says Emma Watson Hasn’t Reached Out to Her Yet: ‘I Hope I’ll Meet Her’ (Exclusive)",
+              "source": "People.com",
+              "url": "https://people.com/new-hermione-arabella-stanton-emma-watson-hasnt-reached-out-yet-exclusive-12361238"
+            },
+            {
+              "headline": "‘Harry Potter’ TV Series Star Arabella Stanton Says Emma Watson Hasn’t Reached Out Yet",
+              "source": "IMDb",
+              "url": "https://www.imdb.com/news/ni66148091/?ref_=nwc_art_perm"
+            }
+          ]
+        },
+        {
+          "title": "ufc 336 fight card",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:40:00 -0800",
+          "news": [
+            {
+              "headline": "UFC 336 main card announced",
+              "source": "MMA Fighting",
+              "url": "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced"
+            },
+            {
+              "headline": "UFC Unveils Official Poster for UFC 336 Featuring Van vs. Kape & Prates vs. Morales",
+              "source": "Sports Illustrated",
+              "url": "https://www.si.com/fannation/mma/news/ufc-unveils-official-poster-for-ufc-336-featuring-van-vs-kape-prates-vs-morales"
+            },
+            {
+              "headline": "On The Road With Chael Sonnen: UFC 336 Preview | HQ UFC",
+              "source": "247Sports",
+              "url": "https://247sports.com/high-school/washington/video/on-the-road-with-chael-sonnen-ufc-336-preview-hq-ufc-14891633"
+            }
+          ]
+        },
+        {
+          "title": "stock",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:30:00 -0800",
+          "news": [
+            {
+              "headline": "A rare Wall Street bear predicts negative stock returns in 2027. Here's his advice on how to invest.",
+              "source": "Business Insider",
+              "url": "https://www.businessinsider.com/stock-market-negative-returns-inflation-rate-hikes-2026-12"
+            },
+            {
+              "headline": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
+              "source": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe"
+            },
+            {
+              "headline": "The Stock Market Is Entering a Historically Bullish Year: What 70 Years of Data Say Will Happen in 2027",
+              "source": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-entering-historically-bullish-102002458.html"
+            }
+          ]
+        },
+        {
+          "title": "gma deals and steals today",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:20:00 -0800",
+          "news": [
+            {
+              "headline": "'GMA' Deals & Steals on last-chance gifts",
+              "source": "Good Morning America",
+              "url": "https://www.goodmorningamerica.com/shop/story/gma-deals-steals-chance-gifts-138850936"
+            },
+            {
+              "headline": "'GMA' Deals and Steals on last-chance gifts",
+              "source": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/video/138870706/"
+            },
+            {
+              "headline": "GMA Features Holiday Gifts With Discounts Up to 61 Percent",
+              "source": "Demokratis.co.id",
+              "url": "https://demokratis.co.id/en/gma-holiday-gifts-december-deals"
+            }
+          ]
+        },
+        {
+          "title": "angel reese",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:20:00 -0800",
+          "news": [
+            {
+              "headline": "Atlanta Dream’s Angel Reese Announces Foundation Update",
+              "source": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/wnba/articles/atlanta-dream-angel-reese-announces-235031927.html"
+            },
+            {
+              "headline": "Atlanta Dream’s Angel Reese Reveals Exciting News About Her Foundation",
+              "source": "شبكة تواصل الإخبارية",
+              "url": "https://twaslnews1.twaslnews.com/9522289/"
+            },
+            {
+              "headline": "Angel Reese Foundation Backs Atlanta Girls Basketball Team",
+              "source": "bsinews.id",
+              "url": "https://bsinews.id/en/reese-foundation-atlanta-girls-basketball"
+            }
+          ]
+        },
+        {
+          "title": "drew carey price is right",
+          "approx_traffic": "2000+",
+          "pub_date": "Mon, 14 Dec 2026 05:20:00 -0800",
+          "news": [
+            {
+              "headline": "'The Price Is Right' is airing a live holiday special. Here's how to watch and stream",
+              "source": "WUSA9",
+              "url": "https://www.wusa9.com/article/news/nation-world/the-price-is-right-drew-carey-20-years-holiday-special/507-289025a7-3a12-4556-aa7a-47c5ccdfda26"
+            },
+            {
+              "headline": "‘The Price Is Right’ live show: What you didn’t see on TV, from the model who almost vomited to the ‘Big Brother’ and ‘Survivor’ cameos",
+              "source": "Gold Derby",
+              "url": "https://www.goldderby.com/tv/2026/the-price-is-right-live-show-backstage-drew-carey-big-wheel/"
+            },
+            {
+              "headline": "'Price Is Right' Goes Live, Charlie Brown Streams for Free, 'Gilded Age' Wages War, Finding 'Happiness' on PBS",
+              "source": "TV Insider",
+              "url": "https://www.tvinsider.com/1325878/the-price-is-right-at-night-live-holiday-special-a-charlie-brown-christmas-the-gilded-age-happiness/"
+            }
+          ]
+        },
+        {
+          "title": "elizabeth holmes",
+          "approx_traffic": "1000+",
+          "pub_date": "Mon, 14 Dec 2026 05:10:00 -0800",
+          "news": [
+            {
+              "headline": "Awards, ethics and Billy biting back: what’s happened since the release of You Can See Everything?",
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/film/2026/dec/10/after-you-can-see-everything-release"
+            },
+            {
+              "headline": "Everyone is weird in ‘You Can See Everything’",
+              "source": "The Corsair",
+              "url": "https://www.thecorsaironline.com/corsair/2026/12/13/j4gnaro96lqk6hbvbyx4rke1c4fysf"
+            },
+            {
+              "headline": "A24 Documentary on Elizabeth Holmes Crosses $127 Million at Global Box Office",
+              "source": "재경일보",
+              "url": "https://news.jkn.co.kr/editions/english/post/1165563"
+            }
+          ]
+        },
+        {
+          "title": "carre otis",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:10:00 -0800",
+          "news": []
+        },
+        {
+          "title": "kim chiu",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:10:00 -0800",
+          "news": [
+            {
+              "headline": "Kim Chiu ends months of speculation, confirms pregnancy",
+              "source": "Manila Standard",
+              "url": "https://manilastandard.net/showbiz/314830795/kim-chiu-ends-months-of-speculation-confirms-pregnancy.html"
+            },
+            {
+              "headline": "Kim Chiu confirms she’s expecting her first child",
+              "source": "Cebu Daily News",
+              "url": "https://cebudailynews.inquirer.net/794173/kim-chiu-confirms-shes-expecting-her-first-child"
+            },
+            {
+              "headline": "Kim Chiu finally confirms pregnancy in emotional vlog: ‘My little miracle’",
+              "source": "Manila Bulletin",
+              "url": "https://mb.com.ph/2026/12/14/kim-chiu-finally-confirms-pregnancy-in-emotional-vlog-my-little-miracle"
+            }
+          ]
+        },
+        {
+          "title": "the walking dead: daryl dixon",
+          "approx_traffic": "200+",
+          "pub_date": "Mon, 14 Dec 2026 05:10:00 -0800",
+          "news": [
+            {
+              "headline": "It’s Officially the End of an Era for ‘The Walking Dead: Daryl Dixon’",
+              "source": "Yahoo",
+              "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/officially-end-era-walking-dead-230012660.html"
+            },
+            {
+              "headline": "AMC finally gives Walking Dead fans what they want, but it's a bittersweet announcement",
+              "source": "Undead Walking",
+              "url": "https://undeadwalking.com/amc-the-walking-dead-fans-want-bittersweet-announcement-explained"
+            },
+            {
+              "headline": "Save The Dates: Daryl Dixon's Final Season, Criminal Trailer, And More",
+              "source": "TVLine",
+              "url": "https://www.tvline.com/2341465/the-walking-dead-daryl-dixon-season-4-release-date-criminal-trailer-prime-video/"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "smartphone launch": [
+          {
+            "title": "New laser-equipped rugged smartphone launches with 11,000 mAh battery and built-in camping light - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Mon, 14 Dec 2026 05:57:00 GMT"
+          },
+          {
+            "title": "Amazon plans to launch portable AI gadgets in 2027 - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "pub_date": "Thu, 10 Dec 2026 15:09:41 GMT"
+          },
+          {
+            "title": "Huawei Unveils Dual Wide Foldable Smartphone and Watch AIR for Global Launch - FDL Reporter | The Reporter - www.fdlreporter.com",
+            "source": "www.fdlreporter.com",
+            "pub_date": "Fri, 11 Dec 2026 18:14:29 GMT"
+          },
+          {
+            "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. - Ars Technica",
+            "source": "Ars Technica",
+            "pub_date": "Thu, 10 Dec 2026 19:48:22 GMT"
+          },
+          {
+            "title": "Huawei Unveils Dual Wide Foldable Smartphone and Watch AIR for Global Launch - News-Press NOW",
+            "source": "News-Press NOW",
+            "pub_date": "Fri, 11 Dec 2026 08:39:53 GMT"
+          },
+          {
+            "title": "DJI Sets Dec. 17 Gimbal Launch, and the Osmo Mobile 9 Name Is a Guess - DroneXL",
+            "source": "DroneXL",
+            "pub_date": "Fri, 11 Dec 2026 14:39:00 GMT"
+          },
+          {
+            "title": "Affordable smartphone launches with dual displays and 64 MP camera for under $100 - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Mon, 14 Dec 2026 03:25:00 GMT"
+          },
+          {
+            "title": "Meta Launches Muse Charm as AI Takes Aim at the Smartphone - La Voce di New York",
+            "source": "La Voce di New York",
+            "pub_date": "Wed, 02 Dec 2026 17:30:54 GMT"
+          },
+          {
+            "title": "Citi: XIAOMI-W Launches Xiaomi 18 With Higher Smartphone Pricing and Expanded AI Edge Ecosystem Product Line - TradingView",
+            "source": "TradingView",
+            "pub_date": "Fri, 11 Dec 2026 10:38:03 GMT"
+          },
+          {
+            "title": "Amazon to Launch Mobile AI Gadgets in 2027 With Agentic Alexa Features, Panos Panay Says - Tech Times",
+            "source": "Tech Times",
+            "pub_date": "Fri, 11 Dec 2026 11:00:14 GMT"
+          },
+          {
+            "title": "Amazon plans multiple mobile AI devices for launch in 2027 By Investing.com - Investing.com South Africa",
+            "source": "Investing.com South Africa",
+            "pub_date": "Thu, 10 Dec 2026 11:37:13 GMT"
+          },
+          {
+            "title": "Huawei Global Innovative Product Launch Set for December 10 - ANTARA News",
+            "source": "ANTARA News",
+            "pub_date": "Mon, 14 Dec 2026 09:26:05 GMT"
+          },
+          {
+            "title": "Researchers launch smartphone platform to monitor senior safety - University of Florida",
+            "source": "University of Florida",
+            "pub_date": "Tue, 15 Sep 2026 07:00:00 GMT"
+          },
+          {
+            "title": "Realme unveils ‘Own Your Game’ brand slogan, sharpens focus on mobile gaming - ET BrandEquity",
+            "source": "ET BrandEquity",
+            "pub_date": "Mon, 14 Dec 2026 10:50:00 GMT"
+          },
+          {
+            "title": "Spacetalk Begins Smartphone Safety Pilot Ahead of December Launch - TradingView",
+            "source": "TradingView",
+            "pub_date": "Sun, 06 Dec 2026 23:52:18 GMT"
+          },
+          {
+            "title": "Vivo set to launch smartphone with ultra-thin 8,000mAh battery and Snapdragon 8s Gen 4 processor - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Fri, 11 Dec 2026 11:52:00 GMT"
+          },
+          {
+            "title": "New iPhone 18 Pro-inspired affordable smartphone debuts with 90 Hz display and 2 TB expandable storage - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Fri, 11 Dec 2026 17:17:00 GMT"
+          },
+          {
+            "title": "OnePlus officially launches 7,000mAh smartphone with 144Hz display - Notebookcheck",
+            "source": "Notebookcheck",
+            "pub_date": "Sun, 29 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Firm expands beyond solar with smartphone launch - Punch Newspapers",
+            "source": "Punch Newspapers",
+            "pub_date": "Fri, 11 Dec 2026 09:35:35 GMT"
+          },
+          {
+            "title": "Diia to launch international money transfers to any Ukrainian bank card - UkrMedia News",
+            "source": "UkrMedia News",
+            "pub_date": "Sun, 13 Dec 2026 08:01:23 GMT"
+          },
+          {
+            "title": "Huawei, Xiaomi launch new foldable smartphones ahead of Apple event - Reuters",
+            "source": "Reuters",
+            "pub_date": "Fri, 11 Sep 2026 07:00:00 GMT"
+          },
+          {
+            "title": "Nothing confirms ‘aggressive’ smartphone release schedule for 2027 with US focus - 9to5Google",
+            "source": "9to5Google",
+            "pub_date": "Tue, 24 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Apple leads China smartphone sales after launch of iPhone 18 Pro. Can it last? - South China Morning Post",
+            "source": "South China Morning Post",
+            "pub_date": "Wed, 30 Sep 2026 07:00:00 GMT"
+          },
+          {
+            "title": "Qualcomm launches two new smartphone chips with emphasis on AI - TechCrunch",
+            "source": "TechCrunch",
+            "pub_date": "Tue, 22 Sep 2026 07:00:00 GMT"
+          },
+          {
+            "title": "XIAOMI-W To Launch Xiaomi 18 Standard Version on Thu; Lu Weibing Says Memory Price Hikes Far From Over; Smartphone Prices to Keep Rising - TradingView",
+            "source": "TradingView",
+            "pub_date": "Sun, 06 Dec 2026 08:00:00 GMT"
+          }
+        ],
+        "AI regulation": [
+          {
+            "title": "G20 summit draws demonstrations in Miami-Dade over AI regulations, Ukrainian children - CBS News",
+            "source": "CBS News",
+            "pub_date": "Mon, 14 Dec 2026 00:53:26 GMT"
+          },
+          {
+            "title": "Microsoft President Calls on Congress to Move Faster on AI Rules - Bloomberg",
+            "source": "Bloomberg",
+            "pub_date": "Sun, 13 Dec 2026 18:25:35 GMT"
+          },
+          {
+            "title": "Microsoft founder Bill Gates on AI regulation, future of philanthropy and Trump Accounts - CNBC",
+            "source": "CNBC",
+            "pub_date": "Fri, 11 Dec 2026 13:57:00 GMT"
+          },
+          {
+            "title": "Differences between Ethics and Regulation in AI Development - infoq.com",
+            "source": "infoq.com",
+            "pub_date": "Mon, 14 Dec 2026 10:40:23 GMT"
+          },
+          {
+            "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - NBC News",
+            "source": "NBC News",
+            "pub_date": "Sat, 12 Dec 2026 01:00:22 GMT"
+          },
+          {
+            "title": "State Governments Take Direct Action on AI Safety Regulation - 조선일보",
+            "source": "조선일보",
+            "pub_date": "Mon, 14 Dec 2026 06:03:22 GMT"
+          },
+          {
+            "title": "Editorial: AI regulations needed now - Toledo Blade",
+            "source": "Toledo Blade",
+            "pub_date": "Mon, 14 Dec 2026 04:47:49 GMT"
+          },
+          {
+            "title": "Microsoft’s Brad Smith urges Congress to accelerate AI regulation amid threats (MSFT) - Seeking Alpha",
+            "source": "Seeking Alpha",
+            "pub_date": "Sun, 13 Dec 2026 20:49:16 GMT"
+          },
+          {
+            "title": "Don’t Use Taxes to Hold Back AI - Bloomberg",
+            "source": "Bloomberg",
+            "pub_date": "Mon, 14 Dec 2026 11:00:13 GMT"
+          },
+          {
+            "title": "Business secretary warns against laws to slow AI development - BBC",
+            "source": "BBC",
+            "pub_date": "Sun, 06 Dec 2026 14:43:37 GMT"
+          },
+          {
+            "title": "Microsoft CEO joins growing calls for AI regulation - Semafor",
+            "source": "Semafor",
+            "pub_date": "Mon, 14 Dec 2026 12:00:00 GMT"
+          },
+          {
+            "title": "Microsoft’s president urges US Congress to accelerate AI regulation - A News",
+            "source": "A News",
+            "pub_date": "Mon, 14 Dec 2026 07:36:23 GMT"
+          },
+          {
+            "title": "Microsoft's Brad Smith urges US Congress to speed up AI regulation - Türkiye Today",
+            "source": "Türkiye Today",
+            "pub_date": "Mon, 14 Dec 2026 07:33:26 GMT"
+          },
+          {
+            "title": "Mass. Gov. Healey says AI is what scares her most and states may have to rein it in | Bay State Briefing - MassLive",
+            "source": "MassLive",
+            "pub_date": "Mon, 14 Dec 2026 10:34:00 GMT"
+          },
+          {
+            "title": "AI regulation: the case for light touch and enlightened self-interest - The Strategist | ASPI's analysis and commentary site",
+            "source": "The Strategist | ASPI's analysis and commentary site",
+            "pub_date": "Mon, 14 Dec 2026 04:32:29 GMT"
+          },
+          {
+            "title": "UN human rights chief urges AI regulation amid growing risk concerns - Reuters",
+            "source": "Reuters",
+            "pub_date": "Wed, 09 Dec 2026 09:44:41 GMT"
+          },
+          {
+            "title": "What could federal AI regulation look like? - The Black Chronicle",
+            "source": "The Black Chronicle",
+            "pub_date": "Mon, 14 Dec 2026 07:44:56 GMT"
+          },
+          {
+            "title": "Can China and the US set up AI guard rails at the G20 in Miami? - South China Morning Post",
+            "source": "South China Morning Post",
+            "pub_date": "Mon, 14 Dec 2026 07:00:05 GMT"
+          },
+          {
+            "title": "Microsoft AI Regulation Push Targets Congress - remio",
+            "source": "remio",
+            "pub_date": "Mon, 14 Dec 2026 13:44:31 GMT"
+          },
+          {
+            "title": "Microsoft president urges incoming US Congress to accelerate AI regulation - Yeni Safak English",
+            "source": "Yeni Safak English",
+            "pub_date": "Mon, 14 Dec 2026 11:01:44 GMT"
+          },
+          {
+            "title": "Washington state leaders call for AI regulation amid encryption scare - KUOW",
+            "source": "KUOW",
+            "pub_date": "Thu, 10 Dec 2026 21:01:00 GMT"
+          },
+          {
+            "title": "Gov. Spanberger announces AI regulation and safety agenda - WSLS",
+            "source": "WSLS",
+            "pub_date": "Thu, 10 Dec 2026 20:57:27 GMT"
+          },
+          {
+            "title": "‘Humanity has lost control’: Microsoft calls for urgent AI regulation - The Seattle Times",
+            "source": "The Seattle Times",
+            "pub_date": "Tue, 08 Dec 2026 12:00:00 GMT"
+          },
+          {
+            "title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff - KCRA",
+            "source": "KCRA",
+            "pub_date": "Fri, 11 Dec 2026 18:01:00 GMT"
+          },
+          {
+            "title": "Calls to regulate AI build globally - Semafor",
+            "source": "Semafor",
+            "pub_date": "Sun, 13 Dec 2026 22:26:00 GMT"
+          }
+        ]
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai detector",
+          "ai",
+          "ai checker",
+          "airpods",
+          "ai mode",
+          "aileen wuornos",
+          "ai humanizer",
+          "airpods pro 3",
+          "aidvantage"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt app",
+          "chatgpt images",
+          "chatgpt download",
+          "chatgpt gpt",
+          "chatgpt zero",
+          "chatgpt desktop",
+          "chatgpt dots"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phones 2026",
+          "new phone find my friends not working",
+          "new phone who dis game",
+          "new phone plans",
+          "new phones coming out in 2026",
+          "new phone number",
+          "new phones apple"
+        ],
+        "tech & ai": [
+          "tech & ai mckinsey",
+          "tech & ai",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    }
+  },
+  "hacker_news": [
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "points": 620,
+      "comments": 295,
+      "created_at": "2026-12-13T19:39:58Z"
+    },
+    {
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "points": 580,
+      "comments": 274,
+      "created_at": "2026-12-13T14:28:14Z"
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "points": 567,
+      "comments": 76,
+      "created_at": "2026-12-14T11:52:31Z"
+    },
+    {
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "points": 533,
+      "comments": 139,
+      "created_at": "2026-12-13T23:31:19Z"
+    },
+    {
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": null,
+      "points": 410,
+      "comments": 465,
+      "created_at": "2026-12-13T13:22:22Z"
+    },
+    {
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "points": 403,
+      "comments": 180,
+      "created_at": "2026-12-10T15:54:36Z"
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "points": 396,
+      "comments": 156,
+      "created_at": "2026-12-13T14:14:38Z"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "points": 376,
+      "comments": 153,
+      "created_at": "2026-12-14T12:40:17Z"
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": null,
+      "points": 332,
+      "comments": 1087,
+      "created_at": "2026-12-13T19:58:37Z"
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "points": 259,
+      "comments": 181,
+      "created_at": "2026-12-13T18:56:23Z"
+    },
+    {
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "points": 254,
+      "comments": 188,
+      "created_at": "2026-12-13T03:53:26Z"
+    },
+    {
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "points": 208,
+      "comments": 142,
+      "created_at": "2026-12-11T11:08:44Z"
+    },
+    {
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "points": 207,
+      "comments": 94,
+      "created_at": "2026-12-13T21:00:41Z"
+    },
+    {
+      "title": "A guide through civil court for people who show up alone",
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
+      "points": 199,
+      "comments": 59,
+      "created_at": "2026-12-13T04:08:35Z"
+    },
+    {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "points": 150,
+      "comments": 78,
+      "created_at": "2026-12-14T10:40:24Z"
+    },
+    {
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "points": 140,
+      "comments": 85,
+      "created_at": "2026-12-11T15:41:03Z"
+    },
+    {
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "points": 130,
+      "comments": 36,
+      "created_at": "2026-12-14T00:33:06Z"
+    },
+    {
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "url": "https://colo.to/vtv.html",
+      "points": 102,
+      "comments": 14,
+      "created_at": "2026-12-14T00:45:48Z"
+    },
+    {
+      "title": "Slatedb, Etcd in Rust",
+      "url": "https://github.com/slatedb/slatedb",
+      "points": 95,
+      "comments": 20,
+      "created_at": "2026-12-06T21:47:15Z"
+    },
+    {
+      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "points": 76,
+      "comments": 24,
+      "created_at": "2026-12-10T19:32:50Z"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "points": 52,
+      "comments": 10,
+      "created_at": "2026-12-14T12:06:02Z"
+    },
+    {
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "points": 534,
+      "comments": 673,
+      "created_at": "2026-12-14T01:37:28Z"
+    },
+    {
+      "title": "Kaiser nurses set to strike over AI",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "points": 49,
+      "comments": 31,
+      "created_at": "2026-12-13T22:58:35Z"
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "points": 421,
+      "comments": 277,
+      "created_at": "2026-12-13T19:06:06Z"
+    },
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "points": 103,
+      "comments": 70,
+      "created_at": "2026-12-13T18:47:49Z"
+    },
+    {
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "url": null,
+      "points": 45,
+      "comments": 82,
+      "created_at": "2026-12-13T14:22:07Z"
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "points": 665,
+      "comments": 218,
+      "created_at": "2026-12-12T21:18:38Z"
+    },
+    {
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "points": 59,
+      "comments": 21,
+      "created_at": "2026-12-12T21:12:56Z"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "points": 212,
+      "comments": 174,
+      "created_at": "2026-12-12T21:00:02Z"
+    },
+    {
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "points": 130,
+      "comments": 50,
+      "created_at": "2026-12-12T18:35:46Z"
+    },
+    {
+      "title": "Show HN: Hacker News Power Tools",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "points": 41,
+      "comments": 22,
+      "created_at": "2026-12-12T17:58:30Z"
+    },
+    {
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "points": 205,
+      "comments": 135,
+      "created_at": "2026-12-12T12:34:40Z"
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "points": 777,
+      "comments": 217,
+      "created_at": "2026-12-12T06:09:21Z"
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "points": 100,
+      "comments": 42,
+      "created_at": "2026-12-12T01:34:36Z"
+    },
+    {
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "points": 70,
+      "comments": 41,
+      "created_at": "2026-12-11T22:36:40Z"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "points": 525,
+      "comments": 243,
+      "created_at": "2026-12-11T21:12:51Z"
+    },
+    {
+      "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+      "url": null,
+      "points": 61,
+      "comments": 23,
+      "created_at": "2026-12-11T16:34:39Z"
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": null,
+      "points": 369,
+      "comments": 156,
+      "created_at": "2026-12-11T15:57:15Z"
+    },
+    {
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "points": 140,
+      "comments": 87,
+      "created_at": "2026-12-11T15:41:03Z"
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "points": 572,
+      "comments": 169,
+      "created_at": "2026-12-11T13:13:34Z"
+    }
+  ],
+  "wikipedia_top": [
+    {
+      "article": "Main_Page",
+      "views": 3323962,
+      "rank": 1
+    },
+    {
+      "article": "Special:Search",
+      "views": 609396,
+      "rank": 2
+    },
+    {
+      "article": "Wikipedia:Featured_pictures",
+      "views": 533102,
+      "rank": 3
+    },
+    {
+      "article": "Anthony_Joshua",
+      "views": 440358,
+      "rank": 4
+    },
+    {
+      "article": "Tyson_Fury",
+      "views": 384550,
+      "rank": 5
+    },
+    {
+      "article": "Killing_of_JonBenét_Ramsey",
+      "views": 262032,
+      "rank": 6
+    },
+    {
+      "article": "Martin_Bakole",
+      "views": 231750,
+      "rank": 7
+    },
+    {
+      "article": "Deontay_Wilder",
+      "views": 215453,
+      "rank": 8
+    },
+    {
+      "article": "Wrestlepalooza_(2026)",
+      "views": 206907,
+      "rank": 9
+    },
+    {
+      "article": "Oleksandr_Usyk",
+      "views": 171394,
+      "rank": 10
+    },
+    {
+      "article": ".xxx",
+      "views": 150672,
+      "rank": 11
+    },
+    {
+      "article": "Deaths_in_2026",
+      "views": 132011,
+      "rank": 12
+    },
+    {
+      "article": "Killing_of_Jacky_Jie_Cai_Liang",
+      "views": 120297,
+      "rank": 13
+    },
+    {
+      "article": "Avengers:_Doomsday",
+      "views": 115046,
+      "rank": 14
+    },
+    {
+      "article": "Gadi_Eisenkot",
+      "views": 113072,
+      "rank": 15
+    },
+    {
+      "article": "Ansel_Adams",
+      "views": 110812,
+      "rank": 16
+    },
+    {
+      "article": "Don_McLean",
+      "views": 101258,
+      "rank": 17
+    },
+    {
+      "article": "Ramayana_(2026_film)",
+      "views": 97483,
+      "rank": 18
+    },
+    {
+      "article": "Eetha",
+      "views": 87381,
+      "rank": 19
+    },
+    {
+      "article": "Patsy_Ramsey",
+      "views": 86513,
+      "rank": 20
+    },
+    {
+      "article": "John_Nellis",
+      "views": 85612,
+      "rank": 21
+    },
+    {
+      "article": "John_Bennett_Ramsey",
+      "views": 81746,
+      "rank": 22
+    },
+    {
+      "article": "2026_Milwaukee_Islamic_Dawa_Center_shooting",
+      "views": 79982,
+      "rank": 23
+    },
+    {
+      "article": "Daniel_Dubois",
+      "views": 75893,
+      "rank": 24
+    },
+    {
+      "article": "Manni_L._Perez",
+      "views": 71728,
+      "rank": 25
+    },
+    {
+      "article": "List_of_highest-grossing_Indian_films",
+      "views": 68673,
+      "rank": 26
+    },
+    {
+      "article": "Ethel_Caterham",
+      "views": 65633,
+      "rank": 27
+    },
+    {
+      "article": "George_Michael",
+      "views": 65434,
+      "rank": 28
+    },
+    {
+      "article": "Benjamin_Netanyahu",
+      "views": 65164,
+      "rank": 29
+    },
+    {
+      "article": "XXX",
+      "views": 63935,
+      "rank": 30
+    },
+    {
+      "article": "Jeff_Bezos",
+      "views": 63587,
+      "rank": 31
+    },
+    {
+      "article": "The_Game_Awards_2026",
+      "views": 62376,
+      "rank": 32
+    },
+    {
+      "article": "2027_PDC_World_Darts_Championship",
+      "views": 60375,
+      "rank": 33
+    },
+    {
+      "article": "Grand_Theft_Auto_VI",
+      "views": 59809,
+      "rank": 34
+    },
+    {
+      "article": "MGI_All_Stars_2nd_Edition",
+      "views": 58948,
+      "rank": 35
+    },
+    {
+      "article": "Elizabeth_Holmes",
+      "views": 57992,
+      "rank": 36
+    },
+    {
+      "article": "Army–Navy_Game",
+      "views": 57403,
+      "rank": 37
+    },
+    {
+      "article": "Punch_(monkey)",
+      "views": 57361,
+      "rank": 38
+    },
+    {
+      "article": "Maatrubhumi:_May_War_Rest_in_Peace",
+      "views": 56385,
+      "rank": 39
+    },
+    {
+      "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
+      "views": 55618,
+      "rank": 40
+    },
+    {
+      "article": "Dune:_Part_Three",
+      "views": 54146,
+      "rank": 41
+    },
+    {
+      "article": "Beau_Greaves",
+      "views": 53459,
+      "rank": 42
+    },
+    {
+      "article": "Cameron_Diaz",
+      "views": 53440,
+      "rank": 43
+    },
+    {
+      "article": "Rosie_Huntington-Whiteley",
+      "views": 52825,
+      "rank": 44
+    },
+    {
+      "article": "Joseph_Parker",
+      "views": 52692,
+      "rank": 45
+    },
+    {
+      "article": "Microdata_(HTML)",
+      "views": 52543,
+      "rank": 46
+    },
+    {
+      "article": "Portal:Current_events",
+      "views": 52071,
+      "rank": 47
+    },
+    {
+      "article": "Jason_Statham",
+      "views": 51998,
+      "rank": 48
+    },
+    {
+      "article": "UFC_335",
+      "views": 51907,
+      "rank": 49
+    },
+    {
+      "article": "Ujjwal_Nikam",
+      "views": 51265,
+      "rank": 50
+    }
+  ],
+  "outlet_headlines": [
+    {
+      "outlet": "TechCrunch",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The best apps to make new friends right now"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Claude users’ biggest request is AI safety"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "There’s more to the AI viking slop that’s circulating the internet"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Google may have paused its work with data labeling startup Mercor"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "OpenAI reportedly sees major revenue slowdown"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The best apps for tracking your reading and discovering new books"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "The best games of 2026"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Xbox lifts bans triggered by profane GTA VI achievement"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "My favorite albums of 2026"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Sega wants players to vote on what franchise to bring back in 2027"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Boox’s Picco takes the tiny e-reader crown"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Why I’m returning the hottest cameras of the year"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Researchers derailed AI cyberattacks with video games"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "For sale: Custom space program, ready to launch"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Discord is ditching Electron for a new Rust-based client"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone."
+    }
+  ]
+}
