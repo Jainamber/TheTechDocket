@@ -8,6 +8,20 @@
   <atom:link href="https://thetechdocket.com/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <item>
+    <title>Oracle Q2 FY27: $10B Cloud IaaS (+146%), $638B RPO &amp; $95B CapEx</title>
+    <link>https://thetechdocket.com/articles/oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex/</guid>
+    <pubDate>Tue, 15 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Oracle Q2 FY27 revenue jumped 38% to $22.1B as IaaS hit $10B (+146%) and RPO reached $638B, alongside $95B CapEx and India OCI landed-cost math.]]></description>
+  </item>
+  <item>
+    <title>AI Cyberattack Wave: ARTEX Hits Retail, States &amp; Factories</title>
+    <link>https://thetechdocket.com/articles/artex-ai-cyberattacks-woolworths-ssa-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/artex-ai-cyberattacks-woolworths-ssa-india/</guid>
+    <pubDate>Mon, 14 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Offensive AI frameworks like ARTEX accelerated breaches at Woolworths, Australia Post, LG Energy Solution, and US state agencies, raising India SOC costs.]]></description>
+  </item>
+  <item>
     <title>OpenAI GPT-6.3 Astra: 24-Hour Mode, Native Video &amp; $8/$40</title>
     <link>https://thetechdocket.com/articles/openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india/</link>
     <guid isPermaLink="true">https://thetechdocket.com/articles/openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india/</guid>
@@ -132,20 +146,6 @@
     <guid isPermaLink="true">https://thetechdocket.com/articles/openai-medchembench-gpt-6-astra-drug-discovery-benchmarks/</guid>
     <pubDate>Thu, 26 Nov 2026 07:00:00 +0530</pubDate>
     <description><![CDATA[OpenAI's 99-problem MedChemBench tests 11 GPT models across 761 molecules: GPT-6.2 Astra hits 84.5%, while GPT-6 Astra scores 95.4% on drawing yet ~50% on lead pick.]]></description>
-  </item>
-  <item>
-    <title>DeepMind Gemini 4 Carbon Cuts Quantum Costs 290x in Lean 4</title>
-    <link>https://thetechdocket.com/articles/deepmind-gemini-4-carbon-lean-4-quantum-circuits-290x/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/deepmind-gemini-4-carbon-lean-4-quantum-circuits-290x/</guid>
-    <pubDate>Wed, 25 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Google DeepMind and Quantum AI used Gemini 4 Carbon swarms and Lean 4 formal proofs to slash quantum circuit costs up to 290x. Here are the 5 benchmarks.]]></description>
-  </item>
-  <item>
-    <title>Cisco Expressway CVE-2026-76466: Root RCE Exploited &amp; Patch</title>
-    <link>https://thetechdocket.com/articles/cisco-expressway-cve-2026-76466-root-rce-exploited-patch-guide/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/cisco-expressway-cve-2026-76466-root-rce-exploited-patch-guide/</guid>
-    <pubDate>Tue, 24 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Attackers are exploiting Cisco Expressway CVE-2026-76466 (CVSS 9.8) for unauthenticated root access. Here are affected builds, IOCs, and the X15.5.20 patch.]]></description>
   </item>
 </channel>
 </rss>

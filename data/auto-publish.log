@@ -1540,3 +1540,235 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 2026-12-13 11:25:29 | git push exit=1
+2026-12-14 23:29:40 | === Auto-Publish check for 2026-12-14 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+   9bbfe9a..9528514  main       -> origin/main
+Updating 9bbfe9a..9528514
+error: The following untracked working tree files would be overwritten by merge:
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-16x9.jpg
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-16x9.webp
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-1x1.jpg
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-1x1.webp
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-4x3.jpg
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-4x3.webp
+	docs/articles/free-ai-tiers-compared/index.html
+Please move or remove them before you merge.
+Created autostash: de29023
+Aborting
+Applied autostash.
+2026-12-14 23:29:47 | git pull exit=1
+2026-12-14 23:29:47 | Building & gating article: artex-ai-cyberattacks-woolworths-ssa-india
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+built 57 article(s) -> C:\NewStartsNov\TheTechDocket\docs
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[FAIL] G08-no-clickbait - clickbait pattern / caps / missing review.title_promise_check
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[PASS] G22-ymyl
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[FAIL] S07-word-count - 2297 words (need 900ΓÇô2200)
+[PASS] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[PASS] S14-in-sitemap-feed
+[PASS] S15-desc-not-title
+
+HARD GATE FAILURES: 2 (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-14-artex-ai-cyberattacks-woolworths-ssa-india.json
+2026-12-14 23:33:33 | BLOCKED: deterministic gate failed for 'artex-ai-cyberattacks-woolworths-ssa-india' (exit=1).
+2026-12-14 23:33:33 | Publishing docket for 2026-12-14
+DOCKET hard-gate failures ΓÇö refusing to publish the docket. The article publish is unaffected.
+[PASS] D01-docket-built
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[FAIL] D04-no-clickbait - clickbait/caps headlines: item 1
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[PASS] D07-zero-js
+[PASS] D08-page-weight
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[PASS] D17-card-anchors
+[PASS] D18-deck-integrity
+[PASS] D19-social-slides
+[PASS] D09-canonicals
+
+DOCKET GATE FAILURES: 1 (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-14-docket.json
+2026-12-14 23:33:39 | Docket publish finished (exit=1)
+2026-12-14 23:33:39 | Refreshing Launchpad share-kit for: artex-ai-cyberattacks-woolworths-ssa-india
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-14\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-14\launchpad.html
+Target Subreddit: r/technology (Mandatory Flair: 'Discussion')
+2026-12-14 23:33:45 | Launchpad refresh finished (exit=0)
+2026-12-14 23:33:45 | Refreshing Analytics feedback & North Star HTML report
+insights: preserved existing data/insights.json (no local GoatCounter/GSC input)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-14 23:33:49 | Analytics refresh finished (feedback=0, report=0)
+To https://github.com/Jainamber/TheTechDocket.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Jainamber/TheTechDocket.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-14 23:33:59 | git push exit=1
+2026-12-15 08:12:02 | === Auto-Publish check for 2026-12-15 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+Updating 9bbfe9a..9528514
+error: The following untracked working tree files would be overwritten by merge:
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-16x9.jpg
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-16x9.webp
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-1x1.jpg
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-1x1.webp
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-4x3.jpg
+	docs/articles/free-ai-tiers-compared/free-ai-tiers-compared-4x3.webp
+	docs/articles/free-ai-tiers-compared/index.html
+Please move or remove them before you merge.
+Aborting
+Created autostash: f25a2d3
+Applied autostash.
+2026-12-15 08:12:08 | git pull exit=1
+2026-12-15 08:12:08 | Building & gating article: oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+built 58 article(s) -> C:\NewStartsNov\TheTechDocket\docs
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[PASS] G08-no-clickbait
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[PASS] G22-ymyl
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[PASS] S07-word-count
+[PASS] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[PASS] S14-in-sitemap-feed
+[PASS] S15-desc-not-title
+
+ALL HARD GATES PASSED (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-15-oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex.json
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[PASS] G08-no-clickbait
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[PASS] G22-ymyl
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[PASS] S07-word-count
+[PASS] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[PASS] S14-in-sitemap-feed
+[PASS] S15-desc-not-title
+
+ALL HARD GATES PASSED (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-15-oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex.json
+note: pull skipped (git pull --rebase origin main: From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+Rebasing (1/1)
+error: could not apply 46471a8... Publish: Oracle Q2 FY27: $10B Cloud IaaS (+146%), $638B RPO & $95B CapEx
+hint: Resolve all conflicts manually, mark them as resolved with
+hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+hint: You can instead skip this commit: run "g)
+pushed ΓåÆ https://thetechdocket.com/articles/oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex/
+2026-12-15 08:14:37 | Article publish finished (build=0, gate=0, publish=0)
+2026-12-15 08:14:37 | Publishing docket for 2026-12-15
