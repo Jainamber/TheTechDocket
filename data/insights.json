@@ -1,25 +1,30 @@
 {
-  "generated_at": "2026-12-12T20:13:29.762519+05:30",
+  "generated_at": "2026-12-16T00:59:04.632217+05:30",
   "page_stats": {
     "real-cost-of-running-ai": {
       "clicks": 0,
       "impressions": 0,
-      "visits": 5
-    },
-    "cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 4
+      "visits": 6
     },
     "os-omni-benchmark-claude-opus-5-5-gemini-4-argon-ios-gap": {
       "clicks": 0,
       "impressions": 0,
       "visits": 3
     },
-    "spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates": {
+    "cognition-78b-valuation-qwen-4-apple-m5-tsmc-arizona": {
       "clicks": 0,
       "impressions": 0,
       "visits": 2
+    },
+    "nvidia-delayed-10q-federal-probes-taiwan-export-controls": {
+      "clicks": 0,
+      "impressions": 0,
+      "visits": 1
+    },
+    "rbi-responsible-ai-guidance-2026-financial-sector-compliance": {
+      "clicks": 0,
+      "impressions": 0,
+      "visits": 1
     },
     "openai-medchembench-gpt-6-astra-drug-discovery-benchmarks": {
       "clicks": 0,
@@ -41,27 +46,7 @@
       "impressions": 0,
       "visits": 1
     },
-    "cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "google-gemini-routes-private-drive-files-human-annotators": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "what-rises-when-tech-jobs-fall-2027-shifts": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "cisco-expressway-cve-2026-76466-root-rce-exploited-patch-guide": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "anthropic-claude-rust-messages-api-rewrite-70-percent-cpu-cut": {
+    "spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates": {
       "clicks": 0,
       "impressions": 0,
       "visits": 1
@@ -71,32 +56,7 @@
       "impressions": 0,
       "visits": 1
     },
-    "global-tech-layoffs-2026-filings-vs-headlines": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "ai-generated-code-critics-say-must-be-open": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "openai-jony-ive-device": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "amazon-vs-perplexity-ruling": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "ai-data-center-backlash-nashville-vizag": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "us-border-phone-search-grapheneos-case": {
+    "fuse-energy-neutron-record": {
       "clicks": 0,
       "impressions": 0,
       "visits": 1
@@ -106,24 +66,17 @@
       "impressions": 0,
       "visits": 1
     },
-    "gpt-5-6-cyber": {
-      "clicks": 0,
-      "impressions": 0,
-      "visits": 1
-    },
-    "eu-google-android-ai-assistants": {
+    "openai-agent-hugging-face-breach": {
       "clicks": 0,
       "impressions": 0,
       "visits": 1
     }
   },
   "hub_performance": {
-    "hardware": 6,
-    "big-tech": 5,
-    "policy": 8,
-    "cybersecurity": 1,
-    "ai-models": 1,
-    "jobs": 1
+    "hardware": 8,
+    "big-tech": 2,
+    "policy": 3,
+    "ai-models": 1
   },
   "winning_queries": [],
   "keyword_boost": {},
