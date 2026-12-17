@@ -33,6 +33,11 @@
       "status": "failed",
       "recorded_at_ist": "2026-12-16T18:25:25+05:30",
       "note": "Drive pull failed (check GDRIVE_SA_KEY secret & folder sharing)"
+    },
+    "2026-12-17": {
+      "status": "failed",
+      "recorded_at_ist": "2026-12-17T13:20:00+05:30",
+      "note": "Drive pull failed (check GDRIVE_SA_KEY secret & folder sharing)"
     }
   },
   "always_on": true
