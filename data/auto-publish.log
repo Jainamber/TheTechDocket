@@ -1772,3 +1772,73 @@ hint: You can instead skip this commit: run "g)
 pushed ΓåÆ https://thetechdocket.com/articles/oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex/
 2026-12-15 08:14:37 | Article publish finished (build=0, gate=0, publish=0)
 2026-12-15 08:14:37 | Publishing docket for 2026-12-15
+From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+   f8112b4..0ba2d65  main       -> origin/main
+Updating f8112b4..0ba2d65
+warning: in the working copy of 'content/articles/2026-12-14-artex-ai-cyberattacks-woolworths-ssa-india.md.gdoc', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/docket/2026-12-14.md.gdoc', LF will be replaced by CRLF the next time Git touches it
+Created autostash: b15e9c7
+Fast-forward
+ data/cloud-publish-trial.json |    2 +-
+ data/inbox/2026-12-16.json    | 1738 +++++++++++++++++++--------------------
+ data/inbox/2026-12-17.json    | 1783 +++++++++++++++++++++++++++++++++++++++++
+ data/insights.json            |   46 +-
+ 4 files changed, 2661 insertions(+), 908 deletions(-)
+ create mode 100644 data/inbox/2026-12-17.json
+Applying autostash resulted in conflicts.
+Your changes are safe in the stash.
+You can run "git stash pop" or "git stash drop" at any time.
+2026-12-17 11:41:23 | git pull exit=0
+2026-12-17 11:41:23 | Building & gating article: google-gemini-titanium-cybersecurity-model-pricing-india
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+built 60 article(s) -> C:\NewStartsNov\TheTechDocket\docs
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[PASS] G08-no-clickbait
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[FAIL] G22-ymyl - YMYL terms {'security': ['vulnerability', 'exploit', 'cve', 'malware', 'phishing']} ΓåÆ front-matter ymyl: security, a primary:true source and rendered disclaimer are required
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[PASS] S07-word-count
+[PASS] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[PASS] S14-in-sitemap-feed
+[PASS] S15-desc-not-title
+
+HARD GATE FAILURES: 1 (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-17-google-gemini-titanium-cybersecurity-model-pricing-india.json
+2026-12-17 11:45:03 | BLOCKED: deterministic gate failed for 'google-gemini-titanium-cybersecurity-model-pricing-india' (exit=1).
+2026-12-17 11:45:03 | Publishing docket for 2026-12-17

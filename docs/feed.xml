@@ -8,6 +8,20 @@
   <atom:link href="https://thetechdocket.com/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <item>
+    <title>Google Gemini Titanium: 63.5% ExploitBench, 140 Bugs &amp; $6/$30</title>
+    <link>https://thetechdocket.com/articles/google-gemini-titanium-cybersecurity-model-pricing-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/google-gemini-titanium-cybersecurity-model-pricing-india/</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Google launches Gemini Titanium for vetted defenders at $6/$30 per 1M tokens, hitting 63.5% on ExploitBench PLUS and finding 140 unknown Chrome flaws.]]></description>
+  </item>
+  <item>
+    <title>OpenAI Skydive: 17x Faster Mac Agent, $100-$500 Pricing &amp; India</title>
+    <link>https://thetechdocket.com/articles/openai-skydive-gpt-6-1-terra-macos-pricing-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/openai-skydive-gpt-6-1-terra-macos-pricing-india/</guid>
+    <pubDate>Wed, 16 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[OpenAI Skydive runs on GPT-6.1 Terra to control macOS 26 via live video 17x faster. Full Pro 100-500 weekly caps, India INR + IGST costs, and safety risks.]]></description>
+  </item>
+  <item>
     <title>Oracle Q2 FY27: $10B Cloud IaaS (+146%), $638B RPO &amp; $95B CapEx</title>
     <link>https://thetechdocket.com/articles/oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex/</link>
     <guid isPermaLink="true">https://thetechdocket.com/articles/oracle-q2-fy27-earnings-10b-iaas-638b-rpo-95b-capex/</guid>
@@ -132,20 +146,6 @@
     <guid isPermaLink="true">https://thetechdocket.com/articles/anthropic-claude-rust-messages-api-rewrite-70-percent-cpu-cut/</guid>
     <pubDate>Sat, 28 Nov 2026 07:00:00 +0530</pubDate>
     <description><![CDATA[Anthropic used Claude to rewrite its Python Messages API in Rust after 1,800x traffic growth, cutting CPU 70%, memory 80%, and median time-to-first-token by 20%.]]></description>
-  </item>
-  <item>
-    <title>TSMC A14 1.4nm PDK v0.9 Ready: Boost Cells Cut Power by 23%</title>
-    <link>https://thetechdocket.com/articles/tsmc-a14-1-4nm-pdk-v0-9-boost-cells-14-percent-speed-23-percent-power/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/tsmc-a14-1-4nm-pdk-v0-9-boost-cells-14-percent-speed-23-percent-power/</guid>
-    <pubDate>Fri, 27 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[TSMC's 1.4nm-class A14 node reaches PDK v0.9 readiness with NanoFlex Pro Boost Cells delivering 14% higher speed or 23% lower power over N2P and 50% efficiency.]]></description>
-  </item>
-  <item>
-    <title>OpenAI MedChemBench: GPT-6 Astra Tops 83% Yet Misses Leads</title>
-    <link>https://thetechdocket.com/articles/openai-medchembench-gpt-6-astra-drug-discovery-benchmarks/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/openai-medchembench-gpt-6-astra-drug-discovery-benchmarks/</guid>
-    <pubDate>Thu, 26 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[OpenAI's 99-problem MedChemBench tests 11 GPT models across 761 molecules: GPT-6.2 Astra hits 84.5%, while GPT-6 Astra scores 95.4% on drawing yet ~50% on lead pick.]]></description>
   </item>
 </channel>
 </rss>
