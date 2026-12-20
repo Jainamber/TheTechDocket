@@ -8,6 +8,27 @@
   <atom:link href="https://thetechdocket.com/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <item>
+    <title>OpenAI GPT-Live-1.2: Full-Duplex Video at $0.07/Min vs Gemini</title>
+    <link>https://thetechdocket.com/articles/openai-gpt-live-1-2-full-duplex-video-pricing-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/openai-gpt-live-1-2-full-duplex-video-pricing-india/</guid>
+    <pubDate>Sun, 20 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[OpenAI ships GPT-Live-1.2 with full-duplex video at $0.05/min audio and $0.07/min video—undercutting Gemini Live Duplex 1—plus Indian English voices and INR math.]]></description>
+  </item>
+  <item>
+    <title>Google Gemini Helium: Opus 5.5 Score at 31% Cost &amp; $1.50/$7.50</title>
+    <link>https://thetechdocket.com/articles/google-gemini-helium-benchmarks-pricing-opus-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/google-gemini-helium-benchmarks-pricing-opus-india/</guid>
+    <pubDate>Sat, 19 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Google launches Gemini Helium at $1.50/$7.50 per 1M tokens, matching Claude Opus 5.5 on AA Index (55) at 31% cost—plus India INR/IGST math and API caveats.]]></description>
+  </item>
+  <item>
+    <title>Micron Q1 FY27: $63.6B Revenue, 87% Margin &amp; HBM Sold Out</title>
+    <link>https://thetechdocket.com/articles/micron-q1-fy27-63-billion-revenue-87-margin-hbm-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/micron-q1-fy27-63-billion-revenue-87-margin-hbm-india/</guid>
+    <pubDate>Fri, 18 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Micron hits $63.61B Q1 FY27 revenue (+366% YoY), 87.0% gross margin, and $68B Q2 guidance as 2027 HBM sells out—plus INR server landed-cost math.]]></description>
+  </item>
+  <item>
     <title>Google Gemini Titanium: 63.5% ExploitBench, 140 Bugs &amp; $6/$30</title>
     <link>https://thetechdocket.com/articles/google-gemini-titanium-cybersecurity-model-pricing-india/</link>
     <guid isPermaLink="true">https://thetechdocket.com/articles/google-gemini-titanium-cybersecurity-model-pricing-india/</guid>
@@ -125,27 +146,6 @@
     <guid isPermaLink="true">https://thetechdocket.com/articles/gemini-4-carbon-ga-price-doubling-copilot-delta-residue/</guid>
     <pubDate>Tue, 01 Dec 2026 07:00:00 +0530</pubDate>
     <description><![CDATA[Google Gemini 4 Carbon API pricing doubles today to $4/$20 per 1M tokens as Microsoft audits 7,660 Copilot agent patches and cyber responders hit capacity.]]></description>
-  </item>
-  <item>
-    <title>SpaceXSI $150.5B GPU Cloud: Google, Anthropic &amp; $10/hr Cuts</title>
-    <link>https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/spacex-spacexsi-150b-gpu-cloud-google-anthropic-blackwell-rates/</guid>
-    <pubDate>Mon, 30 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[SpaceX's SpaceXSI unit holds $150.5B in Google and Anthropic GPU deals, builds $74B in data centers, and cuts mid-size Blackwell spot pricing to $10–$12/hr.]]></description>
-  </item>
-  <item>
-    <title>OS-Omni Benchmark: Claude Opus 5.5 Hits 68.5% as iOS Lags</title>
-    <link>https://thetechdocket.com/articles/os-omni-benchmark-claude-opus-5-5-gemini-4-argon-ios-gap/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/os-omni-benchmark-claude-opus-5-5-gemini-4-argon-ios-gap/</guid>
-    <pubDate>Sun, 29 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[NeurIPS 2026's 300-task OS-Omni benchmark tests computer agents on 6 OSes: Claude Opus 5.5 leads at 68.5%, while Gemini 4 Argon drops from 95.8% to 18.8%.]]></description>
-  </item>
-  <item>
-    <title>Anthropic Rewrites Messages API in Rust: Claude Cuts CPU 70%</title>
-    <link>https://thetechdocket.com/articles/anthropic-claude-rust-messages-api-rewrite-70-percent-cpu-cut/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/anthropic-claude-rust-messages-api-rewrite-70-percent-cpu-cut/</guid>
-    <pubDate>Sat, 28 Nov 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Anthropic used Claude to rewrite its Python Messages API in Rust after 1,800x traffic growth, cutting CPU 70%, memory 80%, and median time-to-first-token by 20%.]]></description>
   </item>
 </channel>
 </rss>
