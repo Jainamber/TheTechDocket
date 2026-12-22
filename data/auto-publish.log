@@ -2052,3 +2052,118 @@ and run me again.  I am stopping in case you sti)
 pushed ΓåÆ https://thetechdocket.com/articles/openai-gpt-live-1-2-full-duplex-video-pricing-india/
 2026-12-20 17:57:02 | Article publish finished (build=0, gate=0, publish=0)
 2026-12-20 17:57:02 | Publishing docket for 2026-12-20
+[PASS] D01-docket-built
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[PASS] D04-no-clickbait
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[PASS] D07-zero-js
+[PASS] D08-page-weight
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[PASS] D17-card-anchors
+[PASS] D18-deck-integrity
+[PASS] D19-social-slides
+[PASS] D09-canonicals
+
+ALL DOCKET GATES PASSED (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-20-docket.json
+note: pull skipped (git pull --rebase origin main: From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+fatal: It seems that there is already a rebase-merge directory, and
+I wonder if you are in the middle of another rebase.  If that is the
+case, please try
+	git rebase (--continue | --abort | --skip)
+If that is not the case, please
+	rm -fr ".git/rebase-merge"
+and run me again.  I am stopping in case you sti)
+pushed ΓåÆ https://thetechdocket.com/docket/2026-12-20/
+2026-12-20 17:57:17 | Docket publish finished (exit=0)
+2026-12-20 17:57:17 | Refreshing Launchpad share-kit for: openai-gpt-live-1-2-full-duplex-video-pricing-india
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-20\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-20\launchpad.html
+Target Subreddit: r/technology (Mandatory Flair: 'Discussion')
+2026-12-20 17:57:19 | Launchpad refresh finished (exit=0)
+2026-12-20 17:57:19 | Refreshing Analytics feedback & North Star HTML report
+insights: preserved existing data/insights.json (no local GoatCounter/GSC input)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-20 17:57:23 | Analytics refresh finished (feedback=0, report=0)
+To https://github.com/Jainamber/TheTechDocket.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Jainamber/TheTechDocket.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+hint: counterpart. If you want to integrate the remote changes, use 'git pull'
+hint: before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+2026-12-20 17:57:26 | git push exit=1
+2026-12-22 10:56:42 | === Auto-Publish check for 2026-12-22 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+   a817ca5..0542677  main       -> origin/main
+Updating a817ca5..0542677
+Created autostash: 48954fd
+Fast-forward
+ data/cloud-publish-trial.json |    5 +
+ data/inbox/2026-12-21.json    | 1773 +++++++++++++++++++++++++++++++++++++++++
+ data/insights.json            |   20 +-
+ 3 files changed, 1783 insertions(+), 15 deletions(-)
+ create mode 100644 data/inbox/2026-12-21.json
+Applied autostash.
+2026-12-22 10:56:51 | git pull exit=0
+2026-12-22 10:56:51 | Building & gating article: anthropic-claude-opus-5-6-sonnet-5-6-benchmarks-pricing-india
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+built 65 article(s) -> C:\NewStartsNov\TheTechDocket\docs
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[PASS] G08-no-clickbait
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[PASS] G22-ymyl
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[FAIL] S07-word-count - 2326 words (need 900ΓÇô2200)
+[FAIL] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[PASS] S14-in-sitemap-feed
+[PASS] S15-desc-not-title
+
+HARD GATE FAILURES: 2 (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-22-anthropic-claude-opus-5-6-sonnet-5-6-benchmarks-pricing-india.json
+2026-12-22 11:00:51 | BLOCKED: deterministic gate failed for 'anthropic-claude-opus-5-6-sonnet-5-6-benchmarks-pricing-india' (exit=1).
+2026-12-22 11:00:51 | Publishing docket for 2026-12-22

@@ -8,6 +8,20 @@
   <atom:link href="https://thetechdocket.com/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <item>
+    <title>Claude Opus 5.6 &amp; Sonnet 5.6: Benchmarks, Pricing &amp; India</title>
+    <link>https://thetechdocket.com/articles/anthropic-claude-opus-5-6-sonnet-5-6-benchmarks-pricing-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/anthropic-claude-opus-5-6-sonnet-5-6-benchmarks-pricing-india/</guid>
+    <pubDate>Tue, 22 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged $4/$20 and $2/$10 API rates, with 1M context, breaking API rules, and INR GST costs.]]></description>
+  </item>
+  <item>
+    <title>Meta Muse Glimmer 1.5: 30B Local Coding Agent Fits in 32GB</title>
+    <link>https://thetechdocket.com/articles/meta-muse-glimmer-1-5-local-coding-agent-32gb-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/meta-muse-glimmer-1-5-local-coding-agent-32gb-india/</guid>
+    <pubDate>Mon, 21 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Meta ships Apache 2.0 Muse Glimmer 1.5: 30B local coding agent hitting 74.1 on DeepSWE v1.1 in 32GB RAM, plus India RTX 5090 vs API break-even math.]]></description>
+  </item>
+  <item>
     <title>OpenAI GPT-Live-1.2: Full-Duplex Video at $0.07/Min vs Gemini</title>
     <link>https://thetechdocket.com/articles/openai-gpt-live-1-2-full-duplex-video-pricing-india/</link>
     <guid isPermaLink="true">https://thetechdocket.com/articles/openai-gpt-live-1-2-full-duplex-video-pricing-india/</guid>
@@ -132,20 +146,6 @@
     <guid isPermaLink="true">https://thetechdocket.com/articles/nl2repo-pro-opus-far-61-jetbrains-voluntary-exits/</guid>
     <pubDate>Thu, 03 Dec 2026 07:00:00 +0530</pubDate>
     <description><![CDATA[NL2Repo-Pro benchmarks 150 real 74K-LOC repos: Claude Opus 5.5 leads at 61.7% FAR (only 7/150 complete) as JetBrains opens voluntary exits and GCC AI jobs rise.]]></description>
-  </item>
-  <item>
-    <title>Amazon Ergo 1.1T Hits 2,200 Tok/s on Trainium3SR at $1/$3</title>
-    <link>https://thetechdocket.com/articles/amazon-ergo-1-1t-open-weights-trainium3sr-2200-tps-bedrock/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/amazon-ergo-1-1t-open-weights-trainium3sr-2200-tps-bedrock/</guid>
-    <pubDate>Wed, 02 Dec 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[AWS unveils Amazon Ergo, a 1.1T open-weights MoE model running at 2,200 tokens/sec on Trainium3SR at $1/$3 per 1M tokens alongside Greenlight and Nitro v7.]]></description>
-  </item>
-  <item>
-    <title>Gemini 4 Carbon Price Doubles to $4/$20 as Agent Audits Hit</title>
-    <link>https://thetechdocket.com/articles/gemini-4-carbon-ga-price-doubling-copilot-delta-residue/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/gemini-4-carbon-ga-price-doubling-copilot-delta-residue/</guid>
-    <pubDate>Tue, 01 Dec 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[Google Gemini 4 Carbon API pricing doubles today to $4/$20 per 1M tokens as Microsoft audits 7,660 Copilot agent patches and cyber responders hit capacity.]]></description>
   </item>
 </channel>
 </rss>
