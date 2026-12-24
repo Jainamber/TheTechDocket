@@ -8,6 +8,20 @@
   <atom:link href="https://thetechdocket.com/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <item>
+    <title>NVIDIA Dory2.0 4B: Looped LLM Benchmarks, VRAM &amp; India Cost</title>
+    <link>https://thetechdocket.com/articles/nvidia-dory-2-0-4b-looped-llm-benchmarks-vram-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/nvidia-dory-2-0-4b-looped-llm-benchmarks-vram-india/</guid>
+    <pubDate>Thu, 24 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[NVIDIA released open-weight Dory2.0 4B with 1-to-4 elastic loops, lifting AIME25 to 94.6% and cutting tokens 44%, plus INR local-vs-API math.]]></description>
+  </item>
+  <item>
+    <title>Kimi K3.2 Flash: $0.30/$1.20 Pricing, Verbosity Catch &amp; India</title>
+    <link>https://thetechdocket.com/articles/moonshot-kimi-k3-2-flash-pricing-verbosity-benchmarks-india/</link>
+    <guid isPermaLink="true">https://thetechdocket.com/articles/moonshot-kimi-k3-2-flash-pricing-verbosity-benchmarks-india/</guid>
+    <pubDate>Wed, 23 Dec 2026 07:00:00 +0530</pubDate>
+    <description><![CDATA[Moonshot AI launched Kimi K3.2 Flash at $0.30/$1.20 with 1M context, tying K3.1 Pro at 43 on AA v5.1, but 3.4x token burn trims real INR savings.]]></description>
+  </item>
+  <item>
     <title>Claude Opus 5.6 &amp; Sonnet 5.6: Benchmarks, Pricing &amp; India</title>
     <link>https://thetechdocket.com/articles/anthropic-claude-opus-5-6-sonnet-5-6-benchmarks-pricing-india/</link>
     <guid isPermaLink="true">https://thetechdocket.com/articles/anthropic-claude-opus-5-6-sonnet-5-6-benchmarks-pricing-india/</guid>
@@ -132,20 +146,6 @@
     <guid isPermaLink="true">https://thetechdocket.com/articles/cert-in-ciad-2026-0063-pqc-azure-apim-cve-baseten/</guid>
     <pubDate>Sat, 05 Dec 2026 07:00:00 +0530</pubDate>
     <description><![CDATA[CERT-In issues critical PQC advisory CIAD-2026-0063 for ML-KEM-1024 and ML-DSA-87 as CISA adds Azure APIM (CVSS 9.8) and PingIDM flaws to KEV under BOD 26-04.]]></description>
-  </item>
-  <item>
-    <title>OpenAI Ships GPT-6.2 Cyber as Grok Build Adds Token Fees</title>
-    <link>https://thetechdocket.com/articles/openai-gpt-cyber-grok-build-token-rate-langflow-cves/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/openai-gpt-cyber-grok-build-token-rate-langflow-cves/</guid>
-    <pubDate>Fri, 04 Dec 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[OpenAI ships GPT-6.2 Cyber after 12/12 UK AISI range breaches as SpaceX Grok Build adds third-party token fees and IBM flags 29 Langflow CVEs (two CVSS 9.9).]]></description>
-  </item>
-  <item>
-    <title>NL2Repo-Pro Scores Opus 5.5 at 61.7% FAR as JetBrains Cuts</title>
-    <link>https://thetechdocket.com/articles/nl2repo-pro-opus-far-61-jetbrains-voluntary-exits/</link>
-    <guid isPermaLink="true">https://thetechdocket.com/articles/nl2repo-pro-opus-far-61-jetbrains-voluntary-exits/</guid>
-    <pubDate>Thu, 03 Dec 2026 07:00:00 +0530</pubDate>
-    <description><![CDATA[NL2Repo-Pro benchmarks 150 real 74K-LOC repos: Claude Opus 5.5 leads at 61.7% FAR (only 7/150 complete) as JetBrains opens voluntary exits and GCC AI jobs rise.]]></description>
   </item>
 </channel>
 </rss>
