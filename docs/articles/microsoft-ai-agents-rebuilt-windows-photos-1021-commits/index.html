@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script id="ttd-theme">/* Theme toggle (T1) - the ONE approved inline script: light is the
+default for everyone; dark only by reader choice, remembered in localStorage.
+Owner-approved 2026-07-24. Gates D07/D18 pin it: this id, inline-only,
+under 1500 chars, no network. Runs pre-paint so there is no flash. */
+(function(){try{if(localStorage.getItem("ttd-theme")==="dark"){document.documentElement.setAttribute("data-theme","dark")}
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("themepill");if(!b){return}
+function cur(){return document.documentElement.getAttribute("data-theme")==="dark"}
+function paint(){b.setAttribute("aria-pressed",cur()?"true":"false")}
+b.addEventListener("click",function(){var d=!cur();if(d){document.documentElement.setAttribute("data-theme","dark")}else{document.documentElement.removeAttribute("data-theme")}
+try{localStorage.setItem("ttd-theme",d?"dark":"light")}catch(e){}paint()});paint()})}catch(e){}})()</script>
+<title>Microsoft Rebuilt Photos With AI Agents: 1,021 Commits</title>
+<meta name="description" content="Microsoft rebuilt Windows 11 Photos with AI agents across 1,021 commits in 5 weeks. Inside its 30-skill pipeline, McKinsey&#39;s productivity data, and India costs.">
+<link rel="canonical" href="https://thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7M4KPLZK1B"></script>
+<script src="/assets/analytics.js" defer></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Tech Docket" href="https://thetechdocket.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Tech Docket">
+<meta property="og:title" content="Microsoft Rebuilt Photos With AI Agents: 1,021 Commits">
+<meta property="og:description" content="Microsoft rebuilt Windows 11 Photos with AI agents across 1,021 commits in 5 weeks. Inside its 30-skill pipeline, McKinsey&#39;s productivity data, and India costs.">
+<meta property="og:url" content="https://thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/">
+<meta property="og:image" content="https://thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/microsoft-ai-agents-rebuilt-windows-photos-1021-commits-16x9.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Architecture flow showing Microsoft&#39;s AI agent pipeline rebuilding Windows 11 Photos across 1,021 commits and 30 reusable skills">
+<meta property="og:locale" content="en_US">
+
+<meta property="article:published_time" content="2026-12-28T07:00:00+05:30">
+<meta property="article:modified_time" content="2026-12-28T07:00:00+05:30">
+<meta property="article:author" content="https://thetechdocket.com/authors/amber-jain/">
+<meta property="article:section" content="AI Models">
+<meta property="article:tag" content="ai-agents">
+<meta property="article:tag" content="github-copilot">
+<meta property="article:tag" content="claude-code">
+<meta property="article:tag" content="microsoft">
+<meta property="article:tag" content="india">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Microsoft Rebuilt Photos With AI Agents: 1,021 Commits">
+<meta name="twitter:description" content="Microsoft rebuilt Windows 11 Photos with AI agents across 1,021 commits in 5 weeks. Inside its 30-skill pipeline, McKinsey&#39;s productivity data, and India costs.">
+<meta name="twitter:image" content="https://thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/microsoft-ai-agents-rebuilt-windows-photos-1021-commits-16x9.jpg">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/"}, "headline": "Microsoft Rebuilt Photos With AI Agents: 1,021 Commits", "description": "Microsoft rebuilt Windows 11 Photos with AI agents across 1,021 commits in 5 weeks. Inside its 30-skill pipeline, McKinsey's productivity data, and India costs.", "image": ["https://thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/microsoft-ai-agents-rebuilt-windows-photos-1021-commits-16x9.jpg", "https://thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/microsoft-ai-agents-rebuilt-windows-photos-1021-commits-4x3.jpg", "https://thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/microsoft-ai-agents-rebuilt-windows-photos-1021-commits-1x1.jpg"], "datePublished": "2026-12-28T07:00:00+05:30", "dateModified": "2026-12-28T07:00:00+05:30", "author": {"@type": "Person", "name": "Amber Jain", "url": "https://thetechdocket.com/authors/amber-jain/", "sameAs": ["https://news.ycombinator.com/user?id=Amber_Jain"]}, "publisher": {"@type": "Organization", "name": "The Tech Docket", "url": "https://thetechdocket.com/", "logo": {"@type": "ImageObject", "url": "https://thetechdocket.com/assets/logo-112x112.png", "width": 112, "height": 112}}, "citation": ["https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/", "https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/", "https://docs.github.com/en/copilot/get-started/plans", "https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/"], "keywords": "Microsoft Photos AI agents 1021 commits GitHub Copilot India cost, ai-agents, github-copilot, claude-code, microsoft, india"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thetechdocket.com/"}, {"@type": "ListItem", "position": 2, "name": "AI Models", "item": "https://thetechdocket.com/topics/ai-models/"}, {"@type": "ListItem", "position": 3, "name": "Microsoft Rebuilt Photos With AI Agents: 1,021 Commits"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How did Microsoft rebuild the Windows Photos front end using AI agents?", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft engineers launched a desktop-first rewrite during an internal hackathon using Claude Code before transitioning to GitHub Copilot with Anthropic and OpenAI models. They built reusable skills and automated visual benchmarks so agents could plan, code, test, and fix backlog items before human approval."}}, {"@type": "Question", "name": "Why do many engineering teams see declining productivity after adopting AI coding tools?", "acceptedAnswer": {"@type": "Answer", "text": "Deploying coding assistants inside legacy review processes creates faster merge conflicts, broken tests, and heavier rework queues. Teams that achieve sustained acceleration redesign task ownership, enforce architectural boundaries mechanically, and build automated verification suites before scaling agent autonomy."}}, {"@type": "Question", "name": "How should Indian engineering teams budget for GitHub Copilot and agentic coding seats?", "acceptedAnswer": {"@type": "Answer", "text": "Indian companies paying foreign software invoices via retail or corporate cards incur bank foreign-exchange markups plus integrated goods and services tax on top of the spot dollar rate. Teams should negotiate domestic rupee invoicing or set strict enterprise AI credit budgets to prevent metered overages."}}]}</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "The Tech Docket", "url": "https://thetechdocket.com/", "logo": "https://thetechdocket.com/assets/logo-112x112.png", "email": "jainamber88@gmail.com", "sameAs": []}</script>
+<style>
+:root{--ink:#131519;--ink2:#3b414d;--muted:#646c7c;--bg:#ffffff;--soft:#f4f6fa;--line:#e4e8ef;--accent:#4348c8;--accent-ink:#32379e;--k-ai-models:#4338ca;--k-ai-tools:#0f766e;--k-big-tech:#7c3aed;--k-hardware:#b45309;--k-policy:#57534e;--k-explainers:#047857;--k-cybersecurity:#b91c1c;--k-jobs:#0369a1;--keep-bg:#fdf3d7;--keep-ink:#7a5c00;--t-ai-models:#ecedfb;--t-ai-tools:#e2f3f1;--t-big-tech:#f1e9fd;--t-hardware:#fbeedd;--t-policy:#efeeec;--t-explainers:#e1f4ec;--t-cybersecurity:#fee2e2;--t-jobs:#e0f2fe;--fu:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--fs:Georgia,"Iowan Old Style","Times New Roman",serif;--fm:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--fu);color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent-ink)}
+h1,h2,h3{text-wrap:balance}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+@media (prefers-reduced-motion:no-preference){a,nav.hubs a,.share a{transition:color .12s ease,background-color .12s ease,border-color .12s ease}}
+.skip{position:absolute;left:-999px;top:0;z-index:9;background:var(--accent);color:#fff;font-weight:700;font-size:14px;padding:9px 16px;border-radius:0 0 10px 0;text-decoration:none}
+.skip:focus{left:0}
+header.site{border-bottom:1px solid var(--line);background:var(--bg)}
+header.site::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#4348c8,#818cf8 22%,#5eead4 42%,#c4b5fd 60%,#fbbf24 79%,#34d399 100%)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+.brandbar{display:flex;align-items:baseline;gap:14px;padding:21px 0 4px;flex-wrap:wrap}
+.brand{font-size:29px;font-weight:800;letter-spacing:-.7px;color:var(--ink);text-decoration:none}
+.brand b{color:var(--accent)}
+.tagline{color:var(--muted);font-family:var(--fm);font-size:11.5px;letter-spacing:.01em}
+nav.hubs{display:flex;gap:0 24px;flex-wrap:wrap;padding:4px 0 0;font-family:var(--fm);font-size:13px}
+nav.hubs a{text-decoration:none;color:var(--ink2);font-weight:500;padding:6px 0 11px;border-bottom:2px solid transparent;margin-bottom:-1px}
+nav.hubs a:hover{color:var(--accent-ink);border-color:var(--line)}
+nav.hubs a[aria-current]{color:var(--accent-ink);border-color:var(--accent);font-weight:700}
+.nl-short{display:none}
+.themepill{margin-left:auto;display:inline-flex;align-self:center;border:1px solid var(--line);border-radius:99px;overflow:hidden;cursor:pointer;font-family:var(--fm);font-size:10.5px;background:transparent;padding:0;line-height:1}
+.themepill span{padding:6px 12px;color:var(--muted)}
+.themepill .tp-l{background:var(--ink);color:var(--bg);font-weight:700}
+html[data-theme=dark] .themepill .tp-l{background:transparent;color:var(--muted);font-weight:400}
+html[data-theme=dark] .themepill .tp-d{background:var(--ink);color:var(--bg);font-weight:700}
+@media (max-width:560px){.brandbar{position:relative;padding-right:86px}.brand{font-size:23.5px}.themepill{position:absolute;right:0;top:21px;margin-left:0}.themepill span{padding:5px 9px;font-size:9.5px}}
+main{padding:32px 0 46px}
+.kicker{font-family:var(--fm);font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-ink);text-decoration:none}
+a.kicker:hover{text-decoration:underline;text-decoration-thickness:2px}
+.k-ai-models{color:var(--k-ai-models)}.k-ai-tools{color:var(--k-ai-tools)}.k-big-tech{color:var(--k-big-tech)}.k-hardware{color:var(--k-hardware)}.k-policy{color:var(--k-policy)}.k-explainers{color:var(--k-explainers)}.k-cybersecurity{color:var(--k-cybersecurity)}.k-jobs{color:var(--k-jobs)}
+.dt{color:var(--muted);font-family:var(--fm);font-size:11.5px;font-weight:400}
+.no{font-family:var(--fm);font-size:12px;font-weight:400;color:var(--muted);padding-top:3px}
+.home .tagline{display:none}
+.home-h1{margin:6px 0 34px;max-width:58ch}
+.hh-name{display:block;font-family:var(--fm);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 8px}
+.hh-tag{display:block;font-family:var(--fs);font-size:clamp(22px,3vw,29px);font-weight:700;letter-spacing:-.2px;line-height:1.22;color:var(--ink)}
+.itile{display:inline-flex;align-items:center;justify-content:center;flex:none;border-radius:14px;background:var(--tile-bg,var(--soft));color:var(--tile-ink,var(--accent));box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 16%,transparent);text-decoration:none}
+.itile svg{width:46%;height:46%;display:block}
+.i-ai-models{--tile-bg:var(--t-ai-models);--tile-ink:var(--k-ai-models)}.i-ai-tools{--tile-bg:var(--t-ai-tools);--tile-ink:var(--k-ai-tools)}.i-big-tech{--tile-bg:var(--t-big-tech);--tile-ink:var(--k-big-tech)}.i-hardware{--tile-bg:var(--t-hardware);--tile-ink:var(--k-hardware)}.i-policy{--tile-bg:var(--t-policy);--tile-ink:var(--k-policy)}.i-explainers{--tile-bg:var(--t-explainers);--tile-ink:var(--k-explainers)}.i-cybersecurity{--tile-bg:var(--t-cybersecurity);--tile-ink:var(--k-cybersecurity)}.i-jobs{--tile-bg:var(--t-jobs);--tile-ink:var(--k-jobs)}
+.feature{display:grid;grid-template-columns:1fr;gap:18px 34px;margin:0 0 16px;align-items:center;padding:22px 22px 24px;border-radius:18px;background:color-mix(in srgb,var(--tile-bg,var(--soft)) 55%,var(--bg))}
+.feature .itile{width:72px;height:72px;border-radius:18px}
+.feature a.t{display:block;font-family:var(--fs);font-size:clamp(26px,3.5vw,37px);font-weight:700;letter-spacing:-.3px;line-height:1.13;color:var(--ink);text-decoration:none;margin:10px 0 0}
+.feature a.t:hover{color:var(--accent-ink)}
+.feature .dek{color:var(--ink2);font-family:var(--fs);font-size:17px;line-height:1.6;margin:12px 0 0;max-width:56ch}
+@media (min-width:860px){.feature{grid-template-columns:1fr auto;padding:30px 36px 32px}.feature .f-text{order:-1}.feature .itile{width:132px;height:132px;border-radius:30px}.feature .itile svg{width:50%;height:50%}}
+h2.sect{font-family:var(--fm);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:10px;margin:40px 0 4px}
+h2.sect::before{content:"";display:inline-block;width:18px;height:3px;border-radius:2px;background:var(--accent);margin-right:10px;vertical-align:3px}
+.grid{display:grid;grid-template-columns:1fr}
+.card{display:grid;grid-template-columns:26px 64px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.card .itile{width:64px;height:64px;border-radius:15px}
+.kline{display:block;margin:0 0 7px}
+.card a.t{font-family:var(--fs);font-weight:700;text-decoration:none;color:var(--ink);font-size:20px;line-height:1.28;letter-spacing:-.2px;display:block}
+.card a.t:hover{color:var(--accent-ink)}
+.card .d{color:var(--muted);font-size:14.5px;line-height:1.55;margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:560px){.card{grid-template-columns:44px 1fr;gap:6px 14px;padding:17px 0}.card .no{display:none}.card .itile{width:44px;height:44px;border-radius:11px}.card a.t{font-size:18.5px;line-height:1.28}.card .d{display:-webkit-box;margin-top:7px}.card .kline{margin-bottom:6px}}
+.alllink{display:inline-block;margin:20px 0 0;font-family:var(--fm);font-weight:700;font-size:13px;color:var(--accent-ink);text-decoration:none}
+.alllink:hover{text-decoration:underline}
+article.post{max-width:660px;margin:0 auto}
+.crumbs{font-family:var(--fm);font-size:11.5px;color:var(--muted);margin:0 0 18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumbs a{color:var(--muted)}
+.crumbs a:hover{color:var(--accent-ink)}
+.postkick{display:inline-block;margin:0 0 10px}
+h1{font-family:var(--fs);font-size:clamp(31px,5vw,44px);line-height:1.14;letter-spacing:-.4px;margin:.15em 0 .4em}
+.byline{display:flex;gap:9px;align-items:center;color:var(--muted);font-family:var(--fm);font-size:12px;margin:0 0 26px;flex-wrap:wrap}
+.byline a{font-weight:600;color:var(--ink2)}
+.hero-ico{margin:0 0 14px}
+.hero-ico .itile{width:60px;height:60px;border-radius:16px}
+.post h2{font-family:var(--fs);font-size:25.5px;margin:1.7em 0 .5em;letter-spacing:-.2px;line-height:1.25}
+.post h3{font-family:var(--fs);font-size:20px;margin:1.4em 0 .4em}
+.post p,.post li{font-family:var(--fs);font-size:17.5px;line-height:1.78}
+.post p{text-wrap:pretty}
+.post li{margin-bottom:.35em}
+.post a{text-underline-offset:3px;text-decoration-thickness:1px}
+.post img{max-width:100%;height:auto;border-radius:10px}
+.post table{border-collapse:collapse;width:100%;font-family:var(--fu);font-size:14.5px;margin:1.4em 0;line-height:1.5}
+.post th,.post td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+.post th{background:var(--soft);font-family:var(--fm);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+.post blockquote{border-left:3px solid var(--accent);margin:1.4em 0;padding:.5em 1.2em;color:var(--ink2);background:var(--soft);border-radius:0 10px 10px 0;font-style:italic}
+.answer-first{font-size:18px;line-height:1.68;color:var(--ink2);background:var(--soft);border-left:4px solid var(--accent);padding:16px 20px 17px;border-radius:0 12px 12px 0}
+.answer-first::before{content:"The Signal";display:block;font:700 10.5px/1 var(--fm);letter-spacing:.15em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 9px;font-style:normal}
+.disclaimer,.methodology{font-family:var(--fu);font-size:13.5px;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:26px 0;line-height:1.6}
+.sources{margin-top:36px;border-top:1px solid var(--line);padding-top:18px}
+.sources h2,.post h2#faq,.related h2.sect{font-family:var(--fm);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:.2em 0 .8em;line-height:1.4}
+.sources h2::before,.post h2#faq::before{content:"";display:inline-block;width:18px;height:3px;border-radius:2px;background:var(--accent);margin-right:10px;vertical-align:3px}
+.post h2#faq{margin-top:2.2em;border-bottom:1px solid var(--line);padding-bottom:10px}
+.sources ol{padding-left:20px;font-family:var(--fu);font-size:14.5px;line-height:1.7;color:var(--ink2)}
+.sources li{margin-bottom:5px}
+.share{display:flex;gap:9px;flex-wrap:wrap;margin:30px 0;font-family:var(--fm);font-size:12px}
+.share a{border:1px solid var(--line);border-radius:99px;padding:7px 14px;text-decoration:none;font-weight:500;color:var(--ink2);background:transparent}
+.share a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.related{margin-top:8px}
+.cardlist{list-style:none;padding:0;margin:0;display:block}
+.cardlist li{border-bottom:1px solid var(--line);padding:15px 2px;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
+.cardlist .itile{width:44px;height:44px;border-radius:11px}
+.related .cardlist li{display:block}
+.cardlist a.t{font-family:var(--fs);font-weight:700;text-decoration:none;color:var(--ink);font-size:18px;line-height:1.32}
+.cardlist a.t:hover{color:var(--accent-ink)}
+.cardlist .m{color:var(--muted);font-size:13px;margin-top:5px;line-height:1.5}
+.listh1{font-size:clamp(26px,4vw,34px)}
+.intro{color:var(--muted);font-family:var(--fs);max-width:660px;margin:.2em 0 0;font-size:16.5px}
+.empty{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:18px 20px;color:var(--muted);max-width:560px}
+.docketstrip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(232px,262px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:16px 2px 18px;margin:0 -2px}
+.docketstrip .dcard{scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-top:3px solid var(--rail,var(--accent));border-radius:12px;background:var(--soft);padding:14px 16px 15px;text-decoration:none;min-height:120px}
+.dcard .dtt{font-family:var(--fs);font-weight:700;color:var(--ink);font-size:16.5px;line-height:1.32;letter-spacing:-.1px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.dcard .dsrc{margin-top:auto;color:var(--muted);font-family:var(--fm);font-size:11px}
+.dcard:hover{border-bottom-color:var(--accent)}
+.dcard.dmore{justify-content:center;border-top-color:var(--line);background:transparent;font-family:var(--fm);font-weight:700;font-size:13px;color:var(--accent-ink)}
+.docketpage .dockh1{margin:.1em 0 .3em}
+.dockh1 .dash{display:inline-block;width:26px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--k-ai-models),var(--k-hardware),var(--k-explainers));margin-right:12px;vertical-align:8px}
+.docketpage .dateline{color:var(--muted);font-family:var(--fm);font-size:12px;margin:0 0 8px}
+.docketlist{list-style:none;margin:24px 0 0;padding:0}
+.dentry{position:relative;border-top:1px solid var(--line);padding:22px 8px 22px 74px}
+.docketlist.show-mom .dentry{padding-right:96px}
+.dentry:first-child{border-top:0}
+.dentry:last-child{border-bottom:1px solid var(--line)}
+.dentry::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--rail,var(--accent))}
+.dentry .dno{position:absolute;left:16px;top:22px;font-family:var(--fm);font-size:27px;font-weight:400;line-height:1;letter-spacing:-1px;font-variant-numeric:tabular-nums;color:var(--rail,var(--muted))}
+.dentry h2{font-family:var(--fs);font-size:21px;line-height:1.26;margin:0 0 8px;letter-spacing:-.2px}
+.dentry h2 a{text-decoration:none;color:var(--ink)}
+.dentry h2 a:hover{color:var(--accent-ink)}
+.dentry .ddek{margin:0 0 9px;font-family:var(--fs);font-size:16.5px;line-height:1.6;color:var(--ink2);max-width:62ch}
+.dentry .ddek strong{color:var(--ink);font-weight:700}
+.dwhy{margin:0 0 8px;font-size:14.5px;line-height:1.55;color:var(--ink2);max-width:64ch}
+.dwhy .lab{font-family:var(--fm);font-size:10px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--accent-ink);margin-right:8px}
+.dwhy.cp .lab{color:var(--k-hardware)}
+.dentry .dmeta{margin:0;color:var(--muted);font-family:var(--fm);font-size:11.5px}
+.dentry .dmeta a{color:var(--muted)}
+.dmom{position:absolute;right:6px;top:23px;font-family:var(--fm);font-size:11px;color:var(--k-explainers);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.dlead{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bg);background:var(--accent);border-radius:4px;padding:2px 7px;margin-left:6px;vertical-align:1px;display:inline-block;white-space:nowrap}
+.dtag{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:1px;display:inline-block;white-space:nowrap}
+.dpick{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);border:1px solid var(--accent);border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:1px;display:inline-block;white-space:nowrap}
+.dfoot{color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);margin-top:28px;padding:16px 2px 0;max-width:76ch;line-height:1.65}
+.dfoot a{color:var(--muted);text-decoration:underline}
+.swipehint{display:none;color:var(--muted);font-family:var(--fm);font-size:11px;margin:4px 0 0}
+.docketline{font-family:var(--fm);font-size:12.5px;font-weight:700;margin:24px 0 0}
+.dstat{margin:0 0 9px;font-family:var(--fm);font-size:19px;font-weight:700;letter-spacing:-.4px;color:var(--rail,var(--accent-ink));font-variant-numeric:tabular-nums}
+.dcomm{margin:0 0 8px;font-family:var(--fs);font-style:italic;font-size:14px;line-height:1.55;color:var(--muted);border-left:2px solid var(--line);padding-left:10px;max-width:60ch}
+.dcomm .dattr{font-family:var(--fm);font-size:10.5px;font-style:normal;white-space:nowrap}
+.dkeep{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--keep-ink);background:var(--keep-bg);border-radius:4px;padding:2px 7px;margin-left:6px;vertical-align:1px;display:inline-block;white-space:nowrap}
+.dshare{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 0;font-family:var(--fm);font-size:10.5px}
+.dshare a{border:1px solid var(--line);border-radius:99px;padding:4px 11px;text-decoration:none;font-weight:500;color:var(--muted)}
+.dshare a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.showrow{color:var(--muted);font-family:var(--fm);font-size:11.5px;margin:2px 0 8px;line-height:1.95}
+.showrow .lab{letter-spacing:.09em;text-transform:uppercase;font-size:10.5px}
+.showrow a{color:var(--muted);text-decoration:none}
+.showrow a:hover{color:var(--accent-ink)}
+.showrow a.on{color:var(--accent-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.deckgrid{columns:3 260px;column-gap:16px;margin:16px 0 0}
+.deckcard{break-inside:avoid;border:1px solid var(--line);border-top:3px solid var(--rail,var(--accent));border-radius:12px;background:var(--soft);padding:15px 17px 13px;margin:0 0 16px}
+.deckcard .kline{margin:0 0 4px}
+.deckcard h2{font-family:var(--fs);font-size:18.5px;line-height:1.3;margin:6px 0 8px;letter-spacing:-.2px}
+.deckcard h2 a{text-decoration:none;color:var(--ink)}
+.deckcard h2 a:hover{color:var(--accent-ink)}
+.deckcard .ddek{font-family:var(--fs);font-size:14.5px;line-height:1.55;margin:0 0 9px;color:var(--ink2)}
+.deckcard .ddek strong{color:var(--ink)}
+.deckcard .dstat{font-size:17px;margin:0 0 7px}
+.deckcard .dmeta{color:var(--muted);font-family:var(--fm);font-size:10.5px;margin:0;line-height:1.6}
+.deckcard .dmeta a{color:var(--muted)}
+.deckcard .dcdate{float:right;font-family:var(--fm);font-size:10.5px;color:var(--muted);text-decoration:none;font-variant-numeric:tabular-nums}
+.deckcard .dcdate:hover{color:var(--accent-ink)}
+@media (max-width:719px){
+nav.hubs{flex-wrap:wrap;overflow-x:visible;gap:2px 14px;padding:6px 0 8px;mask-image:none;-webkit-mask-image:none;font-size:12.5px}
+nav.hubs a{flex:0 0 auto;white-space:nowrap;padding:4px 0 6px;margin-bottom:0}
+.nl-full{display:none}
+.nl-short{display:inline}
+.docketlist{display:flex;overflow-x:auto;gap:14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scroll-padding-left:2px;padding:10px 2px 16px}
+.dentry{flex:0 0 88%;scroll-snap-align:start;scroll-snap-stop:always;border:1px solid var(--line);border-radius:14px;background:var(--soft);padding:16px 17px 18px;overflow:hidden;min-height:min(66svh,560px);display:flex;flex-direction:column}
+.dentry>div{display:flex;flex-direction:column;flex:1;min-height:0}
+.dentry .dshare{margin-top:auto;padding-top:12px}
+.dentry:last-child{border-bottom:1px solid var(--line)}
+.dentry::before{left:0;right:0;top:0;bottom:auto;width:auto;height:5px;border-radius:0}
+.dentry .dno{position:static;display:block;font-size:30px;margin:0 0 8px}
+.dentry h2{font-size:19px}
+.dentry .ddek,.dwhy{max-width:none}
+.dmom{position:static;display:inline-block;margin:6px 0 0}
+.swipehint{display:block}
+}
+@supports selector(::scroll-marker){
+@media (max-width:719px){
+.docketlist{scroll-marker-group:after}
+.docketlist::scroll-marker-group{display:flex;justify-content:center;gap:7px;padding:12px 0 2px}
+.dentry::scroll-marker{content:"";width:7px;height:7px;border-radius:99px;background:var(--line)}
+.dentry::scroll-marker:target-current{background:var(--accent);width:16px}
+.dentry::scroll-marker:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.swipehint{display:none}
+}
+}
+footer.site{border-top:1px solid var(--line);margin-top:60px;padding:30px 0 48px;color:var(--muted);font-size:13.5px}
+footer.site nav{display:flex;gap:8px 24px;flex-wrap:wrap;margin-bottom:14px;font-family:var(--fm);font-size:12.5px}
+footer.site a{color:var(--muted);text-decoration:none}
+footer.site a:hover{color:var(--accent-ink);text-decoration:underline}
+footer.site p{margin:0;max-width:74ch;line-height:1.65}
+footer.site p a{text-decoration:underline}
+.standfirst{font-family:var(--fs);font-size:19px;line-height:1.56;color:var(--ink2);margin:2px 0 18px;max-width:33em}
+.toc{margin:0 0 28px;padding:15px 19px 13px;background:var(--soft);border:1px solid var(--line);border-radius:12px}
+.toclabel{display:block;font-family:var(--fm);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 9px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t;column-width:250px;column-gap:28px}
+.toc li{counter-increment:t;margin:0 0 6px;font-size:14px;line-height:1.45;break-inside:avoid}
+.toc li::before{content:counter(t,decimal-leading-zero);font-family:var(--fm);font-size:10.5px;color:var(--muted);margin-right:8px}
+.toc a{color:var(--ink2);text-decoration:none;font-weight:600}
+.toc a:hover{color:var(--accent-ink);text-decoration:underline}
+.post h2[id]{scroll-margin-top:14px}
+.body>p:first-of-type::first-letter{font-family:var(--fs);float:left;font-size:3.1em;line-height:.82;padding:5px 9px 0 0;font-weight:700;color:var(--ink)}
+.body>p:last-child::after{content:" ■";color:var(--accent);font-size:.7em;vertical-align:1px}
+.docketstrip{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.docketstrip::-webkit-scrollbar{height:8px}
+.docketstrip::-webkit-scrollbar-thumb{background:var(--line);border-radius:99px}
+.docketstrip::-webkit-scrollbar-track{background:transparent}
+@media (max-width:560px){.post table{display:block;overflow-x:auto}.post th,.post td{min-width:118px}}
+html[data-theme=dark]{--ink:#e9ebf2;--ink2:#c4cad7;--muted:#98a1b3;--bg:#0d0f14;--soft:#161a22;--line:#252b37;--accent:#818cf8;--accent-ink:#a5b0ff;--k-ai-models:#a5b0ff;--k-ai-tools:#5eead4;--k-big-tech:#c4b5fd;--k-hardware:#fbbf24;--k-policy:#b8b2ab;--k-explainers:#6ee7b7;--k-cybersecurity:#f87171;--k-jobs:#38bdf8;--keep-bg:#2c2612;--keep-ink:#e3c76a;--t-ai-models:#1c1f36;--t-ai-tools:#0f2624;--t-big-tech:#241b38;--t-hardware:#2d2113;--t-policy:#24221f;--t-explainers:#0f2820}
+html[data-theme=dark] .skip{color:#0d0f14}
+.nl{border:1px solid var(--line);background:var(--soft);border-radius:12px;padding:20px 22px;margin:40px 0}
+.nl h2{margin:0 0 5px;font-family:var(--fs);font-size:20px;letter-spacing:-.2px;line-height:1.25}
+.nl p{margin:0 0 14px;color:var(--ink2);font-size:14.5px;max-width:60ch}
+.nl form{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.nl label{font-family:var(--fm);font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);flex:1 0 100%}
+.nl input[type=email]{flex:1 1 250px;min-width:0;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 13px}
+.nl input[type=email]::placeholder{color:var(--muted)}
+.nl button{font-family:var(--fm);font-size:13px;font-weight:700;letter-spacing:.02em;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:11px 20px;cursor:pointer}
+.nl button:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+.nl .fine{margin:11px 0 0;font-family:var(--fm);font-size:11px;color:var(--muted)}
+html[data-theme=dark] .nl button{color:#0d0f14}
+</style>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <div class="brandbar">
+      <a class="brand" href="/">The Tech <b>Docket</b></a>
+      <span class="tagline">Daily signal on tech &amp; AI — what the world is searching, and why</span>
+      <button id="themepill" class="themepill" type="button" aria-pressed="false" aria-label="Toggle dark theme"><span class="tp-l">Light</span><span class="tp-d">Dark</span></button>
+    </div>
+    <nav class="hubs" aria-label="Topics">
+      <a class="navdocket" href="/docket/">Today's Docket</a><a class="navdeck" href="/deck/">The Deck</a><a href="/topics/jobs/"><span class="nl-full">Tech Jobs &amp; Layoffs</span><span class="nl-short">Tech Jobs &amp; Layoffs</span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+
+<article class="post">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> / <a href="/topics/ai-models/">AI Models</a> / <span>Microsoft Rebuilt Photos With AI Agents: 1,021 Commits</span>
+  </nav>
+  <div class="hero-ico"><span class="itile i-ai-models"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 6a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -12"/><path d="M9 9h6v6h-6l0 -6"/><path d="M3 10h2"/><path d="M3 14h2"/><path d="M10 3v2"/><path d="M14 3v2"/><path d="M21 10h-2"/><path d="M21 14h-2"/><path d="M14 21v-2"/><path d="M10 21v-2"/></svg></span></div>
+  <a class="kicker postkick k-ai-models" href="/topics/ai-models/">AI Models</a>
+  <h1>Microsoft Rebuilt Photos With AI Agents: 1,021 Commits</h1>
+  <div class="standfirst">Microsoft rebuilt Windows 11 Photos with AI agents across 1,021 commits in 5 weeks. Inside its 30-skill pipeline, McKinsey&#39;s productivity data, and India costs.</div>
+  <div class="byline">
+    <span>By <a href="https://thetechdocket.com/authors/amber-jain/">Amber Jain</a></span>
+    <span>·</span>
+    <time datetime="2026-12-28T07:00:00+05:30">Published December 28, 2026</time>
+    
+    <span>·</span><span>6 min read</span>
+  </div>
+  <div class="disclaimer" role="note"><strong>Note:</strong> This article covers financial technology for general information only — it is not investment, tax or financial advice. Consult a qualified adviser before financial decisions.</div>
+
+  
+  <nav class="toc" aria-label="Contents">
+    <span class="toclabel">Contents</span>
+    <ol><li><a href="#inside-microsofts-1021-commit-agent-architecture">Inside Microsoft’s 1,021-Commit Agent Architecture</a></li><li><a href="#why-30-of-engineering-teams-lose-productivity-with-ai">Why 30% of Engineering Teams Lose Productivity With AI</a></li><li><a href="#benchmark-and-cost-comparison-for-agentic-coding-stacks">Benchmark and Cost Comparison for Agentic Coding Stacks</a></li><li><a href="#the-india-angle">The India Angle</a></li><li><a href="#what-to-watch">What to Watch</a></li></ol>
+  </nav>
+  
+
+  <div class="body"><p>Microsoft rebuilt the Windows 11 Photos app front end primarily with AI coding agents, logging 1,021 commits in five weeks before rolling out the new Gallery experience as the default on November 16, 2026, according to <a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">Microsoft Command Line</a>. The release lands alongside a <a href="https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/" rel="noopener" target="_blank">McKinsey survey of 334 leaders</a> showing 30% of engineering teams actually lost productivity after adopting AI tools.</p>
+<h2 id="inside-microsofts-1021-commit-agent-architecture">Inside Microsoft&rsquo;s 1,021-Commit Agent Architecture</h2>
+<p>Microsoft&rsquo;s Photos engineering team switched to an agent-built desktop codebase on March 18, 2026, amassing 1,021 commits in five weeks while starting in Claude Code and migrating to GitHub Copilot in May using Anthropic and OpenAI models, per <a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">Microsoft Command Line</a>. Verification speed, rather than raw code generation, emerged as the real bottleneck.</p>
+<p>Earlier attempts in late 2024 and early 2025 stalled at toy WebGL prototypes because models struggled on multi-file desktop architecture, according to <a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">Microsoft Command Line</a>. By March 2026, improved agentic harnesses allowed the team to drop its shared OneDrive web front end and build a bare-metal desktop client without a heavy UI framework. The original implementation assigned every photo its own DOM element, causing garbage-collection pauses on large libraries. Agents rewrote the Gallery renderer directly on WebGL so page weight stays flat whether a user stores one thousand or one hundred thousand local photos.</p>
+<p>Speed immediately exposed workflow cracks. As engineers generated hundreds of automated tests and parallel pull requests, conflicting edits multiplied and thumbnails intermittently failed to load during fast scrolling, <a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">Microsoft Command Line</a> reported. Leadership paused feature velocity for several weeks, assigned each engineer cross-app system ownership for layers such as telemetry, and codified strict architectural boundaries between the app shell, views, and shared modules.</p>
+<p>To stop agents from reintroducing resolved defects, engineers authored roughly 30 reusable skills documented in <a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">Microsoft Command Line</a>. Those skills enable agents to launch the compiled app, capture screenshots, inspect runtime telemetry, and convert Figma links into design-token components. Before any pull request reaches a human maintainer, a single review skill invokes six specialist agents in parallel covering accessibility, localization, design tokens, layer boundaries, cross-frame messaging, and SQL queries.</p>
+<p>Performance verification became equally automated. Agents embedded a scroll benchmark that sweeps a fixed library of roughly 47,000 local photos at controlled velocities, logging animation-frame callback intervals, CPU draw and thumbnail-upload times, and unloaded gray tiles, per <a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">Microsoft Command Line</a>. A separate statistical skill filters out baseline run-to-run noise so agents cannot claim false latency wins. Since June 2026, hundreds of triaged backlog items have flowed through an autonomous Plan, Build, Test, and Review loop, while agents helped categorize roughly 3,700 in-app user feedback submissions received since October. Readers tracking how agent workloads are reshaping token consumption can compare this loop against our <a href="/articles/openrouter-state-of-ai-2026-agent-tokens-pricing/">OpenRouter 2026 agent token breakdown</a>.</p>
+<h2 id="why-30-of-engineering-teams-lose-productivity-with-ai">Why 30% of Engineering Teams Lose Productivity With AI</h2>
+<p>Only 25% of senior product and engineering leaders reported meaningful AI-driven acceleration—defined as over a quarter of teams reaching at least twofold gains—while 30% reported declining team productivity, according to a December 2026 McKinsey survey of 334 leaders published by <a href="https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/" rel="noopener" target="_blank">ANI News</a>. Process redesign separated winners from laggards.</p>
+<p>The dispersion at the individual developer level is stark. McKinsey found that roughly 80% of software engineers recorded an average productivity lift of approximately 3%, whereas the top 20% achieved average gains of 55%, as reported by <a href="https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/" rel="noopener" target="_blank">ANI News</a>. Across roughly 30 million software engineers worldwide, closing that 52-percentage-point execution gap represents an estimated $0.8 trillion in unrealized economic value entering 2027.</p>
+<p>Organizations that redesigned end-to-end product development workflows before rolling out coding assistants were more than twice as likely to surpass 20% productivity gains, per <a href="https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/" rel="noopener" target="_blank">ANI News</a>. Survey respondents averaged 11.8% time savings across product development tasks, compared with just a 6.2% reduction in time spent on defects and rework. That gap mirrors Microsoft&rsquo;s March 2026 setback: without mechanical architecture checks and runtime verification harnesses, faster code emission simply shifts effort downstream into review queues and bug triage.</p>
+<p>Microsoft&rsquo;s August 2026 ship-readiness review illustrates how automated verification pairs with human judgment. Cross-discipline reviewers flagged six bugs across work and school accounts, including blank thumbnails caused by SQLite briefly reporting a read-only database at startup; an agent-assisted retry fix with recovery tests merged on August 20, the same day the report circulated, per <a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">Microsoft Command Line</a>. For broader context on long-horizon coding agents and model capabilities, explore our <a href="/topics/ai-models/">AI Models hub</a> and our technical review of <a href="/articles/openai-gpt-6-3-astra-persistent-mode-benchmarks-pricing-india/">OpenAI GPT-6.3 Astra&rsquo;s persistent coding mode</a>.</p>
+<h2 id="benchmark-and-cost-comparison-for-agentic-coding-stacks">Benchmark and Cost Comparison for Agentic Coding Stacks</h2>
+<p>Microsoft&rsquo;s rebuild relied on multi-model flexibility—starting on Claude Code before moving to GitHub Copilot across Anthropic and OpenAI models—while GitHub transitioned enterprise seats to pooled usage-based AI credits at $19 to $39 per user monthly, per <a href="https://docs.github.com/en/copilot/get-started/plans" rel="noopener" target="_blank">GitHub Docs</a> and the <a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/" rel="noopener" target="_blank">GitHub Blog</a>.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Plan / Workflow Layer</th>
+<th style="text-align: left;">Official USD Price</th>
+<th style="text-align: left;">Included Allowance / Scale</th>
+<th style="text-align: left;">Key Operational Trade-Off</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">GitHub Copilot Pro</td>
+<td style="text-align: left;">$10 / user / month</td>
+<td style="text-align: left;">Individual IDE + metered credits</td>
+<td style="text-align: left;">No org-wide policy controls or pooled billing</td>
+</tr>
+<tr>
+<td style="text-align: left;">GitHub Copilot Business</td>
+<td style="text-align: left;">$19 / user / month</td>
+<td style="text-align: left;">1,900 AI credits / user / month</td>
+<td style="text-align: left;">Pooled org credits; heavy agent loops need budget caps</td>
+</tr>
+<tr>
+<td style="text-align: left;">GitHub Copilot Enterprise</td>
+<td style="text-align: left;">$39 / user / month</td>
+<td style="text-align: left;">3,900 AI credits / user / month</td>
+<td style="text-align: left;">Higher credit ceiling for multi-agent PR reviews</td>
+</tr>
+<tr>
+<td style="text-align: left;">GitHub Copilot Max</td>
+<td style="text-align: left;">$100 / user / month</td>
+<td style="text-align: left;">High-volume individual credit tier</td>
+<td style="text-align: left;">Designed for heavy autonomous agent sessions</td>
+</tr>
+</tbody>
+</table>
+<p>GitHub&rsquo;s move to usage-based billing keeps headline seat rates unchanged—$10/month for Pro, $19/user/month for Business, $39/user/month for Enterprise, and $100/month for Max—while metering frontier model calls and cloud-agent sessions against included monthly credits, according to <a href="https://docs.github.com/en/copilot/get-started/plans" rel="noopener" target="_blank">GitHub Docs</a> and the <a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/" rel="noopener" target="_blank">GitHub Blog</a>. Teams running Microsoft-style six-agent parallel PR reviews consume credits rapidly once developers invoke reasoning models or autonomous backlog runners, making hard monthly budget caps essential.</p>
+<h2 id="the-india-angle">The India Angle</h2>
+<p>At the December 28, 2026 spot rate of ₹92.89 per US dollar, a GitHub Copilot Business seat ($19/month) costs ₹2,155.48 per engineer monthly on an Indian corporate card after a 3.5% foreign-exchange markup and 18% IGST, while Copilot Enterprise ($39/month) reaches ₹4,424.42 per seat, based on <a href="https://docs.github.com/en/copilot/get-started/plans" rel="noopener" target="_blank">GitHub Docs pricing</a>.</p>
+<p>For a 50-engineer product team in Bengaluru, Hyderabad, or Pune, seat licensing alone adds up quickly before metered credit overages. Fifty Copilot Business seats ($11,400 annually) translate to ₹10.59 lakh at spot exchange rates and ₹12.93 lakh landed after 3.5% card forex fees and 18% IGST, using <a href="https://docs.github.com/en/copilot/get-started/plans" rel="noopener" target="_blank">GitHub Docs</a> rates. Upgrading that same 50-engineer team to Copilot Enterprise ($23,400 annually) for higher agentic review allowances lifts annual base spend to ₹21.74 lakh and landed card spend to ₹26.55 lakh. Individual engineers paying out of pocket face ₹1,134.47/month for Copilot Pro ($10) and ₹11,344.66/month for Copilot Max ($100) under identical forex and IGST surcharges.</p>
+<p>Indian IT exporters and Global Capability Centres (GCCs) face heightened pressure to convert those rupee outlays into verifiable delivery speed rather than seat-count vanity metrics. As we documented in our <a href="/articles/india-it-headcount-gcc-hiring-2026-divergence/">India IT headcount versus GCC hiring split</a> and our analysis of <a href="/articles/trump-offshoring-review-india-98b-gcc-h1b-fees-2026/">Washington&rsquo;s offshoring review targeting India&rsquo;s $98B GCC sector</a>, US enterprise clients are scrutinizing offshore billing rates and demanding measurable AI productivity. Indian engineering managers who pair seat procurement with domestic INR enterprise invoicing, reusable repository skills, and automated CI quality gates will avoid landing in the 30% of teams reporting negative AI returns in <a href="https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/" rel="noopener" target="_blank">McKinsey&rsquo;s December 2026 survey</a>.</p>
+<h2 id="what-to-watch">What to Watch</h2>
+<p>Engineering leaders should track whether Microsoft open-sources its 30-skill verification harness and six-agent PR reviewer templates in early 2027, alongside how rapidly Windows 11 Photos ships its next agent-built features—direct phone import, cross-app drag-and-drop, and date-typed search—flagged in <a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">Microsoft Command Line</a>.</p>
+<p>Enterprise buyers in India and globally should also monitor Q1 2027 metered credit burn rates under <a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/" rel="noopener" target="_blank">GitHub Copilot&rsquo;s usage-based billing model</a>. As <a href="https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/" rel="noopener" target="_blank">McKinsey&rsquo;s December 2026 report</a> warns, CFOs entering 2027 are shifting AI budget approvals from license adoption percentages to audited cycle-time, defect-rate, and margin outcomes—meaning teams without automated verification gates risk seeing both seat budgets and productivity erode.</p></div>
+
+  
+  <h2 id="faq">Frequently asked questions</h2>
+  
+  <h3>How did Microsoft rebuild the Windows Photos front end using AI agents?</h3>
+  <p>Microsoft engineers launched a desktop-first rewrite during an internal hackathon using Claude Code before transitioning to GitHub Copilot with Anthropic and OpenAI models. They built reusable skills and automated visual benchmarks so agents could plan, code, test, and fix backlog items before human approval.</p>
+  
+  <h3>Why do many engineering teams see declining productivity after adopting AI coding tools?</h3>
+  <p>Deploying coding assistants inside legacy review processes creates faster merge conflicts, broken tests, and heavier rework queues. Teams that achieve sustained acceleration redesign task ownership, enforce architectural boundaries mechanically, and build automated verification suites before scaling agent autonomy.</p>
+  
+  <h3>How should Indian engineering teams budget for GitHub Copilot and agentic coding seats?</h3>
+  <p>Indian companies paying foreign software invoices via retail or corporate cards incur bank foreign-exchange markups plus integrated goods and services tax on top of the spot dollar rate. Teams should negotiate domestic rupee invoicing or set strict enterprise AI credit budgets to prevent metered overages.</p>
+  
+  
+
+  <div class="share" aria-label="Share this article">
+    <a href="https://twitter.com/intent/tweet?url=https%3A//thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/&text=Microsoft%20Rebuilt%20Photos%20With%20AI%20Agents%3A%201%2C021%20Commits" rel="noopener" target="_blank">Share on X</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/" rel="noopener" target="_blank">LinkedIn</a>
+    <a href="https://wa.me/?text=Microsoft%20Rebuilt%20Photos%20With%20AI%20Agents%3A%201%2C021%20Commits%20https%3A//thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/" rel="noopener" target="_blank">WhatsApp</a>
+    <a href="https://www.reddit.com/submit?url=https%3A//thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/&title=Microsoft%20Rebuilt%20Photos%20With%20AI%20Agents%3A%201%2C021%20Commits" rel="noopener" target="_blank">Reddit</a>
+    <a href="https://news.ycombinator.com/submitlink?u=https%3A//thetechdocket.com/articles/microsoft-ai-agents-rebuilt-windows-photos-1021-commits/&t=Microsoft%20Rebuilt%20Photos%20With%20AI%20Agents%3A%201%2C021%20Commits" rel="noopener" target="_blank">Hacker News</a>
+  </div>
+
+  <section class="sources">
+    <h2 id="sources">Sources &amp; further reading</h2>
+    <ol>
+      <li><a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noopener" target="_blank">When agents write the code: Lessons from rebuilding Microsoft Photos</a> <em>(primary source)</em></li>
+      <li><a href="https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/" rel="noopener" target="_blank">AI productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains: McKinsey</a></li>
+      <li><a href="https://docs.github.com/en/copilot/get-started/plans" rel="noopener" target="_blank">Plans for GitHub Copilot</a></li>
+      <li><a href="https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/" rel="noopener" target="_blank">GitHub Copilot is moving to usage-based billing</a></li>
+      
+    </ol>
+  </section>
+
+  <div class="methodology">
+    <strong>How this article was made:</strong> topic selected from same-day search-trend
+    and community-momentum data across India and the US; researched, drafted and
+    fact-checked with AI assistance under the site's automated quality gates
+    (source citations, originality, no-clickbait and accuracy checks), on the
+    editorial standards set by Amber Jain. Details in our
+    <a href="/editorial-policy/">editorial policy</a>.
+    Spotted an error? <a href="mailto:jainamber88@gmail.com?subject=Correction: microsoft-ai-agents-rebuilt-windows-photos-1021-commits">Email a correction</a>.
+  </div>
+
+  <p class="docketline">More of today, in 60 seconds: <a href="/docket/">Today's Docket →</a></p>
+
+  
+
+
+  
+  <section class="related">
+    <h2 class="sect">Related on The Tech Docket</h2>
+    <ul class="cardlist">
+      
+      <li><a class="t" href="/articles/nvidia-dory-2-0-4b-looped-llm-benchmarks-vram-india/">NVIDIA Dory2.0 4B: Looped LLM Benchmarks, VRAM &amp; India Cost</a>
+        <div class="m">AI Models · December 24, 2026</div></li>
+      
+      <li><a class="t" href="/articles/moonshot-kimi-k3-2-flash-pricing-verbosity-benchmarks-india/">Kimi K3.2 Flash: $0.30/$1.20 Pricing, Verbosity Catch &amp; India</a>
+        <div class="m">AI Models · December 23, 2026</div></li>
+      
+      <li><a class="t" href="/articles/anthropic-claude-opus-5-6-sonnet-5-6-benchmarks-pricing-india/">Claude Opus 5.6 &amp; Sonnet 5.6: Benchmarks, Pricing &amp; India</a>
+        <div class="m">AI Models · December 22, 2026</div></li>
+      
+    </ul>
+  </section>
+  
+</article>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/about/">About</a>
+      <a href="/editorial-policy/">Editorial policy</a>
+      <a href="/authors/amber-jain/">Author</a>
+      <a href="/sitemap/">All articles</a>
+      <a href="https://thetechdocket.com/feed.xml">RSS</a>
+      <a href="mailto:jainamber88@gmail.com">Contact</a>
+    </nav>
+    <p>© 2026 The Tech Docket. Independent, first-party publication. Search-demand data informs what we cover; a disclosed human + AI editorial process produces it — see our <a href="/editorial-policy/">editorial policy</a>.</p>
+  </div>
+</footer>
+<script data-goatcounter="https://thetechdocket.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
