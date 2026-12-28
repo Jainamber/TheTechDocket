@@ -1,0 +1,1515 @@
+{
+  "date": "2026-12-28",
+  "generated_by": "engine.fetchers",
+  "sources_status": {
+    "trends_rss_IN": "ok",
+    "news_IN_new AI model": "ok",
+    "news_IN_tech layoffs": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=tech%20layoffs&hl=en-IN&gl=IN&ceid=IN:en",
+    "suggest_IN_ai": "ok",
+    "suggest_IN_chatgpt": "ok",
+    "suggest_IN_new phone": "ok",
+    "suggest_IN_tech & ai": "ok",
+    "trends_rss_US": "ok",
+    "news_US_new AI model": "ok",
+    "news_US_tech layoffs": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=tech%20layoffs&hl=en-US&gl=US&ceid=US:en",
+    "suggest_US_ai": "ok",
+    "suggest_US_chatgpt": "ok",
+    "suggest_US_new phone": "ok",
+    "suggest_US_tech & ai": "ok",
+    "hn": "ok",
+    "wiki_en": "ok",
+    "outlets": "ok"
+  },
+  "markets": {
+    "IN": {
+      "label": "India",
+      "trends_rss": [
+        {
+          "title": "క్రీడ",
+          "approx_traffic": "500+",
+          "pub_date": "Sun, 27 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "ఆదివాసీ యువత క్రీడలు, విద్యలో రాణించాలి: ఎమ్మెల్యే జారె",
+              "source": "Lokal Telugu",
+              "url": "https://telugu.getlokalapp.com/telangana-news/kothaguedem/aswaraopeta/tribal-youth-should-excel-in-sports-and-education-mla-jare-17584923"
+            },
+            {
+              "headline": "Aswaraopeta: అసెంబ్లీలో పాఠశాలలు, క్రీడలపై ఎమ్మెల్యే జారె ప్రసంగం",
+              "source": "HMTV",
+              "url": "https://www.hmtvlive.com/telugu-news/khammam/mla-jare-adinarayana-speaks-on-sports-in-assembly-229080"
+            },
+            {
+              "headline": "2026 indias major sports winners: క్రీడల్లో పతకాల పండగ",
+              "source": "Eenadu",
+              "url": "https://www.eenadu.net/telugu-article/sunday-magazine/2026-india-sports-winners/28/326001591"
+            }
+          ]
+        },
+        {
+          "title": "mauricio pochettino",
+          "approx_traffic": "2000+",
+          "pub_date": "Sun, 27 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "Roy Keane backs Marcus Rashford to be a hero for Man United",
+              "source": "ESPN India",
+              "url": "https://www.espn.in/football/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville"
+            },
+            {
+              "headline": "Mauricio Pochettino wants 'special' Marcus Rashford to stay at Man Utd amid Bayern Munich links",
+              "source": "Goal.com",
+              "url": "https://www.goal.com/en-in/news/mauricio-pochettino-marcus-rashford-stay-man-utd-bayern-munich/bltc7d3cb3f8ec71ee4"
+            },
+            {
+              "headline": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich"
+            }
+          ]
+        },
+        {
+          "title": "hbo harry potter",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review"
+            },
+            {
+              "headline": "The Surprising Thing About the New ‘Harry Potter’ Series",
+              "source": "The Atlantic",
+              "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918/"
+            },
+            {
+              "headline": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
+              "source": "BBC",
+              "url": "https://www.bbc.com/news/articles/cm3ee3xqj5l3o"
+            }
+          ]
+        },
+        {
+          "title": "पगार",
+          "approx_traffic": "100+",
+          "pub_date": "Sun, 27 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/26/us/visa-executive-working-at-fifa-world-cup-hotel-jewelry"
+            },
+            {
+              "headline": "FIFA executive and wife sue NYC hotel, saying it threw out safe with $100,000 in jewelry",
+              "source": "NBC News",
+              "url": "https://www.nbcnews.com/news/us-news/fifa-executive-wife-sue-nyc-hotel-saying-threw-safe-100000-jewelry-rcna616311"
+            },
+            {
+              "headline": "Visa executive sues hotel chain, says $100,000 in jewelry lost when safe thrown out",
+              "source": "LiveNOW from FOX",
+              "url": "https://www.livenowfox.com/news/visa-executive-sues-hotel-chain-says-100000-jewelry-lost-when-safe-thrown-out"
+            }
+          ]
+        },
+        {
+          "title": "hdfc bank shares ytd drop",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:30:00 -0800",
+          "news": [
+            {
+              "headline": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html"
+            },
+            {
+              "headline": "HDFC Bank shares dip amid active trading and mixed performance",
+              "source": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/business/hdfc-bank-shares-dip-amid-active-trading-and-mixed-performance/tldr"
+            },
+            {
+              "headline": "HDFC Bank falls Thursday, still outperforms market",
+              "source": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/hdfc-bank-falls-thursday-still-outperforms-market-5035505b-37c2fed71852"
+            }
+          ]
+        },
+        {
+          "title": "aajtak live",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:30:00 -0800",
+          "news": []
+        },
+        {
+          "title": "vaibhav sooryavanshi t20i records",
+          "approx_traffic": "500+",
+          "pub_date": "Sun, 27 Dec 2026 21:20:00 -0800",
+          "news": [
+            {
+              "headline": "Vaibhav Sooryavanshi’s rapid 23(9) in his maiden home international",
+              "source": "BCCI",
+              "url": "https://www.bcci.tv/videos/s-vaibhav-sooryavanshis-rapid-239-in-his-maiden-home-international-yricre"
+            },
+            {
+              "headline": "Vaibhav Sooryavanshi scripts history, surpasses Dhoni, Pant, Gill and Sehwag in T20I record books",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-scripts-history-surpasses-dhoni-pant-gill-and-sehwag-in-t20i-record-books/articleshow/137095958.cms"
+            },
+            {
+              "headline": "Pic of Sooryavanshi with pen and paper in India’s dressing room goes viral | To view more reactions | Inshorts",
+              "source": "Inshorts",
+              "url": "https://inshorts.com/en/news/pic-of-sooryavanshi-with-pen-and-paper-in-india-s-dressing-room-goes-viral-1798083387845"
+            }
+          ]
+        },
+        {
+          "title": "म्यूचुअल फंड",
+          "approx_traffic": "500+",
+          "pub_date": "Sun, 27 Dec 2026 21:20:00 -0800",
+          "news": [
+            {
+              "headline": "म्यूचुअल फंड मैनेजर्स का अजब खेल; रिटेल निवेशकों को मामूली रिटर्न, फंड प्रबंधक कमा रहे 7 गुना प्रॉफिट!",
+              "source": "Navbharat Live",
+              "url": "https://navbharatlive.com/business/the-curious-game-of-mutual-fund-managers-retail-investors-get-a-modest-return-of-114-while-fund-managers-are-earning-7-times-the-profit-kns18"
+            },
+            {
+              "headline": "सागर डिफेंस इंजीनियरिंग का बड़ा दांव, मिसाइल और UAV के लिए अब टर्बोजेट इंजन बनाने की रेस में उतरी कंपनी",
+              "source": "News18 Hindi",
+              "url": "https://hindi.news18.com/news/business/latest-sagar-defence-engineering-enters-race-to-manufacture-turbojet-engines-for-missiles-and-uavs-local18-11088723.html"
+            },
+            {
+              "headline": "आज खुलेंगे ये चार IPO, डिफेंस और केमिकल कंपनी में निवेश का मौका",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/business/utility/story/four-ipos-opening-dec-22-check-price-bands-issue-sizes-key-dates-tuta-dskc-2727639-2026-12-22"
+            }
+          ]
+        },
+        {
+          "title": "glenn phillips",
+          "approx_traffic": "1000+",
+          "pub_date": "Sun, 27 Dec 2026 21:10:00 -0800",
+          "news": [
+            {
+              "headline": "Recent Match Report - Australia vs New Zealand 3rd Test 2026 | cricinfo.com",
+              "source": "ESPN",
+              "url": "https://www.espn.com/cricket/series/24270/report/1528713/australia-vs-new-zealand-3rd-test-24270"
+            },
+            {
+              "headline": "Ricky Ponting Refuses To Speak, Australia Great's Reaction To Glenn Phillips' Catch Is Viral",
+              "source": "NDTV Sports",
+              "url": "https://sports.ndtv.com/cricket/ricky-ponting-refuses-to-speak-australia-greats-reaction-to-glenn-phillips-catch-is-viral-12517062"
+            },
+            {
+              "headline": "Watch: Glenn Phillips takes one-handed stunner to dismiss Steve Smith as Australia stumble in Boxing Day",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/sports/cricket/news/watch-glenn-phillips-takes-one-handed-stunner-to-dismiss-steve-smith-as-australia-stumble-in-boxing-day-test/articleshow/137073791.cms"
+            }
+          ]
+        },
+        {
+          "title": "indian gold rates december 28",
+          "approx_traffic": "1000+",
+          "pub_date": "Sun, 27 Dec 2026 21:00:00 -0800",
+          "news": [
+            {
+              "headline": "Gold Rate Today December 27: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+              "source": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-27-2026/article71861541.ece"
+            },
+            {
+              "headline": "Gold, silver prices today 28 December, Monday: Check 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Chennai",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-december-monday-check-24k-22k-gold-rates-999-silver-in-delhi-mumbai-chennai-11798430063537.html"
+            },
+            {
+              "headline": "Gold Rate Today, December 28: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
+              "source": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-28-check-24k-18k-22k-gold-prices-in-mumbai-hyderabad-chennai-bengaluru-kochi-and-other-indian-cities-12519430"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "new AI model": [
+          {
+            "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+            "source": "CNBC",
+            "pub_date": "Sun, 20 Dec 2026 18:14:56 GMT"
+          },
+          {
+            "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "pub_date": "Tue, 22 Dec 2026 03:46:00 GMT"
+          },
+          {
+            "title": "OpenAI introduces GPT-Ada, a powerful new AI model you can't access yet - Neowin",
+            "source": "Neowin",
+            "pub_date": "Mon, 21 Dec 2026 15:20:01 GMT"
+          },
+          {
+            "title": "DeepSeek’s new open-weight AI beats rivals, able to hack systems for 23 US cents - South China Morning Post",
+            "source": "South China Morning Post",
+            "pub_date": "Tue, 22 Dec 2026 08:00:18 GMT"
+          },
+          {
+            "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+            "source": "The Hacker News",
+            "pub_date": "Tue, 22 Dec 2026 12:01:00 GMT"
+          },
+          {
+            "title": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool - CBS News",
+            "source": "CBS News",
+            "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Introducing Gemini 4 Neon - blog.google",
+            "source": "blog.google",
+            "pub_date": "Wed, 18 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "How a new AI model could help crushed rock fight climate change - Microsoft Source",
+            "source": "Microsoft Source",
+            "pub_date": "Thu, 12 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "New Research Tests Whether AI Models Know Their Own Thoughts - Quanta Magazine",
+            "source": "Quanta Magazine",
+            "pub_date": "Wed, 04 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s - WIRED",
+            "source": "WIRED",
+            "pub_date": "Thu, 17 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Google adds new Gemini AI safeguards to prevent models from breaking internet encryption - Livemint",
+            "source": "Livemint",
+            "pub_date": "Mon, 28 Dec 2026 03:28:20 GMT"
+          },
+          {
+            "title": "The Big Sleep Theory: Some AI Projects Finish Sooner if They Start Later - Medium",
+            "source": "Medium",
+            "pub_date": "Sun, 27 Dec 2026 14:38:28 GMT"
+          },
+          {
+            "title": "New AI model generates Tibetan text nearly five times faster - China Daily",
+            "source": "China Daily",
+            "pub_date": "Fri, 25 Dec 2026 06:38:53 GMT"
+          },
+          {
+            "title": "Intel® GPU D270: Software Ready for Evolving AI Models - Intel",
+            "source": "Intel",
+            "pub_date": "Wed, 23 Dec 2026 16:53:45 GMT"
+          },
+          {
+            "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC",
+            "source": "CNBC",
+            "pub_date": "Fri, 11 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+            "source": "WSJ",
+            "pub_date": "Fri, 11 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "A Sonnet for Another Machine - OpenAI",
+            "source": "OpenAI",
+            "pub_date": "Thu, 24 Dec 2026 02:03:54 GMT"
+          },
+          {
+            "title": "Anthropic and OpenAI Launch Powerful New AI Models With Advanced Offensive Cyber Capabilities - LinkedIn",
+            "source": "LinkedIn",
+            "pub_date": "Tue, 22 Dec 2026 21:00:03 GMT"
+          },
+          {
+            "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+            "source": "SiliconANGLE",
+            "pub_date": "Sat, 19 Dec 2026 00:17:00 GMT"
+          },
+          {
+            "title": "QUICK TAKE | GPT-6.3 Astra: Seven Things to Know About OpenAI’s New AI Model - Open Magazine",
+            "source": "Open Magazine",
+            "pub_date": "Sat, 12 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "New AI model sharpens 3D pruning maps for dormant apple trees | Newswise - Newswise",
+            "source": "Newswise",
+            "pub_date": "Fri, 25 Dec 2026 15:05:00 GMT"
+          },
+          {
+            "title": "New AI rules may put Indian model adapters on the hook - Magzter",
+            "source": "Magzter",
+            "pub_date": "Sat, 26 Dec 2026 01:43:16 GMT"
+          },
+          {
+            "title": "The new AI hacking tools that are accelerating cyber attacks - Financial Times",
+            "source": "Financial Times",
+            "pub_date": "Wed, 23 Dec 2026 15:15:26 GMT"
+          },
+          {
+            "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips - South China Morning Post",
+            "source": "South China Morning Post",
+            "pub_date": "Mon, 14 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense - The Decoder",
+            "source": "The Decoder",
+            "pub_date": "Thu, 24 Dec 2026 11:46:27 GMT"
+          }
+        ],
+        "tech layoffs": null
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai",
+          "ai detector",
+          "ai checker",
+          "airpods",
+          "ai mode",
+          "airpods pro 3",
+          "aileen wuornos",
+          "ai humanizer",
+          "airpods 5"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt app",
+          "chatgpt download",
+          "chatgpt images",
+          "chatgpt skydive",
+          "chatgpt gpt",
+          "chatgpt dots",
+          "chatgpt zero"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phones 2027",
+          "new phones coming out in 2027",
+          "new phones 2026",
+          "new phone find my friends not working",
+          "new phone who dis game",
+          "new phone plans",
+          "new phone number"
+        ],
+        "tech & ai": [
+          "tech & ai",
+          "tech & ai mckinsey",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    },
+    "US": {
+      "label": "Global (US proxy)",
+      "trends_rss": [
+        {
+          "title": "blueface",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:40:00 -0800",
+          "news": [
+            {
+              "headline": "Blueface’s Mom Hoped to Get Him Back With His Ex. Jaidyn Alexis Says She Blocked Them Both",
+              "source": "Yahoo",
+              "url": "https://www.yahoo.com/entertainment/celebrity/articles/blueface-mom-hoped-him-back-184551815.html"
+            },
+            {
+              "headline": "Blueface’s Mom Karlissa Speaks Out on Viral Christmas Fight",
+              "source": "TMZ",
+              "url": "https://www.tmz.com/2026/12/27/blueface-mom-karlissa-speaks-out-on-jaidyn-alexis-christmas-fight/"
+            },
+            {
+              "headline": "Blueface Claims He's Quitting Streaming After His Mom's Fight With Jaidyn Alexis",
+              "source": "HotNewHipHop",
+              "url": "https://www.hotnewhiphop.com/1018991-blueface-quitting-streaming-mom-fight-jaidyn-alexis"
+            }
+          ]
+        },
+        {
+          "title": "brad pitt streaming movie number one",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:20:00 -0800",
+          "news": [
+            {
+              "headline": "‘Heart of the Beast’ ending explained: Does Odin the dog die in the Brad Pitt film?",
+              "source": "Decider",
+              "url": "https://decider.com/2026/12/24/heart-of-the-beast-ending-explained-does-the-dog-die/"
+            },
+            {
+              "headline": "Is 'Heart of the Beast' a True Story or Fiction? Writer of Brad Pitt's New Movie Reveals His Inspiration",
+              "source": "Just Jared",
+              "url": "https://www.justjared.com/2026/12/24/is-heart-of-the-beast-a-true-story-or-fiction-writer-of-brad-pitts-new-movie-reveals-his-inspiration/"
+            },
+            {
+              "headline": "Brad Pitt's New 101-Minute Action Thriller Hit Officially Becomes the No. 1 Movie After Streaming Debut",
+              "source": "MovieWeb",
+              "url": "https://movieweb.com/heart-of-the-beast-paramount-december-2026/"
+            }
+          ]
+        },
+        {
+          "title": "joe biden",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:20:00 -0800",
+          "news": [
+            {
+              "headline": "Joe Biden’s Winter",
+              "source": "The Atlantic",
+              "url": "https://www.theatlantic.com/politics/2026/12/joe-biden-legacy/689944/"
+            },
+            {
+              "headline": "Editorial: Joe Biden and a slow step out of the limelight",
+              "source": "Chicago Tribune",
+              "url": "https://www.chicagotribune.com/2026/12/24/editorial-joe-biden-and-a-slow-step-out-of-the-limelight/"
+            },
+            {
+              "headline": "'Bad news piled on top of another': Biden beset by post-presidential setbacks",
+              "source": "Washington Times",
+              "url": "https://www.washingtontimes.com/news/2026/dec/23/joe-biden-beset-post-presidential-setbacks-bad-news-piled-top-another/"
+            }
+          ]
+        },
+        {
+          "title": "weather los angeles",
+          "approx_traffic": "500+",
+          "pub_date": "Sun, 27 Dec 2026 21:10:00 -0800",
+          "news": [
+            {
+              "headline": "Days of Rain and Snow Predicted for California",
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html"
+            },
+            {
+              "headline": "SoCal braces for atmospheric river bringing heavy rain for New Year",
+              "source": "ABC7 Los Angeles",
+              "url": "https://abc7.com/videoClip/20200981/"
+            },
+            {
+              "headline": "Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel",
+              "source": "FOX Weather",
+              "url": "https://www.foxweather.com/weather-news/atmospheric-rivers-slam-california-relentless-downpours-mountain-snow"
+            }
+          ]
+        },
+        {
+          "title": "joe russo doomsday credits scene",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:10:00 -0800",
+          "news": [
+            {
+              "headline": "‘Avengers: Secret Wars’ Filming Schedule Officially Revealed",
+              "source": "Collider",
+              "url": "https://collider.com/avengers-secret-wars-filming-start-end-date-london-russo-brothers/"
+            },
+            {
+              "headline": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
+              "source": "Deadline",
+              "url": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/"
+            },
+            {
+              "headline": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns",
+              "source": "SlashFilm",
+              "url": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/"
+            }
+          ]
+        },
+        {
+          "title": "isaiah likely",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:10:00 -0800",
+          "news": [
+            {
+              "headline": "Giants vs Lions Player Props for Isaiah Likely, Malik Nabers, Sam LaPorta",
+              "source": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/betting/articles/giants-vs-lions-player-props-030002166.html"
+            },
+            {
+              "headline": "NFL Week 16 props, predictions, picks: Giants tight end Isaiah Likely among PropStarz's best bets",
+              "source": "SportsLine",
+              "url": "https://www.sportsline.com/insiders/nfl-week-16-props-predictions-picks-giants-tight-end-isaiah-likely-among-propstarzs-best-bets/"
+            },
+            {
+              "headline": "Giants’ breakout tight end presents tough test for Lions defense",
+              "source": "MLive.com",
+              "url": "https://www.mlive.com/lions/2026/12/giants-breakout-tight-end-presents-tough-test-for-lions-defense.html"
+            }
+          ]
+        },
+        {
+          "title": "terry crews",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:00:00 -0800",
+          "news": [
+            {
+              "headline": "Terry Crews Reveals the Nutrition Change That Transformed His Fitness Routine",
+              "source": "Yahoo",
+              "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/terry-crews-reveals-nutrition-change-034915525.html"
+            },
+            {
+              "headline": "Terry Crews is Tempo’s new “CMO,” and the M stands for a lot",
+              "source": "The Manual",
+              "url": "https://www.themanual.com/food-and-drink/terry-crews-is-tempos-new-cmo-and-the-m-stands-for-a-lot/"
+            },
+            {
+              "headline": "Terry Crews Changes His Diet to Support Long-Term Fitness",
+              "source": "cwibc.co.id",
+              "url": "https://cwibc.co.id/en/terry-crews-nutrition-fitness-change"
+            }
+          ]
+        },
+        {
+          "title": "내일 날씨",
+          "approx_traffic": "500+",
+          "pub_date": "Sun, 27 Dec 2026 21:00:00 -0800",
+          "news": [
+            {
+              "headline": "수도권 눈, 빙판…코레일 월요일 출근길 전철 13회 증편 운행",
+              "source": "미주중앙일보",
+              "url": "https://www.koreadaily.com/article/20261227131842125"
+            },
+            {
+              "headline": "서울에 최고 6㎝ 가까이 눈 쌓여…새벽 한 차례 더 쏟아져",
+              "source": "미주한국일보",
+              "url": "https://www.koreatimes.com/article/11636963"
+            },
+            {
+              "headline": "수도권 대설주의보... 오늘 출근길 전철 13회 증편",
+              "source": "조선일보",
+              "url": "https://www.chosun.com/national/transport-environment/2026/12/27/EXZYBTM2IFEM3CZUKDWLLEXELY/"
+            }
+          ]
+        },
+        {
+          "title": "army vs virginia tech prediction",
+          "approx_traffic": "200+",
+          "pub_date": "Sun, 27 Dec 2026 21:00:00 -0800",
+          "news": [
+            {
+              "headline": "Military Bowl Odds Flip: Army Moves to 2.5-Point Favorite Over Virginia Tech on Sunday Morning",
+              "source": "247Sports",
+              "url": "https://247sports.com/college/virginia-tech/article/army-virginia-tech-military-odds-flip-2026-294886846/"
+            },
+            {
+              "headline": "Three offensive players on Army to watch in the Military Bowl against Virginia Tech",
+              "source": "Sports Illustrated",
+              "url": "https://www.si.com/college/virginiatech/football/three-offensive-players-on-army-to-watch-in-the-military-bowl-against-virginia-tech-01mawr4rmzr9"
+            },
+            {
+              "headline": "Watch Virginia Tech Hokies vs Army Black Knights NCAAF game LIVE: Online stream, TV channels, and kick-off time",
+              "source": "Goal.com",
+              "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-virginia-tech-hokies-v-army-black-knights/blt3c3fc6472d3b0886"
+            }
+          ]
+        },
+        {
+          "title": "nfl standings cowboys",
+          "approx_traffic": "50000+",
+          "pub_date": "Sun, 27 Dec 2026 20:50:00 -0800",
+          "news": [
+            {
+              "headline": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
+              "source": "ESPN",
+              "url": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars"
+            },
+            {
+              "headline": "Cowboys CB Shavon Revel carted with left ankle injury",
+              "source": "NBC Sports",
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-cb-shavon-revel-carted-with-left-ankle-injury"
+            },
+            {
+              "headline": "Cowboys 3rd-round defender carted off vs Jags",
+              "source": "Fort Worth Star-Telegram",
+              "url": "https://www.star-telegram.com/sports/article318752708.html"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "new AI model": [
+          {
+            "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models - BBC",
+            "source": "BBC",
+            "pub_date": "Mon, 21 Dec 2026 20:46:23 GMT"
+          },
+          {
+            "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+            "source": "CNBC",
+            "pub_date": "Sun, 20 Dec 2026 18:14:56 GMT"
+          },
+          {
+            "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "pub_date": "Tue, 22 Dec 2026 03:46:00 GMT"
+          },
+          {
+            "title": "DeepSeek’s new open-weight AI beats rivals, able to hack systems for 23 US cents - South China Morning Post",
+            "source": "South China Morning Post",
+            "pub_date": "Tue, 22 Dec 2026 08:00:18 GMT"
+          },
+          {
+            "title": "OpenAI introduces GPT-Ada, a powerful new AI model you can't access yet - Neowin",
+            "source": "Neowin",
+            "pub_date": "Mon, 21 Dec 2026 15:20:01 GMT"
+          },
+          {
+            "title": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool - CBS News",
+            "source": "CBS News",
+            "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+            "source": "The Hacker News",
+            "pub_date": "Tue, 22 Dec 2026 12:01:00 GMT"
+          },
+          {
+            "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second - VentureBeat",
+            "source": "VentureBeat",
+            "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s - WIRED",
+            "source": "WIRED",
+            "pub_date": "Thu, 17 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model - About Amazon",
+            "source": "About Amazon",
+            "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware",
+            "source": "Tom's Hardware",
+            "pub_date": "Sun, 27 Dec 2026 14:00:00 GMT"
+          },
+          {
+            "title": "China’s Ant Group Releases AI Model That Errs Less but Knows Barely More - Tech Times",
+            "source": "Tech Times",
+            "pub_date": "Mon, 28 Dec 2026 01:15:11 GMT"
+          },
+          {
+            "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense - The Decoder",
+            "source": "The Decoder",
+            "pub_date": "Thu, 24 Dec 2026 11:46:27 GMT"
+          },
+          {
+            "title": "The Big Sleep Theory: Some AI Projects Finish Sooner if They Start Later - Medium",
+            "source": "Medium",
+            "pub_date": "Sun, 27 Dec 2026 14:38:28 GMT"
+          },
+          {
+            "title": "New AI model sharpens 3D pruning maps for dormant apple trees | Newswise - Newswise",
+            "source": "Newswise",
+            "pub_date": "Fri, 25 Dec 2026 15:05:00 GMT"
+          },
+          {
+            "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+            "source": "WSJ",
+            "pub_date": "Fri, 11 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "New AI model generates Tibetan text nearly five times faster - China Daily",
+            "source": "China Daily",
+            "pub_date": "Fri, 25 Dec 2026 06:38:53 GMT"
+          },
+          {
+            "title": "Can AI Survive a Tuesday? Surge AI's New Index Says Maybe - futurumgroup.com",
+            "source": "futurumgroup.com",
+            "pub_date": "Sun, 27 Dec 2026 12:09:05 GMT"
+          },
+          {
+            "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+            "source": "SiliconANGLE",
+            "pub_date": "Sat, 19 Dec 2026 00:17:00 GMT"
+          },
+          {
+            "title": "Why Jensen Huang Lets Developers Run Nvidia’s New A.I. Model on Older Chips - Observer",
+            "source": "Observer",
+            "pub_date": "Wed, 23 Dec 2026 17:29:00 GMT"
+          },
+          {
+            "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "pub_date": "Tue, 22 Dec 2026 02:21:00 GMT"
+          },
+          {
+            "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+            "source": "Anthropic",
+            "pub_date": "Tue, 22 Dec 2026 03:31:56 GMT"
+          },
+          {
+            "title": "Anthropic and OpenAI Launch Powerful New AI Models With Advanced Offensive Cyber Capabilities - LinkedIn",
+            "source": "LinkedIn",
+            "pub_date": "Tue, 22 Dec 2026 21:00:03 GMT"
+          },
+          {
+            "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC",
+            "source": "CNBC",
+            "pub_date": "Fri, 11 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "AI models think GPT-6.2 Astra is hilarious, humans don't - The Decoder",
+            "source": "The Decoder",
+            "pub_date": "Sun, 27 Dec 2026 15:09:44 GMT"
+          }
+        ],
+        "tech layoffs": null
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai",
+          "ai detector",
+          "ai checker",
+          "airpods",
+          "ai mode",
+          "airpods pro 3",
+          "aileen wuornos",
+          "ai humanizer",
+          "airpods 5"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt app",
+          "chatgpt download",
+          "chatgpt images",
+          "chatgpt skydive",
+          "chatgpt gpt",
+          "chatgpt dots",
+          "chatgpt zero"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phones 2027",
+          "new phones coming out in 2027",
+          "new phones 2026",
+          "new phone find my friends not working",
+          "new phone who dis game",
+          "new phone plans",
+          "new phone number"
+        ],
+        "tech & ai": [
+          "tech & ai",
+          "tech & ai mckinsey",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    }
+  },
+  "hacker_news": [
+    {
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "points": 1303,
+      "comments": 574,
+      "created_at": "2026-12-27T15:02:38Z"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "points": 759,
+      "comments": 211,
+      "created_at": "2026-12-28T02:32:15Z"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "points": 584,
+      "comments": 176,
+      "created_at": "2026-12-27T11:10:56Z"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "points": 530,
+      "comments": 95,
+      "created_at": "2026-12-27T16:51:00Z"
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "points": 488,
+      "comments": 197,
+      "created_at": "2026-12-27T10:13:54Z"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "points": 389,
+      "comments": 302,
+      "created_at": "2026-12-27T13:29:24Z"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "points": 363,
+      "comments": 76,
+      "created_at": "2026-12-27T13:45:12Z"
+    },
+    {
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "points": 352,
+      "comments": 133,
+      "created_at": "2026-12-27T18:46:34Z"
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "points": 338,
+      "comments": 183,
+      "created_at": "2026-12-28T00:56:44Z"
+    },
+    {
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "points": 335,
+      "comments": 179,
+      "created_at": "2026-12-27T10:48:46Z"
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "points": 245,
+      "comments": 113,
+      "created_at": "2026-12-27T15:05:27Z"
+    },
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "points": 211,
+      "comments": 205,
+      "created_at": "2026-12-27T23:05:55Z"
+    },
+    {
+      "title": "I built a camera lens that works like the human eye [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "points": 165,
+      "comments": 16,
+      "created_at": "2026-12-23T14:53:05Z"
+    },
+    {
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "points": 149,
+      "comments": 40,
+      "created_at": "2026-12-25T02:05:02Z"
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "points": 127,
+      "comments": 21,
+      "created_at": "2026-12-28T02:59:06Z"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "points": 116,
+      "comments": 46,
+      "created_at": "2026-12-28T00:46:43Z"
+    },
+    {
+      "title": "Why people don't use RSS readers",
+      "url": "https://dynomight.net/feed-readers/",
+      "points": 87,
+      "comments": 41,
+      "created_at": "2026-12-28T01:08:01Z"
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "points": 85,
+      "comments": 50,
+      "created_at": "2026-12-28T00:19:36Z"
+    },
+    {
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": null,
+      "points": 65,
+      "comments": 144,
+      "created_at": "2026-12-28T01:14:56Z"
+    },
+    {
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "points": 64,
+      "comments": 29,
+      "created_at": "2026-12-28T01:49:16Z"
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "points": 85,
+      "comments": 53,
+      "created_at": "2026-12-28T00:19:36Z"
+    },
+    {
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "points": 150,
+      "comments": 4,
+      "created_at": "2026-12-28T00:07:54Z"
+    },
+    {
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "points": 68,
+      "comments": 77,
+      "created_at": "2026-12-27T21:24:28Z"
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "points": 212,
+      "comments": 150,
+      "created_at": "2026-12-27T19:28:49Z"
+    },
+    {
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "points": 106,
+      "comments": 98,
+      "created_at": "2026-12-27T19:18:59Z"
+    },
+    {
+      "title": "Ask HN: What software is made by humans?",
+      "url": null,
+      "points": 59,
+      "comments": 70,
+      "created_at": "2026-12-27T14:08:15Z"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "points": 389,
+      "comments": 302,
+      "created_at": "2026-12-27T13:29:24Z"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "points": 541,
+      "comments": 266,
+      "created_at": "2026-12-27T09:16:39Z"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "points": 143,
+      "comments": 73,
+      "created_at": "2026-12-27T04:46:00Z"
+    },
+    {
+      "title": "Ask HN: How Would AI Smell?",
+      "url": null,
+      "points": 76,
+      "comments": 88,
+      "created_at": "2026-12-27T02:48:26Z"
+    },
+    {
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "points": 136,
+      "comments": 75,
+      "created_at": "2026-12-26T23:38:35Z"
+    },
+    {
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "url": null,
+      "points": 59,
+      "comments": 68,
+      "created_at": "2026-12-26T22:31:58Z"
+    },
+    {
+      "title": "Ask HN: Is your 3D printer worth the time and money?",
+      "url": null,
+      "points": 66,
+      "comments": 107,
+      "created_at": "2026-12-26T22:31:45Z"
+    },
+    {
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "points": 68,
+      "comments": 14,
+      "created_at": "2026-12-26T17:32:50Z"
+    },
+    {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": null,
+      "points": 219,
+      "comments": 359,
+      "created_at": "2026-12-26T17:23:59Z"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "points": 1179,
+      "comments": 467,
+      "created_at": "2026-12-26T16:19:19Z"
+    },
+    {
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "url": null,
+      "points": 62,
+      "comments": 109,
+      "created_at": "2026-12-26T13:37:46Z"
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "points": 91,
+      "comments": 106,
+      "created_at": "2026-12-26T01:55:21Z"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "points": 220,
+      "comments": 157,
+      "created_at": "2026-12-25T20:26:59Z"
+    },
+    {
+      "title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "points": 63,
+      "comments": 22,
+      "created_at": "2026-12-25T19:46:29Z"
+    }
+  ],
+  "wikipedia_top": [
+    {
+      "article": "Main_Page",
+      "views": 4057753,
+      "rank": 1
+    },
+    {
+      "article": "Special:Search",
+      "views": 631185,
+      "rank": 2
+    },
+    {
+      "article": "King_(2026_film)",
+      "views": 539928,
+      "rank": 3
+    },
+    {
+      "article": "Harry_Potter_(TV_series)",
+      "views": 534810,
+      "rank": 4
+    },
+    {
+      "article": "Wikipedia:Featured_pictures",
+      "views": 513598,
+      "rank": 5
+    },
+    {
+      "article": ".xxx",
+      "views": 449336,
+      "rank": 6
+    },
+    {
+      "article": "Avengers:_Doomsday",
+      "views": 438750,
+      "rank": 7
+    },
+    {
+      "article": "Werwulf",
+      "views": 423713,
+      "rank": 8
+    },
+    {
+      "article": "Clint_Eastwood",
+      "views": 258215,
+      "rank": 9
+    },
+    {
+      "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+      "views": 186628,
+      "rank": 10
+    },
+    {
+      "article": "Bel_Powley",
+      "views": 164862,
+      "rank": 11
+    },
+    {
+      "article": "Dune:_Part_Three",
+      "views": 160919,
+      "rank": 12
+    },
+    {
+      "article": "Boxing_Day",
+      "views": 159207,
+      "rank": 13
+    },
+    {
+      "article": "Deaths_in_2026",
+      "views": 140747,
+      "rank": 14
+    },
+    {
+      "article": "Aakasamlo_Oka_Tara",
+      "views": 139537,
+      "rank": 15
+    },
+    {
+      "article": "Arabella_Stanton",
+      "views": 137024,
+      "rank": 16
+    },
+    {
+      "article": "John_Lithgow",
+      "views": 124475,
+      "rank": 17
+    },
+    {
+      "article": "XXX:_Return_of_Xander_Cage",
+      "views": 124297,
+      "rank": 18
+    },
+    {
+      "article": "Zakk_Wylde",
+      "views": 123245,
+      "rank": 19
+    },
+    {
+      "article": "Ah_Meng",
+      "views": 121993,
+      "rank": 20
+    },
+    {
+      "article": "Dominic_McLaughlin",
+      "views": 118825,
+      "rank": 21
+    },
+    {
+      "article": "National_Payments_Corporation_of_India",
+      "views": 117303,
+      "rank": 22
+    },
+    {
+      "article": "Irandu_Vaanam",
+      "views": 116525,
+      "rank": 23
+    },
+    {
+      "article": "Janet_McTeer",
+      "views": 114112,
+      "rank": 24
+    },
+    {
+      "article": "Nick_Frost",
+      "views": 112525,
+      "rank": 25
+    },
+    {
+      "article": "Paapa_Essiedu",
+      "views": 111913,
+      "rank": 26
+    },
+    {
+      "article": "Jumanji:_Open_World",
+      "views": 102155,
+      "rank": 27
+    },
+    {
+      "article": "USS_Hershel_\"Woody\"_Williams",
+      "views": 101469,
+      "rank": 28
+    },
+    {
+      "article": "XXX:_State_of_the_Union",
+      "views": 97808,
+      "rank": 29
+    },
+    {
+      "article": "Ansel_Adams",
+      "views": 95834,
+      "rank": 30
+    },
+    {
+      "article": "George_Michael",
+      "views": 95304,
+      "rank": 31
+    },
+    {
+      "article": "XNXX",
+      "views": 93905,
+      "rank": 32
+    },
+    {
+      "article": "Elizabeth_Debicki",
+      "views": 93380,
+      "rank": 33
+    },
+    {
+      "article": "Lox_Pratt",
+      "views": 92744,
+      "rank": 34
+    },
+    {
+      "article": "Saturday_night_special",
+      "views": 90461,
+      "rank": 35
+    },
+    {
+      "article": ".xyz",
+      "views": 88506,
+      "rank": 36
+    },
+    {
+      "article": "Macaulay_Culkin",
+      "views": 88069,
+      "rank": 37
+    },
+    {
+      "article": "Killing_of_JonBenét_Ramsey",
+      "views": 81908,
+      "rank": 38
+    },
+    {
+      "article": "Daniel_Rigby",
+      "views": 78440,
+      "rank": 39
+    },
+    {
+      "article": "Robert_Eggers",
+      "views": 77914,
+      "rank": 40
+    },
+    {
+      "article": "2026_Chandigarh_Municipal_Corporation_election",
+      "views": 77265,
+      "rank": 41
+    },
+    {
+      "article": "Nick_Cannon",
+      "views": 76698,
+      "rank": 42
+    },
+    {
+      "article": "Avengers:_Secret_Wars",
+      "views": 70358,
+      "rank": 43
+    },
+    {
+      "article": "J._K._Rowling",
+      "views": 69486,
+      "rank": 44
+    },
+    {
+      "article": "It's_a_Wonderful_Life",
+      "views": 67581,
+      "rank": 45
+    },
+    {
+      "article": "Portal:Current_events",
+      "views": 67020,
+      "rank": 46
+    },
+    {
+      "article": "Ray_Gunn",
+      "views": 65356,
+      "rank": 47
+    },
+    {
+      "article": "Johnny_Flynn",
+      "views": 63907,
+      "rank": 48
+    },
+    {
+      "article": "Clint_Eastwood_filmography",
+      "views": 63624,
+      "rank": 49
+    },
+    {
+      "article": "John_Tuggle",
+      "views": 63233,
+      "rank": 50
+    }
+  ],
+  "outlet_headlines": [
+    {
+      "outlet": "TechCrunch",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Tired of doomscrolling? Try these apps instead"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Elizabeth Holmes has a new legal team"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Asia-Pacific ends 2026 on high cyber alert"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "It’s a tough time for influencers"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "A look back at the European unicorns of 2026"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "2026 was the year AI pace-quitting became a thing"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "How China’s EVs became an existential threat to the US"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "One company says Congress just gave it a green light for deep-sea mining"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Jensen Huang and the dark side of the founder myth"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Volkswagen is the canary in China’s automotive coal mine"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Hundreds of papers include randomly generated data"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Roku's home screen is recommending Fox apps following acquisition"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "US AI regulations, from principles to (a lack of) actions"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons"
+    }
+  ]
+}
