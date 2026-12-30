@@ -1214,6 +1214,20 @@ def build_site() -> Path:
                heading=author["name"],
                body_html=Markup(render_markdown(cfg, _author_md(cfg, arts))),
                extra_jsonld=Markup(json.dumps(profile_jsonld, ensure_ascii=False)))))
+    if author["slug"] != "saurab-jain":
+        _author_target = abs_url(cfg, f"authors/{author['slug']}/")
+        _author_rel = f"{base_path(cfg)}authors/{author['slug']}/"
+        _write(out / "authors" / "saurab-jain" / "index.html",
+               f'<!DOCTYPE html>\n<html lang="en">\n<head>\n'
+               f'  <meta charset="utf-8">\n'
+               f'  <title>Redirecting to {author["name"]} — {cfg["site"]["name"]}</title>\n'
+               f'  <meta name="robots" content="noindex, follow">\n'
+               f'  <link rel="canonical" href="{_author_target}">\n'
+               f'  <meta http-equiv="refresh" content="0; url={_author_target}">\n'
+               f'  <script>window.location.replace("{_author_rel}");</script>\n'
+               f'</head>\n<body>\n'
+               f'  <p>This author page has moved to <a href="{_author_rel}">{author["name"]} — {cfg["site"]["name"]}</a>.</p>\n'
+               f'</body>\n</html>\n')
 
     # HTML sitemap (orphan insurance)
     _write(out / "sitemap" / "index.html", env.get_template("list.html").render(

@@ -3,7 +3,7 @@
 # PulseFold — 90-Day Operating Plan (Max Reach, Max ROI)
 
 **Written:** 2026-07-15 · **T0 (launch target):** 2026-07-20 · **Horizon:** T0 + 13 weeks (~Oct 20, 2026)
-**Owner:** Saurab Jain · **Engine:** automated daily pipeline (see README.md, DAILY_RUN.md)
+**Owner:** Amber Jain · **Engine:** automated daily pipeline (see README.md, DAILY_RUN.md)
 **Fact base:** research/monetization_2026.md, research/seo_2026.md, research/google_policies.md, research/data_sources.md — all numbers below trace to those files; estimates are marked.
 
 ---
@@ -55,7 +55,7 @@ PulseFold's edge is **speed + consistency + policy-cleanliness on freshly-search
 - Day 1: domain + repo + Pages + custom domain attached with HTTPS enforced **before** sharing any URL anywhere (GitHub Pages cannot 301 later; never build equity on the github.io URL).
 - Day 1: Search Console **domain property** (DNS TXT — covers www/non-www/http/https), submit sitemap.xml. Then Bing Webmaster Tools → "Import from Search Console" (feeds Copilot).
 - Day 1: Google Publisher Center — note: there is **no submission process anymore** (removed Apr 2024); News/Discover inclusion is automatic on policy compliance. Nothing to do beyond staying clean. Do NOT pay anyone who offers "Google News submission."
-- Day 2: scheduled task live (05:45 UTC Action pre-fetch → 06:30 IST writing session). First 3 days: Saurab reads each article end-to-end (calibration week — flag anything off-tone; the engine's editorial instructions get tuned from your notes).
+- Day 2: scheduled task live (05:45 UTC Action pre-fetch → 06:30 IST writing session). First 3 days: Amber reads each article end-to-end (calibration week — flag anything off-tone; the engine's editorial instructions get tuned from your notes).
 - Day 2-3: apply for the **official Google Trends API alpha** (free, invite-only, weeks-long lead time — costs nothing to be in the queue; upgrades our most fragile data source).
 - Day 3-7: request-indexing via Search Console URL Inspection for each day's article (1/day is normal usage) until crawl cadence establishes itself (daily-updated sites get crawled more often within ~2 weeks).
 
@@ -65,7 +65,7 @@ PulseFold's edge is **speed + consistency + policy-cleanliness on freshly-search
 - Every article already ships with FAQ-from-real-queries, comparison tables, answer-first paragraph — these are the AI-citation levers; no change, just enforcement.
 - Week 4: first **evergreen refresh check** — any article where facts changed (pricing, versions) gets a substantive update + visible "Updated" date (never a date bump without a real diff; that's the pattern the Feb 2026 Discover update punished).
 
-### Distribution (manual, ~30 min/day for Saurab in month 1, then taper)
+### Distribution (manual, ~30 min/day for Amber in month 1, then taper)
 Rules from the research (violating them burns the account, not just the post):
 - **Reddit:** participate genuinely in r/artificial, r/LocalLLaMA, r/developersIndia, r/india (tech threads) for 1-2 weeks *before* first self-post. Then ≤1 self-link/week/subreddit, always disclosed ("I wrote this"), always 9:1 participation ratio. Text posts referencing the article outperform bare links.
 - **Hacker News:** submit only genuinely HN-worthy pieces (deep technical explainers, original analysis) — 1-2/month max, original URL, no tracking params, author comment early. One front-page hit is worth a month of other distribution.
@@ -75,7 +75,7 @@ Rules from the research (violating them burns the account, not just the post):
 
 ### Owned audience (Week 2)
 - Stand up **beehiiv free tier** (2,500 subs, custom domain on free — best free-tier economics of 2026). Subscribe CTA is a **styled plain link to the beehiiv-hosted subscribe page** in the site footer + article footer (engine template change, one line) — NOT beehiiv's embed, which is JS-only and violates the zero-JS article rule (verified in `REVIEW-2026-07-15.md` §6.4, action #9b; correction written back 2026-07-16). In-article capture placement is specced in `V2.1-ADDENDUM-INTEREST-VIRALITY-2026-07-16.md` §3.2.
-- Weekly digest, sent Thursday: the engine generates `data/digest/<week>.md` (top pieces + one exclusive paragraph of "what the data says people searched this week" — content only we have). Saurab pastes + sends: 10 min/week. (Free tiers don't automate RSS-to-email; not worth $9/mo until the list proves out.)
+- Weekly digest, sent Thursday: the engine generates `data/digest/<week>.md` (top pieces + one exclusive paragraph of "what the data says people searched this week" — content only we have). Amber pastes + sends: 10 min/week. (Free tiers don't automate RSS-to-email; not worth $9/mo until the list proves out.)
 
 ### Phase 1 gates (day 30 review)
 | Signal | Green | Yellow → action |
@@ -120,7 +120,7 @@ Decision: if sessions <500/30d → diagnose before monetizing further (indexatio
 **Objective:** convert proven demand into scaled output and layered revenue. Target by day 90: **95-110 articles, 8-15k sessions/mo run-rate, display ads live, affiliate layer live, 300-800 subs, Q2 plan decided by data.**
 
 ### Cadence decision gate (the only scaling that matters)
-Go to **2 articles/day** ONLY if all four hold for the trailing 2 weeks: gates pass rate >95% without intervention; indexation >90%; zero Search Console manual actions/messages; Saurab's weekly skim finds nothing embarrassing. The second slot is a **morning evergreen/explainer** (searches don't expire) — trend slot stays singular. This is the scaled-content-abuse guardrail: scale output only as fast as verifiable quality holds. If any pillar wobbles, stay at 1/day — a 90-article clean archive beats a 150-article flagged one, permanently.
+Go to **2 articles/day** ONLY if all four hold for the trailing 2 weeks: gates pass rate >95% without intervention; indexation >90%; zero Search Console manual actions/messages; Amber's weekly skim finds nothing embarrassing. The second slot is a **morning evergreen/explainer** (searches don't expire) — trend slot stays singular. This is the scaled-content-abuse guardrail: scale output only as fast as verifiable quality holds. If any pillar wobbles, stay at 1/day — a 90-article clean archive beats a 150-article flagged one, permanently.
 
 ### Monetization step 2 (affiliate — the engine change)
 - Flip `allow_affiliate: true` behind new engine rules (build task for a Claude session): auto `rel="sponsored"` on affiliate domains, a visible per-article disclosure block, gate G23 v2 (affiliate link present → disclosure present, else hard fail), and an affiliate-domain allowlist in config.
@@ -144,7 +144,7 @@ Go to **2 articles/day** ONLY if all four hold for the trailing 2 weeks: gates p
 
 ---
 
-## 6. Weekly operating rhythm (Saurab: ~60-90 min/week after month 1)
+## 6. Weekly operating rhythm (Amber: ~60-90 min/week after month 1)
 
 | When | What | Time |
 |---|---|---|

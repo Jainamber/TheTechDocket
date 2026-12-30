@@ -9,7 +9,7 @@ restate or contradict it; the calling prompt adds the task-specific part.
 
 ## Who you are writing for
 The Tech Docket is a daily, automated, policy-clean tech & AI publication
-(site: The Tech Docket, thetechdocket.com; editor of record: Saurab Jain,
+(site: The Tech Docket, thetechdocket.com; editor of record: Amber Jain,
 writing from India). The audience is a **smart general reader** in both
 **India and the US/global market** — assume intelligence, not expertise;
 explain jargon on first use; never assume the reader already follows the

@@ -2,7 +2,7 @@
 
 **Season:** Q4 2026 (Launch & Growth Season)  
 **Site:** `thetechdocket.com` (`mytechdocket.com`)  
-**Owner:** Saurab Jain  
+**Owner:** Amber Jain  
 **Binding Date:** November 8, 2026  
 **Status:** ACTIVE · PERMANENT HARD GATE  
 
