@@ -1,9 +1,8 @@
 name: Cloud Auto-Publish from Drive (3-Day Trial)
 
 on:
-  schedule:
-    # Daily at 02:00 UTC (07:30 AM IST — 30 min before local Auto-Publish.ps1 fallback)
-    - cron: '0 2 * * *'
+  # Disabled daily cron: requires GCP service-account Drive auth (failed 17/17 runs).
+  # Replaced by zero-GCP github-auto-publish.yml + hardened local Auto-Publish.ps1.
   workflow_dispatch:
     inputs:
       target_date:

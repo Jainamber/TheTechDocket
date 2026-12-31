@@ -1,0 +1,122 @@
+name: Auto-Publish (Zero-GCP GitHub Native)
+
+# 100% free, zero-GCP-billing cloud auto-publisher.
+# Whenever a new article or docket markdown is pushed to `main` (via GitHub Web,
+# GitHub Mobile, PR merge, or local git push), this workflow automatically builds
+# `docs/`, runs the deterministic 43-gate suite (no paid Vertex AI calls), updates
+# `data/history.json`, refreshes Launchpad & Analytics, and pushes to `main` so
+# GitHub Pages deploys `thetechdocket.com` and `on-publish.yml` pings IndexNow/WebSub.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/articles/*.md"
+      - "data/docket/*.md"
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: "Optional IST date override (YYYY-MM-DD); defaults to today IST"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-auto-publish
+  cancel-in-progress: false
+
+jobs:
+  auto-publish:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build & gate dependencies (zero GCP)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt beautifulsoup4 requests
+
+      - name: Resolve target IST date
+        id: dt
+        run: |
+          if [ -n "${{ inputs.target_date }}" ]; then
+            TODAY="${{ inputs.target_date }}"
+          else
+            TODAY=$(TZ=Asia/Kolkata date +%Y-%m-%d)
+          fi
+          echo "today=$TODAY" >> "$GITHUB_OUTPUT"
+          echo "Target IST date: $TODAY"
+
+      - name: Build, gate, and stage article & docket (deterministic, zero billing)
+        id: pub
+        env:
+          TZ: Asia/Kolkata
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_API_TOKEN }}
+        run: |
+          TODAY="${{ steps.dt.outputs.today }}"
+          LATEST_SLUG=""
+
+          # 1. Build site once
+          python -m engine.run build
+
+          # 2. Gate & record today's article(s) if not yet in history.json
+          for f in content/articles/${TODAY}-*.md; do
+            [ -e "$f" ] || continue
+            BASE=$(basename "$f" .md)
+            SLUG="${BASE#${TODAY}-}"
+            LATEST_SLUG="$SLUG"
+            if grep -q "\"$SLUG\"" data/history.json 2>/dev/null; then
+              echo "Article $SLUG already recorded in history.json; skipping."
+              continue
+            fi
+            echo "Running deterministic 43-gate suite for $SLUG..."
+            if python -m engine.run gate --slug "$SLUG"; then
+              python -m engine.run publish --slug "$SLUG" --no-push
+              echo "Staged article: $SLUG"
+            else
+              echo "::warning::Deterministic gate failed for $SLUG — check gate report in data/gate-reports/."
+            fi
+          done
+
+          # 3. Gate & stage today's docket if present
+          if [ -f "data/docket/${TODAY}.md" ]; then
+            python -m engine.run build
+            if python -m engine.run docket-publish --date "$TODAY" --no-push; then
+              echo "Staged docket: $TODAY"
+            else
+              echo "::warning::Docket gate failed for $TODAY — check data/gate-reports/${TODAY}-docket.json."
+            fi
+          fi
+
+          # 4. Refresh Launchpad & Analytics (non-fatal)
+          if [ -n "$LATEST_SLUG" ]; then
+            python -m engine.run share --slug "$LATEST_SLUG" || true
+          fi
+          python -m engine.run feedback || true
+          python -m engine.run report || true
+
+      - name: Commit & push built site to main
+        run: |
+          TODAY="${{ steps.dt.outputs.today }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/ data/ content/
+          if git diff --cached --quiet; then
+            echo "No built/state changes to commit."
+          else
+            git commit -m "auto: build, gate & publish for ${TODAY}"
+            git pull --rebase origin main
+            git push origin main
+          fi

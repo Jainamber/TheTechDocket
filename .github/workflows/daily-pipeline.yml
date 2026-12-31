@@ -13,8 +13,7 @@
 # See AI-PIPELINE.md for the staging -> live cutover procedure.
 name: daily-pipeline
 on:
-  schedule:
-    - cron: "47 23 * * *"   # 23:47 UTC = 05:17 IST next day
+  # Schedule disabled (requires paid GCP Vertex AI billing). Trigger manually if ever re-enabled.
   workflow_dispatch: {}
 
 permissions:

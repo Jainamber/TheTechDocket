@@ -1221,6 +1221,7 @@ def build_site() -> Path:
                f'<!DOCTYPE html>\n<html lang="en">\n<head>\n'
                f'  <meta charset="utf-8">\n'
                f'  <title>Redirecting to {author["name"]} — {cfg["site"]["name"]}</title>\n'
+               f'  <meta name="description" content="This author page has moved. Read articles and editorial standards by {author["name"]}, founder and editor of {cfg["site"]["name"]}, on the updated author profile.">\n'
                f'  <meta name="robots" content="noindex, follow">\n'
                f'  <link rel="canonical" href="{_author_target}">\n'
                f'  <meta http-equiv="refresh" content="0; url={_author_target}">\n'

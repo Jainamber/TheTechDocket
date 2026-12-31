@@ -1,8 +1,8 @@
 {
   "slug": "google-confirms-gemini-4-hydrogen-carbon-code-theft-breach",
-  "checked_at": "2026-12-30T10:21:37.455420+05:30",
+  "checked_at": "2026-12-30T11:39:20.892855+05:30",
   "passed": false,
-  "hard_failures": 2,
+  "hard_failures": 1,
   "soft_warnings": 0,
   "results": [
     {
@@ -152,8 +152,8 @@
     {
       "gate": "P01-static-meta",
       "level": "hard",
-      "ok": false,
-      "detail": "static pages with out-of-bounds meta description: authors\\saurab-jain\\index.html(0)"
+      "ok": true,
+      "detail": "static pages with out-of-bounds meta description: "
     },
     {
       "gate": "G25-first-party",

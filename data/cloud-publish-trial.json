@@ -2,7 +2,7 @@
   "trial_start": "2026-11-25",
   "trial_end": "2026-11-27",
   "min_successes_required": 2,
-  "halted": false,
+  "halted": true,
   "runs": {
     "2026-11-25": {
       "status": "failed",
@@ -110,5 +110,5 @@
       "note": "Drive pull failed (check GDRIVE_SA_KEY secret & folder sharing)"
     }
   },
-  "always_on": true
+  "always_on": false
 }

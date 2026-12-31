@@ -32,11 +32,25 @@ function Invoke-Logged([string]$Exe, [string[]]$ArgsList) {
 
 Write-Log "=== Auto-Publish check for $Today (Python: $Python) ==="
 
+# 0. Self-heal stuck rebase state or detached HEAD (common with Drive-synced repos)
+$RebaseMerge = Join-Path $RepoDir ".git\rebase-merge"
+$RebaseApply = Join-Path $RepoDir ".git\rebase-apply"
+if ((Test-Path $RebaseMerge) -or (Test-Path $RebaseApply)) {
+    Write-Log "Detected stuck Git rebase directory; cleaning up and reattaching main to HEAD..."
+    if (Test-Path $RebaseMerge) { Remove-Item -Recurse -Force $RebaseMerge -ErrorAction SilentlyContinue }
+    if (Test-Path $RebaseApply) { Remove-Item -Recurse -Force $RebaseApply -ErrorAction SilentlyContinue }
+}
+$CurrentBranch = (& git rev-parse --abbrev-ref HEAD 2>$null).Trim()
+if ($CurrentBranch -ne "main") {
+    Write-Log "HEAD was detached ($CurrentBranch); reattaching local 'main' branch cleanly."
+    $null = Invoke-Logged "git" @("checkout", "-B", "main", "HEAD")
+}
+
 # 1. Pull latest remote changes safely (autostash prevents dirty-tree aborts)
 $pullCode = Invoke-Logged "git" @("pull", "--rebase", "--autostash", "origin", "main")
 Write-Log "git pull exit=$pullCode"
 
-# 2. Find today's article markdown (uses deterministic 43-gate suite; avoids paid Vertex AI 403)
+# 2. Find today's article markdown (uses free deterministic 43-gate suite; zero GCP billing)
 $ArticleFile = Get-ChildItem -Path (Join-Path $RepoDir "content\articles") -Filter "$Today-*.md" | Select-Object -First 1
 $HistoryPath = Join-Path $RepoDir "data\history.json"
 $HistoryText = if (Test-Path $HistoryPath) { Get-Content $HistoryPath -Raw } else { "" }
@@ -90,6 +104,7 @@ $fbCode = Invoke-Logged $Python @("-m", "engine.run", "feedback")
 $rpCode = Invoke-Logged $Python @("-m", "engine.run", "report")
 Write-Log "Analytics refresh finished (feedback=$fbCode, report=$rpCode)"
 
-# 6. Ensure any new commits are pushed to origin/main
-$pushCode = Invoke-Logged "git" @("push", "origin", "main")
+# 6. Ensure local main is synced and pushed cleanly to origin/main
+$null = Invoke-Logged "git" @("pull", "--rebase", "--autostash", "origin", "main")
+$pushCode = Invoke-Logged "git" @("push", "origin", "HEAD:main")
 Write-Log "git push exit=$pushCode"
