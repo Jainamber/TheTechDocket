@@ -1,6 +1,6 @@
 {
   "slug": "docket-2026-12-31",
-  "checked_at": "2026-12-31T16:22:11.985913+05:30",
+  "checked_at": "2026-12-31T16:26:20.840306+05:30",
   "passed": true,
   "hard_failures": 0,
   "soft_warnings": 0,
@@ -51,7 +51,7 @@
       "gate": "D08-page-weight",
       "level": "soft",
       "ok": true,
-      "detail": "html 47KB (<=90)"
+      "detail": "html 46KB (<=90)"
     },
     {
       "gate": "D13-hub-valid",
