@@ -1,0 +1,1526 @@
+{
+  "date": "2027-01-01",
+  "generated_by": "engine.fetchers",
+  "sources_status": {
+    "trends_rss_IN": "ok",
+    "news_IN_AI India": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI%20India&hl=en-IN&gl=IN&ceid=IN:en",
+    "news_IN_new AI model": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=new%20AI%20model&hl=en-IN&gl=IN&ceid=IN:en",
+    "suggest_IN_ai": "ok",
+    "suggest_IN_chatgpt": "ok",
+    "suggest_IN_new phone": "ok",
+    "suggest_IN_tech & ai": "ok",
+    "trends_rss_US": "ok",
+    "news_US_AI India": "ok",
+    "news_US_new AI model": "ok",
+    "suggest_US_ai": "ok",
+    "suggest_US_chatgpt": "ok",
+    "suggest_US_new phone": "ok",
+    "suggest_US_tech & ai": "ok",
+    "hn": "ok",
+    "wiki_en": "ok",
+    "outlets": "ok"
+  },
+  "markets": {
+    "IN": {
+      "label": "India",
+      "trends_rss": [
+        {
+          "title": "ચાંદી",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 31 Dec 2026 22:30:00 -0800",
+          "news": [
+            {
+              "headline": "સોના-ચાંદીના રોકાણકારો માટે 2026નું વર્ષ બન્યું ખતરનાક! રૅક…",
+              "source": "Gujarat Samachar",
+              "url": "https://www.gujaratsamachar.com/news/national/2026-has-become-a-dangerous-year-for-gold-and-silver-investors-gold-is-70-thousand-and-silver-270-lakh-cheaper-than-record-high-know-where-the-price-will-go-74274577546"
+            },
+            {
+              "headline": "‘સોનું’ ફરી બનશે ‘રોકેટ’? આગામી 1 વર્ષમાં કેટલા વધી શકે છે ‘ભાવ’?...",
+              "source": "TV9 Gujarati",
+              "url": "https://tv9gujarati.com/photo-gallery/gold-price-forecast-sbi-report-predicts-a-major-rally-could-gold-prices-skyrocket-over-the-next-year-1574769.html"
+            },
+            {
+              "headline": "સોના માટે આગામી 12 મહિનાનો ટાર્ગેટ આવી ગયો, સ્વિટ્ઝરલેન્ડની દિગ્ગજ બેંકે આપ્યો આંકડો",
+              "source": "News18 Gujarati",
+              "url": "https://gujarati.news18.com/photogallery/business/gold-is-on-the-verge-of-its-biggest-crash-in-13-years-should-you-buy-gold-or-wait-now-sv-2690131.html"
+            }
+          ]
+        },
+        {
+          "title": "vijayendra kumeria",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 22:10:00 -0800",
+          "news": [
+            {
+              "headline": "'I Love You': Vijayendra Kumeria Confirms Dating Teri Meri Doriyaann Co-Star Himanshi Parashar",
+              "source": "NDTV Profit",
+              "url": "https://www.ndtvprofit.com/entertainment/vijayendra-kumeria-confirms-dating-teri-meri-doriyaann-co-star-himanshi-parashar-12537240"
+            },
+            {
+              "headline": "Vijayendra Kumeria confirms relationship with Himanshi Parashar: We are very much in love - EXCLUSIVE",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/tv/news/hindi/vijayendra-kumeria-confirms-relationship-with-himanshi-parashar-we-are-very-much-in-love-exclusive/articleshow/137202975.cms"
+            },
+            {
+              "headline": "‘I Love You With My Heart’: Vijayendra Kumeria Makes Relationship With TMD Costar Himanshi Parashar Official",
+              "source": "India Forums",
+              "url": "https://www.indiaforums.com/article/i-love-you-with-my-heart-vijayendra-kumeria-makes-relationship-with-tmd-costar-himanshi-parashar-off_237584"
+            }
+          ]
+        },
+        {
+          "title": "బస్సు",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 22:10:00 -0800",
+          "news": [
+            {
+              "headline": "8 డిపోల పరిధిలో 500 సీఎన్‌జీ బస్సులు",
+              "source": "Eenadu",
+              "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/127000187"
+            },
+            {
+              "headline": "ఏపీకి కేంద్రం శుభవార్త.. విజయవాడ, విశాఖపట్నం సహా 8 నగరాలకు పండగే.. కొత్తగా 500తో పాటుగా మరో 300",
+              "source": "Samayam Telugu",
+              "url": "https://telugu.samayam.com/andhra-pradesh/news/apsrtc-set-to-operate-cng-buses-across-8-depots-in-andhra-pradesh-tender-process-for-procurement-of-500-cng-ac-buses-completed/articleshow/137213905.cms"
+            },
+            {
+              "headline": "దూరప్రాంత బస్సులన్నీ శుభ్రం చేశాకే బయలుదేరాలి",
+              "source": "Eenadu",
+              "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126239226"
+            }
+          ]
+        },
+        {
+          "title": "veera manikanta",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 22:00:00 -0800",
+          "news": [
+            {
+              "headline": "‘Veera Manikanta’ Creates a Devotional Buzz Across 150 Theatres",
+              "source": "industryhit.com",
+              "url": "https://industryhit.com/t/veera-manikanta-creates-a-devotional-buzz-across-150-theatres/"
+            },
+            {
+              "headline": "‘Veera Manikanta’ Wins Praise at Premiere",
+              "source": "TeluguBulletin.com",
+              "url": "https://www.telugubulletin.com/veera-manikanta-wins-praise-at-premiere-240431"
+            },
+            {
+              "headline": "‘Veera Manikanta’ trailer launched; wins appreciation",
+              "source": "The Hans India",
+              "url": "https://www.thehansindia.com/cinema/tollywood/veera-manikanta-trailer-launched-wins-appreciation-1156533"
+            }
+          ]
+        },
+        {
+          "title": "hindi news by dainik bhaskar",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 22:00:00 -0800",
+          "news": [
+            {
+              "headline": "सिकंदराबाद कैंप में पहले उपभोक्ता ने ओटीएस कराया: बिजली विभाग ने फूलमाला पहनाकर किया सम्मानित, लाभ लेने की ...",
+              "source": "Dainik Bhaskar",
+              "url": "https://www.bhaskar.com/local/uttar-pradesh/bulandshahar/sikndraabad/news/sikandrabad-bijli-vibhag-ots-yojana-camp-salempur-kayasth-update-140162733.html"
+            },
+            {
+              "headline": "पूर्व सैनिक की हत्या में बहन-बहनोई गिरफ्तार: नूरसराय के धर्मपुर गांव में जमीन विवाद के कारण मारी थी गोली",
+              "source": "Dainik Bhaskar",
+              "url": "https://www.bhaskar.com/local/bihar/nalanda/noorsarai/news/nursarai-dharmpur-ex-serviceman-murder-arrest-land-dispute-140162802.html"
+            },
+            {
+              "headline": "बिहार: नालंदा में जमीन विवाद में पूर्व फौजी की हत्या, खेत देखने निकले 60 साल के विनोद प्रसाद को मारी गोली",
+              "source": "Amar Ujala",
+              "url": "https://www.amarujala.com/bihar/patna/nalanda-noorsarai-former-soldier-shot-dead-over-land-dispute-dharmpur-patna-news-c-1-1-noi1243-5086731-2026-12-30"
+            }
+          ]
+        },
+        {
+          "title": "दुष्काळ",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 31 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "Video | Devendra Fadnavis | दुष्काळाबाबत पंतप्रधान मोदींना माहिती दिली, जास्तीत जास्त मदतीची विनंती - फडणवीस",
+              "source": "NDTV Marathi",
+              "url": "https://marathi.ndtv.com/videos/devendra-fadnavis-informed-prime-minister-modi-about-drought-and-requested-maximum-assistance-1219156"
+            },
+            {
+              "headline": "Video | अडचणीत असलेल्या शेतकऱ्यांसाठी 57 हजार कोटींचं पॅकेज, कृषीमंत्री Dattatray Bharane यांची माहिती",
+              "source": "NDTV Marathi",
+              "url": "https://marathi.ndtv.com/videos/agriculture-minister-dattatray-bharane-announces-rs-57-000-crore-package-for-distressed-farmers-1218511"
+            }
+          ]
+        },
+        {
+          "title": "visa movie review",
+          "approx_traffic": "100+",
+          "pub_date": "Thu, 31 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "Sri Gouri Priya: I believe everything happens for a reason",
+              "source": "The New Indian Express",
+              "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/31/teluguinterviews2026dec29sri-gouri-priya-i-believe-everything-happens-for-a-reason"
+            },
+            {
+              "headline": "Tollywood Producers Break Silence Over Mounting Financial Woes",
+              "source": "Deccan Chronicle",
+              "url": "https://www.deccanchronicle.com/entertainment/tollywood/tollywood-producers-break-silence-over-mounting-financial-woes-2018842"
+            },
+            {
+              "headline": "Naga Vamsi Gets a Class From NRI Friends",
+              "source": "Tupaki English",
+              "url": "https://english.tupaki.com/entertainment/naga-vamsi-responds-to-backlash-over-nri-comments-1522366"
+            }
+          ]
+        },
+        {
+          "title": "यूआईडीएआई",
+          "approx_traffic": "10000+",
+          "pub_date": "Thu, 31 Dec 2026 21:40:00 -0800",
+          "news": [
+            {
+              "headline": "UIDAI ने आधार मोबाइल ऐप के ज़रिए ईमेल एड्रेस अपडेट करने पर लगने वाले शुल्क की छूट 31 दिसंबर 2027 तक बढ़ाई",
+              "source": "DD News",
+              "url": "https://ddnews.gov.in/uidai-has-extended-the-waiver-of-the-fee-for-updating-an-email-address-via-the-aadhaar-mobile-app-until-december-31-2027/"
+            },
+            {
+              "headline": "ईमेल से बॉयोमेट्रिक तक... फ्री में अपडेट करें अपना आधार, ये है लास्‍ट डेट",
+              "source": "AajTak",
+              "url": "https://www.aajtak.in/business/utility/photo/biometric-to-email-id-update-in-aadhaar-for-free-check-last-date-tutd-2734675-2026-12-31"
+            },
+            {
+              "headline": "यूआईडीएआई: क्या आज 31 दिसंबर के बाद बंद हो जाएगा आपका आधार कार्ड? यहां जानें सच्चाई",
+              "source": "Amar Ujala",
+              "url": "https://www.amarujala.com/photo-gallery/utility/aadhaar-card-alert-will-your-aadhaar-be-blocked-after-31-december-2026-uidai-clarifies-viral-fake-message-2026-12-31"
+            }
+          ]
+        },
+        {
+          "title": "பரந்தூர் விமான நிலையம்",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 31 Dec 2026 21:40:00 -0800",
+          "news": [
+            {
+              "headline": "இரண்டாம் கட்ட மெட்ரோ ரயில் திட்டம்: 4, 5-வது வழித்தடங்களை இணைக்கும் இரட்டை அடுக்குப் பாலத்தில் பொறியியல் சாதனை",
+              "source": "Hindu Tamil Thisai",
+              "url": "https://www.hindutamil.in/news/tamilnadu/an-engineering-feat-in-the-double-decker-viaduct-connecting-corridors-4-and-5-for-phase-2-metro-train-project"
+            },
+            {
+              "headline": "பரந்தூர் விமான நிலைய நிலம் எடுப்பு அலுவலகங்கள் மூடல்! ஊழியர்களும் வேறு பணிகளுக்கு மாற்றம்!",
+              "source": "Oneindia Tamil",
+              "url": "https://tamil.oneindia.com/news/chennai/land-acquisition-offices-shut-which-was-opened-for-parandur-airport-scheme-857919.html"
+            },
+            {
+              "headline": "மக்கள் உயிரா? திட்டச் செலவா? ரியல் எஸ்டேட் லாபமா?",
+              "source": "Aram Online",
+              "url": "https://aramonline.in/33704/parandur-airport-people-protest/"
+            }
+          ]
+        },
+        {
+          "title": "पुलिस",
+          "approx_traffic": "1000+",
+          "pub_date": "Thu, 31 Dec 2026 21:40:00 -0800",
+          "news": [
+            {
+              "headline": "गाजीपुर में बड़ा हादसा, ढाबे से खाना लेकर थाने लौट रहे 3 सिपाहियों की सड़क हादसे में मौत",
+              "source": "Jagran",
+              "url": "https://www.jagran.com/uttar-pradesh/ghazipur-ghazipur-two-police-constables-die-in-tragic-road-accident-40487912.html"
+            },
+            {
+              "headline": "परेड पर जा रहे सिपाहियों की बाइक ट्रैक्टर से टकराई: गाजीपुर में एक की मौत, साथी घायल; चालक फरार",
+              "source": "Dainik Bhaskar",
+              "url": "https://www.bhaskar.com/local/uttar-pradesh/ghazipur/news/ghazipur-police-bike-accident-tractor-collision-death-update-140162336.html"
+            },
+            {
+              "headline": "गाजीपुर में सड़क हादसे में दो पुलिसकर्मियों की मौत",
+              "source": "AIMA Media",
+              "url": "https://aimamedia.org/newsdetails.aspx?nid=896643"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "AI India": null,
+        "new AI model": null
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai",
+          "ai detector",
+          "airpods",
+          "ai checker",
+          "ai mode",
+          "aidvantage",
+          "airpods pro 3",
+          "aileen wuornos",
+          "ai image generator"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt down",
+          "chatgpt app",
+          "chatgpt images",
+          "chatgpt download",
+          "chatgpt gpt",
+          "chatgpt dots",
+          "chatgpt skydive"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phones 2026",
+          "new phone who dis game",
+          "new phone find my friends not working",
+          "new phone plans",
+          "new phone number",
+          "new phone plan deals",
+          "new phone line deals"
+        ],
+        "tech & ai": [
+          "tech & ai",
+          "tech & ai mckinsey",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    },
+    "US": {
+      "label": "Global (US proxy)",
+      "trends_rss": [
+        {
+          "title": "miles teller",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 22:20:00 -0800",
+          "news": [
+            {
+              "headline": "Paper Tiger film review — 1980s New Yorkers make a perilous Russian connection",
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/b4ee2579-b464-44d5-bea2-ace9c25b2f74?syn-25a6b1a6=1"
+            },
+            {
+              "headline": "Scarlett Johansson gets caught up in the mob",
+              "source": "Jewish News",
+              "url": "https://www.jewishnews.co.uk/scarlett-johansson-gets-caught-up-in-the-mob/"
+            },
+            {
+              "headline": "Paper Tiger Ending Explained: Does Gary Die, and Why?",
+              "source": "Digital Boom",
+              "url": "https://adigitalboom.com/culture/paper-tiger-ending-explained/"
+            }
+          ]
+        },
+        {
+          "title": "doha qatar",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 22:10:00 -0800",
+          "news": [
+            {
+              "headline": "Licensable picture: Desert Activities At Sealine Sand Dunes In Qatar",
+              "source": "Reuters Connect",
+              "url": "https://www.reutersconnect.com/item/desert-activities-at-sealine-sand-dunes-in-qatar/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMDhIN05YOA"
+            },
+            {
+              "headline": "Regency Sealine Camp | Qatar Desert Camp With 47 Seafront Tents, Rooms and Suites",
+              "source": "stupidDOPE",
+              "url": "https://stupiddope.com/2026/12/regency-sealine-camp-47-tents-rooms-and-suites-where-the-dunes-meet-the-sea/"
+            },
+            {
+              "headline": "Licensable picture: Desert Activities At Sealine Sand Dunes In Qatar",
+              "source": "Reuters Connect",
+              "url": "https://www.reutersconnect.com/item/desert-activities-at-sealine-sand-dunes-in-qatar/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMDhIN1ZZNA"
+            }
+          ]
+        },
+        {
+          "title": "dallas raines",
+          "approx_traffic": "2000+",
+          "pub_date": "Thu, 31 Dec 2026 22:00:00 -0800",
+          "news": [
+            {
+              "headline": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
+              "source": "Los Angeles Times",
+              "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm"
+            },
+            {
+              "headline": "The New York Times. . Millions of people in Central and Southern California faced flooding on Thursday as a powerful storm system continued to move through the state. Read more: https://nytimes.visitlink.me/3Rwuqv",
+              "source": "Facebook",
+              "url": "https://www.facebook.com/nytimes/videos/millions-face-flooding-in-central-and-southern-california/1908475397166116/"
+            },
+            {
+              "headline": "Live updates: LA at high risk for excessive rainfall on New Year's Day",
+              "source": "NBC Los Angeles",
+              "url": "https://www.nbclosangeles.com/weather-news/california-storms-flooding-forecast-new-years-live-updates/3987225/"
+            }
+          ]
+        },
+        {
+          "title": "charlie kirk",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 22:00:00 -0800",
+          "news": [
+            {
+              "headline": "Heed Charlie Kirk’s warning, GOP: Even a big tent needs four walls",
+              "source": "New York Post",
+              "url": "https://nypost.com/2026/12/28/opinion/heed-charlie-kirks-warning-gop-even-a-big-tent-needs-four-walls/"
+            },
+            {
+              "headline": "‘The Charlie Kirk Show’ Returns To Radio.",
+              "source": "Insideradio.com",
+              "url": "https://www.insideradio.com/free/the-charlie-kirk-show-returns-to-radio/article_c5f93f93-bcb8-4991-9745-559280731d06.html"
+            },
+            {
+              "headline": "Salem Media Brings The Charlie Kirk Show Back to Nationally Syndicated Radio",
+              "source": "GlobeNewswire",
+              "url": "https://www.globenewswire.com/news-release/2026/12/29/3428151/0/en/salem-media-brings-the-charlie-kirk-show-back-to-nationally-syndicated-radio.html"
+            }
+          ]
+        },
+        {
+          "title": "why do people shoot guns on new years",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 22:00:00 -0800",
+          "news": [
+            {
+              "headline": "New Year’s gunfire: What about the calls to crack down in Cleveland?",
+              "source": "FOX 8 News",
+              "url": "https://fox8.com/news/new-years-gunfire-what-about-the-calls-to-crack-down-in-cleveland/"
+            },
+            {
+              "headline": "\"If you don't need it, leave it at home:\" Survivor of celebratory gunfire urges safe New Year",
+              "source": "WRAL",
+              "url": "https://www.wral.com/news/local/celebratory-gunfire-survivor-urges-safe-new-year-december-2026/"
+            },
+            {
+              "headline": "Toledo residents reminded that celebratory gunfire is illegal and dangerous",
+              "source": "Yahoo",
+              "url": "https://www.yahoo.com/news/articles/toledo-residents-reminded-celebratory-gunfire-040859434.html"
+            }
+          ]
+        },
+        {
+          "title": "chicago nye countdown",
+          "approx_traffic": "2000+",
+          "pub_date": "Thu, 31 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "ABC7 Chicago New Year's Eve 2026: 'The Dance' returns for 9th year, Cheryl Scott, Terrell Brown ring in 2027",
+              "source": "ABC7 Chicago",
+              "url": "https://abc7chicago.com/post/abc7-chicago-new-years-eve-2026-dance-returns-9th-year-cheryl-scott-terrell-brown-ring-2027/20210144/"
+            },
+            {
+              "headline": "WLS moves late news to 9 p.m. for New Year’s Eve, bringing back annual dance production",
+              "source": "NewscastStudio",
+              "url": "https://www.newscaststudio.com/2026/12/31/chicago-nye-terrell-cheryl-dance/"
+            },
+            {
+              "headline": "ABC7 Chicago Presents: The Dance 2027",
+              "source": "Yahoo",
+              "url": "https://www.yahoo.com/news/videos/abc7-chicago-presents-dance-2027-031921623.html"
+            }
+          ]
+        },
+        {
+          "title": "millie bobby brown",
+          "approx_traffic": "500+",
+          "pub_date": "Thu, 31 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "13 Celebrity Kids Who Became Parents in 2026",
+              "source": "People.com",
+              "url": "https://people.com/celebrity-kids-who-became-parents-in-2026-12434313"
+            },
+            {
+              "headline": "Lady Gaga, Anne Hathaway, Millie Bobby Brown; 6 celebrity families who welcomed new babies in 2026",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/lady-gaga-anne-hathaway-millie-bobby-brown-6-celebrity-families-who-welcomed-new-babies-in-2026/photostory/137201080.cms"
+            },
+            {
+              "headline": "20 Stars Who Welcomed Babies in 2026, From Hailee Steinfeld to Hilary Swank",
+              "source": "AOL.com",
+              "url": "https://www.aol.com/articles/20-stars-welcomed-babies-2026-153000000.html"
+            }
+          ]
+        },
+        {
+          "title": "mexico city",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "Run a red light in Mexico City and you could end up walking rescue dogs",
+              "source": "Mexico News Daily",
+              "url": "https://mexiconewsdaily.com/news/mexico-city-traffic-violations-dog-shelter-community-service/"
+            },
+            {
+              "headline": "Five States Lead Mexico’s Digital Ranking",
+              "source": "MEXICONOW",
+              "url": "https://mexico-now.com/five-states-lead-mexicos-digital-ranking/"
+            },
+            {
+              "headline": "Mexico City Leads Digital Development Index",
+              "source": "MEXICONOW",
+              "url": "https://mexico-now.com/mexico-city-leads-digital-development-index/"
+            }
+          ]
+        },
+        {
+          "title": "los angeles time",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "Here are fun ways to celebrate New Year’s Eve in L.A. without getting drenched",
+              "source": "Los Angeles Times",
+              "url": "https://www.latimes.com/entertainment-arts/story/2026-12-31/how-to-celebrate-new-years-eve-in-los-angeles-when-its-raining"
+            },
+            {
+              "headline": "Things To Do This New Year’s Weekend in Los Angeles [1-1-2027 to 1-3-2027]",
+              "source": "WE LIKE L.A.",
+              "url": "https://www.welikela.com/things-to-do-this-new-years-weekend-in-los-angeles-1-1-2027-to-1-3-2027/"
+            },
+            {
+              "headline": "Best things to do in LA and SoCal: Dec. 30 - Jan. 5",
+              "source": "LAist",
+              "url": "https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-30-jan-5"
+            }
+          ]
+        },
+        {
+          "title": "cleetus mcfarland",
+          "approx_traffic": "200+",
+          "pub_date": "Thu, 31 Dec 2026 21:50:00 -0800",
+          "news": [
+            {
+              "headline": "McFarland considering Dirt Late Model plans",
+              "source": "Dirt on Dirt",
+              "url": "https://www.dirtondirt.com/story_14913.html"
+            },
+            {
+              "headline": "Cleetus McFarland Wasn’t Bothered by the Critics. He Was Counting on Them.",
+              "source": "Heavy.com",
+              "url": "https://heavy.com/sports/nascar/cleetus-mcfarland-wasnt-bothered-by-the-critics-he-was-counting-on-them/"
+            },
+            {
+              "headline": "“It Didn’t Affect the Show”– Dirt Racing Promoter Defends Cleetus McFarland’s Controversial Starting Spot",
+              "source": "NewsBreak: Local News & Alerts",
+              "url": "https://www.newsbreak.com/essentially-sports-363861119/5092717340530-it-didn-t-affect-the-show-dirt-racing-promoter-defends-cleetus-mcfarland-s-controversial-starting-spot"
+            }
+          ]
+        }
+      ],
+      "news": {
+        "AI India": [
+          {
+            "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
+            "source": "Reuters",
+            "pub_date": "Wed, 30 Dec 2026 06:50:16 GMT"
+          },
+          {
+            "title": "AI colonialism, geopolitics will shape 2027. Is India prepared for the fallout? - The Indian Express",
+            "source": "The Indian Express",
+            "pub_date": "Tue, 29 Dec 2026 10:49:47 GMT"
+          },
+          {
+            "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? - BBC",
+            "source": "BBC",
+            "pub_date": "Mon, 28 Dec 2026 00:20:31 GMT"
+          },
+          {
+            "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children - CNBC",
+            "source": "CNBC",
+            "pub_date": "Wed, 23 Dec 2026 23:58:09 GMT"
+          },
+          {
+            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed - TechCrunch",
+            "source": "TechCrunch",
+            "pub_date": "Tue, 22 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone - Facebook",
+            "source": "Facebook",
+            "pub_date": "Tue, 15 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’ - Financial Times",
+            "source": "Financial Times",
+            "pub_date": "Mon, 21 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Anthropic to Open AI Lab in India to Work With Government - Bloomberg",
+            "source": "Bloomberg",
+            "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Bringing Connected Apps to AI Mode in Search and the Gemini app in India - blog.google",
+            "source": "blog.google",
+            "pub_date": "Tue, 22 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code - Analytics India Magazine",
+            "source": "Analytics India Magazine",
+            "pub_date": "Sat, 19 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Samsung’s India AI Attach Rate Nears 80%, Park Says - shattered.io",
+            "source": "shattered.io",
+            "pub_date": "Thu, 31 Dec 2026 05:45:43 GMT"
+          },
+          {
+            "title": "2026 Review: From apps to AI, healthcare bets evolve - ET Entrepreneur",
+            "source": "ET Entrepreneur",
+            "pub_date": "Fri, 01 Jan 2027 06:10:51 GMT"
+          },
+          {
+            "title": "India’s AI scope: From outsourcing powerhouse to owner of intelligence, global problem-solver - The Hindu",
+            "source": "The Hindu",
+            "pub_date": "Fri, 01 Jan 2027 01:30:00 GMT"
+          },
+          {
+            "title": "India Says AI Could Displace Up to 2 Million Tech Jobs by 2031 - Startup Fortune",
+            "source": "Startup Fortune",
+            "pub_date": "Wed, 30 Dec 2026 20:38:27 GMT"
+          },
+          {
+            "title": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care - BioSpectrum India",
+            "source": "BioSpectrum India",
+            "pub_date": "Fri, 01 Jan 2027 06:18:26 GMT"
+          },
+          {
+            "title": "Indians turn to ChatGPT for predictions as AI challenges traditional astrologers' business - DW.com",
+            "source": "DW.com",
+            "pub_date": "Thu, 31 Dec 2026 06:32:39 GMT"
+          },
+          {
+            "title": "AI jobs in India could grow 60 per cent by 2032 as data entry and admin roles shrink, WEF survey finds - Wocult",
+            "source": "Wocult",
+            "pub_date": "Fri, 01 Jan 2027 03:12:03 GMT"
+          },
+          {
+            "title": "India names AI model with ‘limited safety measures’ for official documents; state funded its maker - CASRAI",
+            "source": "CASRAI",
+            "pub_date": "Wed, 30 Dec 2026 11:38:49 GMT"
+          },
+          {
+            "title": "Protests rock Indian city over ‘AI-generated exam paper’ - Al Jazeera",
+            "source": "Al Jazeera",
+            "pub_date": "Thu, 31 Dec 2026 14:07:58 GMT"
+          },
+          {
+            "title": "The Two Obstacles Threatening India’s AI Ascent - Hudson Institute",
+            "source": "Hudson Institute",
+            "pub_date": "Tue, 22 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "India Inc's 2027 target: Hire, higher; create greater value with AI - The Economic Times",
+            "source": "The Economic Times",
+            "pub_date": "Fri, 01 Jan 2027 00:25:20 GMT"
+          },
+          {
+            "title": "India needs its own AI law. Here are five ways to make it work - ThePrint",
+            "source": "ThePrint",
+            "pub_date": "Fri, 01 Jan 2027 04:25:18 GMT"
+          },
+          {
+            "title": "India AI Security Warning Targets Official Data - remio",
+            "source": "remio",
+            "pub_date": "Thu, 31 Dec 2026 18:27:05 GMT"
+          },
+          {
+            "title": "India Tech Sector: 5 Proof Points AI Must Deliver - shattered.io",
+            "source": "shattered.io",
+            "pub_date": "Wed, 30 Dec 2026 15:00:42 GMT"
+          },
+          {
+            "title": "Australian writer denies work generated by AI - The Times of India",
+            "source": "The Times of India",
+            "pub_date": "Fri, 01 Jan 2027 02:20:00 GMT"
+          }
+        ],
+        "new AI model": [
+          {
+            "title": "Amazon Intro’s New AI Model Aimed at Simplifying Complex Business Tasks - Credit Union Daily",
+            "source": "Credit Union Daily",
+            "pub_date": "Wed, 30 Dec 2026 10:26:32 GMT"
+          },
+          {
+            "title": "Grok 5 beta: SpaceX unveils its new AI model - KarloBag.eu",
+            "source": "KarloBag.eu",
+            "pub_date": "Fri, 01 Jan 2027 00:07:51 GMT"
+          },
+          {
+            "title": "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
+            "source": "CNBC",
+            "pub_date": "Mon, 21 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "DeepSeek’s new open-weight AI beats rivals, able to hack systems for 23 US cents - South China Morning Post",
+            "source": "South China Morning Post",
+            "pub_date": "Tue, 22 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models - BBC",
+            "source": "BBC",
+            "pub_date": "Mon, 21 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability - Bloomberg",
+            "source": "Bloomberg",
+            "pub_date": "Mon, 21 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool - CBS News",
+            "source": "CBS News",
+            "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Introducing Gemini 4 Neon - blog.google",
+            "source": "blog.google",
+            "pub_date": "Wed, 18 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "How a new AI model could help crushed rock fight climate change - Microsoft Source",
+            "source": "Microsoft Source",
+            "pub_date": "Thu, 12 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
+            "source": "The Information",
+            "pub_date": "Sun, 06 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+            "source": "The New York Times",
+            "pub_date": "Wed, 30 Dec 2026 15:27:25 GMT"
+          },
+          {
+            "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - The Tennessean",
+            "source": "The Tennessean",
+            "pub_date": "Fri, 01 Jan 2027 05:43:03 GMT"
+          },
+          {
+            "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+            "source": "The Hacker News",
+            "pub_date": "Tue, 22 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "What we know about the hack that hit Google's AI models - Reuters",
+            "source": "Reuters",
+            "pub_date": "Wed, 30 Dec 2026 15:27:29 GMT"
+          },
+          {
+            "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+            "source": "WSJ",
+            "pub_date": "Fri, 11 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "AI encryption fears grow as Google investigates Gemini code theft - Los Angeles Times",
+            "source": "Los Angeles Times",
+            "pub_date": "Thu, 31 Dec 2026 14:53:00 GMT"
+          },
+          {
+            "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "pub_date": "Mon, 21 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Chemical clue leads custom AI model to new family of superconductors - Cornell Chronicle",
+            "source": "Cornell Chronicle",
+            "pub_date": "Wed, 16 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "New AI method turns rock scans into 3D models with less manual work - Phys.org",
+            "source": "Phys.org",
+            "pub_date": "Tue, 29 Dec 2026 23:40:04 GMT"
+          },
+          {
+            "title": "New AI Model Sharpens 3D Pruning Maps for Dormant Apple Trees | Newswise - Newswise",
+            "source": "Newswise",
+            "pub_date": "Mon, 28 Dec 2026 06:45:00 GMT"
+          },
+          {
+            "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+            "source": "CNBC",
+            "pub_date": "Sun, 20 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "DeepSeek trains AI model using Huawei, Nvidia chips - New Age BD",
+            "source": "New Age BD",
+            "pub_date": "Thu, 31 Dec 2026 18:00:00 GMT"
+          },
+          {
+            "title": "A new model helps AI and humans team up effectively - MIT News",
+            "source": "MIT News",
+            "pub_date": "Mon, 30 Nov 2026 08:00:00 GMT"
+          },
+          {
+            "title": "AI super-hackers will make masses of small attacks possible in 2027 - New Scientist",
+            "source": "New Scientist",
+            "pub_date": "Wed, 30 Dec 2026 14:05:03 GMT"
+          },
+          {
+            "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+            "source": "SiliconANGLE",
+            "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT"
+          }
+        ]
+      },
+      "autocomplete": {
+        "ai": [
+          "airbnb",
+          "ai",
+          "ai detector",
+          "airpods",
+          "ai checker",
+          "ai mode",
+          "aidvantage",
+          "airpods pro 3",
+          "aileen wuornos",
+          "ai image generator"
+        ],
+        "chatgpt": [
+          "chatgpt",
+          "chatgpt login",
+          "chatgpt free",
+          "chatgpt down",
+          "chatgpt app",
+          "chatgpt images",
+          "chatgpt download",
+          "chatgpt gpt",
+          "chatgpt dots",
+          "chatgpt skydive"
+        ],
+        "new phone": [
+          "new phone",
+          "new phone who dis",
+          "new phone deals",
+          "new phones 2026",
+          "new phone who dis game",
+          "new phone find my friends not working",
+          "new phone plans",
+          "new phone number",
+          "new phone plan deals",
+          "new phone line deals"
+        ],
+        "tech & ai": [
+          "tech & ai",
+          "tech & ai mckinsey",
+          "tech & ai the toyota way",
+          "tech air 5 plasma",
+          "tech air 5",
+          "tech air",
+          "tech ai tools",
+          "tech air 7x",
+          "tech air 10",
+          "tech air 3"
+        ]
+      }
+    }
+  },
+  "hacker_news": [
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "points": 888,
+      "comments": 634,
+      "created_at": "2026-12-31T20:43:39Z"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 809,
+      "comments": 601,
+      "created_at": "2026-12-31T16:22:24Z"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 764,
+      "comments": 183,
+      "created_at": "2026-12-31T18:35:42Z"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": null,
+      "points": 456,
+      "comments": 339,
+      "created_at": "2026-12-31T22:33:02Z"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": null,
+      "points": 265,
+      "comments": 163,
+      "created_at": "2026-12-31T22:05:00Z"
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "points": 220,
+      "comments": 37,
+      "created_at": "2026-12-31T19:19:02Z"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "points": 176,
+      "comments": 122,
+      "created_at": "2026-12-31T22:05:10Z"
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "points": 152,
+      "comments": 82,
+      "created_at": "2026-12-31T14:51:14Z"
+    },
+    {
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "points": 145,
+      "comments": 44,
+      "created_at": "2026-12-31T22:28:34Z"
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "points": 111,
+      "comments": 61,
+      "created_at": "2026-12-29T15:18:35Z"
+    },
+    {
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "points": 85,
+      "comments": 31,
+      "created_at": "2027-01-01T00:33:49Z"
+    },
+    {
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "points": 78,
+      "comments": 84,
+      "created_at": "2026-12-31T19:26:24Z"
+    },
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "points": 66,
+      "comments": 54,
+      "created_at": "2026-12-31T19:00:02Z"
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "points": 62,
+      "comments": 16,
+      "created_at": "2027-01-01T01:13:03Z"
+    },
+    {
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "points": 55,
+      "comments": 21,
+      "created_at": "2026-12-31T14:36:05Z"
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "points": 52,
+      "comments": 0,
+      "created_at": "2026-12-31T21:37:17Z"
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "points": 51,
+      "comments": 4,
+      "created_at": "2026-12-31T18:36:08Z"
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "points": 45,
+      "comments": 11,
+      "created_at": "2026-12-31T22:05:00Z"
+    },
+    {
+      "title": "Why you can't get into big marathons anymore",
+      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "points": 40,
+      "comments": 92,
+      "created_at": "2026-12-28T15:13:28Z"
+    },
+    {
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "points": 35,
+      "comments": 4,
+      "created_at": "2027-01-01T04:28:53Z"
+    },
+    {
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "points": 156,
+      "comments": 38,
+      "created_at": "2027-01-01T01:20:18Z"
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": null,
+      "points": 118,
+      "comments": 124,
+      "created_at": "2026-12-31T23:58:38Z"
+    },
+    {
+      "title": "Plaud – Cybersecurity Incident",
+      "url": "https://security.plaud.ai/notice",
+      "points": 44,
+      "comments": 13,
+      "created_at": "2026-12-31T23:32:05Z"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "points": 176,
+      "comments": 124,
+      "created_at": "2026-12-31T22:05:10Z"
+    },
+    {
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "points": 98,
+      "comments": 36,
+      "created_at": "2026-12-31T19:27:22Z"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 766,
+      "comments": 184,
+      "created_at": "2026-12-31T18:35:42Z"
+    },
+    {
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "points": 69,
+      "comments": 78,
+      "created_at": "2026-12-31T16:34:00Z"
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "points": 1374,
+      "comments": 480,
+      "created_at": "2026-12-31T15:01:25Z"
+    },
+    {
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": null,
+      "points": 70,
+      "comments": 26,
+      "created_at": "2026-12-31T09:58:59Z"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "points": 507,
+      "comments": 514,
+      "created_at": "2026-12-31T09:16:33Z"
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "points": 190,
+      "comments": 99,
+      "created_at": "2026-12-31T08:00:01Z"
+    },
+    {
+      "title": "The Most Important Question of the Post-AI Era",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "points": 69,
+      "comments": 76,
+      "created_at": "2026-12-30T23:16:43Z"
+    },
+    {
+      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "points": 45,
+      "comments": 1,
+      "created_at": "2026-12-30T22:32:15Z"
+    },
+    {
+      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+      "points": 44,
+      "comments": 33,
+      "created_at": "2026-12-30T20:20:51Z"
+    },
+    {
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "points": 200,
+      "comments": 227,
+      "created_at": "2026-12-30T20:14:05Z"
+    },
+    {
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "points": 76,
+      "comments": 34,
+      "created_at": "2026-12-30T19:16:35Z"
+    },
+    {
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "points": 124,
+      "comments": 91,
+      "created_at": "2026-12-30T19:13:52Z"
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "points": 562,
+      "comments": 446,
+      "created_at": "2026-12-30T18:09:34Z"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "points": 49,
+      "comments": 29,
+      "created_at": "2026-12-30T17:19:20Z"
+    },
+    {
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "points": 65,
+      "comments": 32,
+      "created_at": "2026-12-30T15:42:51Z"
+    }
+  ],
+  "wikipedia_top": [
+    {
+      "article": "Main_Page",
+      "views": 3724675,
+      "rank": 1
+    },
+    {
+      "article": ".xxx",
+      "views": 729424,
+      "rank": 2
+    },
+    {
+      "article": "Special:Search",
+      "views": 706093,
+      "rank": 3
+    },
+    {
+      "article": "Wikipedia:Featured_pictures",
+      "views": 554993,
+      "rank": 4
+    },
+    {
+      "article": "Avengers:_Doomsday",
+      "views": 314008,
+      "rank": 5
+    },
+    {
+      "article": "King_(2026_film)",
+      "views": 270276,
+      "rank": 6
+    },
+    {
+      "article": "National_Payments_Corporation_of_India",
+      "views": 236507,
+      "rank": 7
+    },
+    {
+      "article": "Werwulf",
+      "views": 208736,
+      "rank": 8
+    },
+    {
+      "article": "Diógenes_(footballer,_born_2001)",
+      "views": 156615,
+      "rank": 9
+    },
+    {
+      "article": "Harry_Potter_(TV_series)",
+      "views": 155740,
+      "rank": 10
+    },
+    {
+      "article": "Irandu_Vaanam",
+      "views": 146739,
+      "rank": 11
+    },
+    {
+      "article": "Deaths_in_2026",
+      "views": 144943,
+      "rank": 12
+    },
+    {
+      "article": "2027_PDC_World_Darts_Championship",
+      "views": 137087,
+      "rank": 13
+    },
+    {
+      "article": "Dune:_Part_Three",
+      "views": 135431,
+      "rank": 14
+    },
+    {
+      "article": "Clint_Eastwood",
+      "views": 114666,
+      "rank": 15
+    },
+    {
+      "article": "Alexandr_Wang",
+      "views": 109188,
+      "rank": 16
+    },
+    {
+      "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+      "views": 101866,
+      "rank": 17
+    },
+    {
+      "article": "Fidel_Castro",
+      "views": 96051,
+      "rank": 18
+    },
+    {
+      "article": "Aakasamlo_Oka_Tara",
+      "views": 90792,
+      "rank": 19
+    },
+    {
+      "article": "Ansel_Adams",
+      "views": 88984,
+      "rank": 20
+    },
+    {
+      "article": "Cuba",
+      "views": 86180,
+      "rank": 21
+    },
+    {
+      "article": "Spider-Man:_Brand_New_Day",
+      "views": 79950,
+      "rank": 22
+    },
+    {
+      "article": "Portal:Current_events",
+      "views": 79917,
+      "rank": 23
+    },
+    {
+      "article": "2026_United_States_attack_on_Cuba",
+      "views": 75862,
+      "rank": 24
+    },
+    {
+      "article": "Jumanji:_Open_World",
+      "views": 65723,
+      "rank": 25
+    },
+    {
+      "article": "Killing_of_JonBenét_Ramsey",
+      "views": 64567,
+      "rank": 26
+    },
+    {
+      "article": "XXX:_Return_of_Xander_Cage",
+      "views": 64487,
+      "rank": 27
+    },
+    {
+      "article": "Elizabeth_Holmes",
+      "views": 64333,
+      "rank": 28
+    },
+    {
+      "article": "Michael_A._Hess",
+      "views": 63356,
+      "rank": 29
+    },
+    {
+      "article": "Philomena_Lee",
+      "views": 63296,
+      "rank": 30
+    },
+    {
+      "article": "XNXX",
+      "views": 62223,
+      "rank": 31
+    },
+    {
+      "article": "Mazzy_Star",
+      "views": 61199,
+      "rank": 32
+    },
+    {
+      "article": "Draymond_Green",
+      "views": 61140,
+      "rank": 33
+    },
+    {
+      "article": "The_Hunger_Games:_Sunrise_on_the_Reaping",
+      "views": 58037,
+      "rank": 34
+    },
+    {
+      "article": "Elizabeth_Debicki",
+      "views": 57870,
+      "rank": 35
+    },
+    {
+      "article": "XXX:_State_of_the_Union",
+      "views": 57539,
+      "rank": 36
+    },
+    {
+      "article": "Raúl_Castro",
+      "views": 56991,
+      "rank": 37
+    },
+    {
+      "article": "Robert_Eggers",
+      "views": 56913,
+      "rank": 38
+    },
+    {
+      "article": "Dominic_McLaughlin",
+      "views": 54483,
+      "rank": 39
+    },
+    {
+      "article": "Gene_Wilder",
+      "views": 54332,
+      "rank": 40
+    },
+    {
+      "article": "Avengers:_Secret_Wars",
+      "views": 52217,
+      "rank": 41
+    },
+    {
+      "article": "Lily_Collins",
+      "views": 51523,
+      "rank": 42
+    },
+    {
+      "article": "Mckenna_Grace",
+      "views": 49587,
+      "rank": 43
+    },
+    {
+      "article": "List_of_Marvel_Cinematic_Universe_films",
+      "views": 49219,
+      "rank": 44
+    },
+    {
+      "article": "Hope_Sandoval",
+      "views": 48562,
+      "rank": 45
+    },
+    {
+      "article": "Aaron_Taylor-Johnson",
+      "views": 48130,
+      "rank": 46
+    },
+    {
+      "article": "Green",
+      "views": 47990,
+      "rank": 47
+    },
+    {
+      "article": "Che_Guevara",
+      "views": 47423,
+      "rank": 48
+    },
+    {
+      "article": "Zendaya",
+      "views": 46799,
+      "rank": 49
+    },
+    {
+      "article": "Marco_Rubio",
+      "views": 46376,
+      "rank": 50
+    }
+  ],
+  "outlet_headlines": [
+    {
+      "outlet": "TechCrunch",
+      "title": "The government squeezes in one more startup stake before 2027"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "AI is coming up with math that even experts find strange"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Is Kalshi stacked against the little guy?"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Geothermal promises to start reshaping the grid in 2027"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "How to get the AI pop-ups in your Google Docs to go away"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026"
+    },
+    {
+      "outlet": "TechCrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "What made California storms bad enough to postpone the Rose Parade"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "2026: a year in art on The Verge"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "2026’s biggest power play"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "The EPA won’t pull the plug on its online archive just yet"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Trump signs ban on prediction market gambling involving war and death"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink"
+    },
+    {
+      "outlet": "The Verge",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "The best cars Ars Technica drove in 2026"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "The Trump Administration doesn't have a science policy; it has four"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do."
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Politics overrules personal experience: partisanship and antidepressants"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr."
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Film Technica: Our top picks for the best films of 2026"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Trump's attempts to prop up coal aren't working"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Scientists turned fish cells into lasers"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Why zombie-ant corpses linger longer"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident"
+    },
+    {
+      "outlet": "Ars Technica",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts"
+    }
+  ]
+}
