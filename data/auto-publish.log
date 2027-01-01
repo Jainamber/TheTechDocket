@@ -3012,3 +3012,157 @@ built 74 article(s) -> C:\NewStartsNov\TheTechDocket\docs
 HARD GATE FAILURES: 1 (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-31-india-tech-hiring-falls-2-57-lakh-2026-gccs-rival-it-services.json
 2026-12-31 16:22:05 | BLOCKED: deterministic gate failed for 'india-tech-hiring-falls-2-57-lakh-2026-gccs-rival-it-services' (exit=1).
 2026-12-31 16:22:05 | Publishing docket for 2026-12-31
+[PASS] D01-docket-built
+[PASS] D02-item-count
+[PASS] D03-item-sources
+[PASS] D04-no-clickbait
+[PASS] D05-tiny-format
+[PASS] D06-lead-is-article
+[PASS] D07-zero-js
+[PASS] D08-page-weight
+[PASS] D13-hub-valid
+[PASS] D10-tags-picks
+[PASS] D11-watch-quota
+[PASS] D12-stakes-line
+[PASS] D14-stat-line
+[PASS] D15-community-read
+[PASS] D16-save-worthy
+[PASS] D17-card-anchors
+[PASS] D18-deck-integrity
+[PASS] D19-social-slides
+[PASS] D09-canonicals
+
+ALL DOCKET GATES PASSED (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2026-12-31-docket.json
+pushed ΓåÆ https://thetechdocket.com/docket/2026-12-31/
+2026-12-31 16:24:25 | Docket publish finished (exit=0)
+2026-12-31 16:24:25 | Refreshing Launchpad share-kit for: india-tech-hiring-falls-2-57-lakh-2026-gccs-rival-it-services
+share-kit written: C:\NewStartsNov\TheTechDocket\data\social\2026-12-31\share-kit.md
+launchpad UI: C:\NewStartsNov\TheTechDocket\data\social\2026-12-31\launchpad.html
+Target Subreddit: r/technology (Mandatory Flair: 'Discussion')
+2026-12-31 16:24:31 | Launchpad refresh finished (exit=0)
+2026-12-31 16:24:31 | Refreshing Analytics feedback & North Star HTML report
+insights: preserved existing data/insights.json (no local GoatCounter/GSC input)
+analytics report written: C:\NewStartsNov\TheTechDocket\data\reports\analytics-latest.html (Spend today: $0.0000 / $20.00 limit)
+2026-12-31 16:24:36 | Analytics refresh finished (feedback=0, report=0)
+From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+Everything up-to-date
+2026-12-31 16:24:43 | git push exit=0
+2027-01-01 12:33:26 | === Auto-Publish check for 2027-01-01 (Python: C:\NewStartsNov\TheTechDocket\.venv\Scripts\python.exe) ===
+From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+   2f03598..631b6f0  main       -> origin/main
+Updating 2f03598..631b6f0
+error: The following untracked working tree files would be overwritten by merge:
+	data/reports/analytics-2026-12-31.html
+Please move or remove them before you merge.
+Aborting
+Created autostash: 7a82a82
+Applied autostash.
+2027-01-01 12:33:31 | git pull exit=1
+2027-01-01 12:33:31 | Building & gating article: spacex-grok-trained-on-anthropic-claude-120b-compute-deal
+build_site: loading config...
+build_site: loading articles...
+build_site: generating site assets...
+built 75 article(s) -> C:\NewStartsNov\TheTechDocket\docs
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[PASS] G08-no-clickbait
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[PASS] G22-ymyl
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[PASS] S07-word-count
+[PASS] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[PASS] S14-in-sitemap-feed
+[PASS] S15-desc-not-title
+
+ALL HARD GATES PASSED (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2027-01-01-spacex-grok-trained-on-anthropic-claude-120b-compute-deal.json
+[PASS] G01-byline
+[PASS] G02-author-name-plain
+[PASS] G03-author-page
+[PASS] G13-bio-verified
+[PASS] G04-date-valid
+[PASS] G05-real-update
+[PASS] G06-citations
+[PASS] G07-stats-sourced
+[PASS] G08-no-clickbait
+[PASS] G09-originality
+[PASS] G10-original-analysis
+[PASS] G11-review-log
+[PASS] G12-ai-disclosure
+[PASS] G14-hero-crops
+[PASS] G16-hero-img-tag
+[PASS] G15-max-image-preview
+[PASS] G17-og-image
+[PASS] G18-below-fold-lazy
+[PASS] G19-jsonld
+[PASS] G20-indexable
+[PASS] G21-page-weight
+[PASS] G22-ymyl
+[PASS] G23-no-affiliate
+[PASS] G24-site-pages
+[PASS] P01-static-meta
+[PASS] G25-first-party
+[PASS] G26-no-ai-slop
+[PASS] S01-title-length
+[PASS] S02-meta-desc
+[PASS] S03-single-h1
+[PASS] S04-answer-first
+[PASS] S05-h2-count
+[PASS] S06-heading-hierarchy
+[PASS] S07-word-count
+[PASS] S08-slug
+[PASS] S08b-slug-stable
+[PASS] S09-internal-links
+[PASS] S10-hub-link
+[PASS] S11-open-graph
+[PASS] S12-twitter-card
+[PASS] S13-img-alts
+[PASS] S14-in-sitemap-feed
+[PASS] S15-desc-not-title
+
+ALL HARD GATES PASSED (0 soft warnings) -> C:\NewStartsNov\TheTechDocket\data\gate-reports\2027-01-01-spacex-grok-trained-on-anthropic-claude-120b-compute-deal.json
+note: pull skipped (git pull --rebase origin main: From https://github.com/Jainamber/TheTechDocket
+ * branch            main       -> FETCH_HEAD
+Rebasing (1/1)
+error: could not apply ccd00a7... Publish: SpaceX Trained Grok on Claude Amid $120.5B Compute Deal
+hint: Resolve all conflicts manually, mark them as resolved with
+hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+hint: You can instead skip this commit: run "git rebas)
+pushed ΓåÆ https://thetechdocket.com/articles/spacex-grok-trained-on-anthropic-claude-120b-compute-deal/
+2027-01-01 12:38:57 | Article publish finished (build=0, gate=0, publish=0)
+2027-01-01 12:38:57 | Publishing docket for 2027-01-01
